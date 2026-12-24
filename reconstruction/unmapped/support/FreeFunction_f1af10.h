@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // NiTPrimitiveArray, NiTArray: EXE_RTTI STANDIN; partial
-// a_size, a_step, unk10, unk16, unk12, unk14, unk08, Functionf1af10, a_place: GUESS(low)
+// a_size, a_step, unk10, unk16, unk12, unk14, unk08, Functionf1af10, a_place, T: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -17,6 +17,8 @@ public:
         unk16 = a_step;
         unk12 = 0;
         unk14 = 0;
+        // guess: an array that is not empty gets its items here. This function always asks for an empty one, so only the
+        // late change of the pointer hints at a choice; what the other side does was not seen in the image.
         if (unk10 > 0) {
             unk08 = new T[unk10];
         }

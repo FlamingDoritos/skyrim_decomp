@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // FavoriteSpellHandler, FavoriteItemHandler, BSTEventSink, SpellAttack, MagicItem, Event: EXE_RTTI STANDIN; partial
-// unk08, Function7ad400, g_object20bc6b8: GUESS(low)
+// unk08, Function7ad400, g_object20bc6b8, T: GUESS(low)
 #pragma once
 
 #include "bscore/BSTArray.h"

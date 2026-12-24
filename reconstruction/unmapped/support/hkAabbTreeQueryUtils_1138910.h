@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // hkAabbTreeQueryUtils, Collector, AllHitsCollector, hkAabbTreeAabb, hkAabbTreeAabb16, hkAabbTreeData: EXE_RTTI STANDIN; partial
 // InplaceArray1138910: GUESS(low) STANDIN
-// unk00, unk10, unk08, unk0C, Box, Index, N: GUESS(low)
+// unk00, unk10, unk08, unk0C, Box, Index, T, N: GUESS(low)
 #pragma once
 
 #include <cstdint>

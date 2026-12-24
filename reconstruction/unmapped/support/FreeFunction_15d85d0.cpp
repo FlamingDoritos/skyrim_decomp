@@ -13,6 +13,6 @@ int stbi__do_zlib(stbi__zbuf* a, char* obuf, int olen, int /* exp */, int parse_
     a->zout_start = obuf;
     a->zout = obuf;
     a->zout_end = obuf + olen;
-    a->z_expandable = 1;
+    a->z_expandable = 1;  // the library stores exp here
     return stbi__parse_zlib(a, parse_header);
 }

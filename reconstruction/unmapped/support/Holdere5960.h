@@ -35,7 +35,8 @@ public:
     ~Arraye5960();  // see the holder
 };
 
-// guess: the array stands alone in an object.
+// guess: the array stands alone in an object. The initialiser keeps the address of the object for a cleanup, which it
+// does not do for a bare array.
 struct Holdere5960
 {
     Holdere5960() {}

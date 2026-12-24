@@ -15,8 +15,8 @@ class Owner1427fd0
 {
 public:
     Owner1427fd0(Owner1427fd0&& a_other);
-    // noexcept: the exception data of 0x1427fd0 has a terminate state, although the function calls nothing.
     // guess: a helper like this one. Its pointer is always null at the only call, so what it releases is a guess too.
+    // noexcept: the exception data of 0x1427fd0 has a terminate state, although the function calls nothing
     void Reset() noexcept
     {
         if (unk08) {

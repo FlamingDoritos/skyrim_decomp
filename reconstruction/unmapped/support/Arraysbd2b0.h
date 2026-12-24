@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Storagebd2b0, Countbd2b0, Arraybd2b0, Firstbd2b0, Secondbd2b0, Thirdbd2b0, Arraysbd2b0: GUESS(low) STANDIN
-// unk00, unk08, unk0C, unk04, unk18, unk30, g_arrays32584a0: GUESS(low)
+// unk00, unk08, unk0C, unk04, unk18, unk30, g_arrays32584a0, T: GUESS(low)
 #pragma once
 
 #include <cstdint>

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // ArrayBase91e660, Functor91e660, SmallStorage91e660, Owner91e660: GUESS(low) STANDIN
-// Unk_00, a_count, a_size, Functionce0a20, a_functor, a_capacity, unk00, a_allocator, unk08, unk08_items, unk08_pointer, Function91e660, a_item, unk18, functor, IFunctor, GetCapacity, GetItems, N, index: GUESS(low)
+// Unk_00, a_count, a_size, Functionce0a20, a_functor, a_capacity, unk00, a_allocator, unk08, unk08_items, unk08_pointer, Function91e660, a_item, unk18, functor, IFunctor, T, GetCapacity, GetItems, N, index: GUESS(low)
 #pragma once
 
 #include <cstdint>

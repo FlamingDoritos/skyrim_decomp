@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // FavoriteWeaponHandler, FavoriteItemHandler, BSTEventSink, WeaponAttack, TESObjectWEAP, Event: EXE_RTTI STANDIN; partial
-// unk08, Function73e450, g_object20bc698: GUESS(low)
+// unk08, Function73e450, g_object20bc698, T: GUESS(low)
 #pragma once
 
 #include "bscore/BSTArray.h"
