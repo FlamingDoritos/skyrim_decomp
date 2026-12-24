@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Item10d9b0, Item10d9d0, Item10dc20, Item111770, Item111a80, Item11fcb0, Item153480, Item1802e0, Item180300, Item1906f0, Item190710, Item190730, Item190750, Item190770, Item1b60c0, Item1b60e0, Item1b6100, Item1c9880, Item1c98c0, Item1c98e0, Item1c9900, Item1d71b0, Item1daa30, Item1ef5c0, Item1f8c40, Item1feb60, Item202f20, Item202f40, Item202f60, Item202f80, Item202fa0, Item203e40, Item2064e0, Item242510, Item242530, Item242550, Item242570, Item24ac70, Item253a30, Item2700e0, Item2810a0, Item286370, Item286390, Item28ea60, Item29e380, Item29e3a0, Item29e3c0, Item2d68b0, Item2d68d0, Item2d68f0: GUESS(low) STANDIN; only pointers to the items are used
-// ArrayIterator, PlainItemArray, HeapItemArray, begin, item, items, capacity, count, heap, unk0C, unk14, unk1C: GUESS(low)
+// ArrayIterator, PlainItemArray, HeapItemArray, begin, end, last, item, items, capacity, count, heap, unk0C, unk14, unk1C: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -26,6 +26,10 @@ class PlainItemArray
 public:
     // The first item, or nothing when the array is empty.
     ArrayIterator<T> begin();
+    // The place after the last item, or nothing when the array is empty.
+    ArrayIterator<T> end();
+    // The last item, or nothing when the array is empty.
+    ArrayIterator<T> last();
 
     T*            items;     // 00
     std::uint32_t capacity;  // 08
@@ -41,6 +45,8 @@ class HeapItemArray
 public:
     // The first item, or nothing when the array is empty.
     ArrayIterator<T> begin();
+    // The place after the last item, or nothing when the array is empty.
+    ArrayIterator<T> end();
 
     void*         heap;      // 00
     T*            items;     // 08
@@ -68,6 +74,36 @@ ArrayIterator<T> HeapItemArray<T>::begin()
         return ArrayIterator<T>(nullptr);
     }
     return ArrayIterator<T>(items);
+}
+
+// Nothing to visit in an empty array.
+template <class T>
+ArrayIterator<T> PlainItemArray<T>::end()
+{
+    if (count == 0) {
+        return ArrayIterator<T>(nullptr);
+    }
+    return ArrayIterator<T>(items + count);
+}
+
+// Nothing to visit in an empty array.
+template <class T>
+ArrayIterator<T> PlainItemArray<T>::last()
+{
+    if (count == 0) {
+        return ArrayIterator<T>(nullptr);
+    }
+    return ArrayIterator<T>(items + (count - 1));
+}
+
+// Nothing to visit in an empty array.
+template <class T>
+ArrayIterator<T> HeapItemArray<T>::end()
+{
+    if (count == 0) {
+        return ArrayIterator<T>(nullptr);
+    }
+    return ArrayIterator<T>(items + count);
 }
 
 struct Item10d9b0;
