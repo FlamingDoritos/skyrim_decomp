@@ -7,6 +7,8 @@
 // CI hash: 0x441f70 ?Function441f70@Owner441f70@@QEAAXF@Z
 #include "Owner441f70.h"
 
+#include <intrin.h>
+
 // Raises or lowers the count by the change, one step at a time.
 void Owner441f70::Function441f70(std::int16_t a_change)
 {

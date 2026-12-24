@@ -8,6 +8,7 @@
 #include "FreeFunction_155d7c0.h"
 
 // Takes the lowest bit that is set out of the shared mask and gives its number.
+// NOTE: original gives zero for an empty mask too, the same as for the lowest bit.
 std::int32_t Function155d7c0()
 {
     std::int32_t index = 0;

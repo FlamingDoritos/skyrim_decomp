@@ -7,7 +7,7 @@
 // CI hash: 0x6f6520 ?Function6f6520@Owner6f6520@@QEBA_NXZ
 #include "Owner6f6520.h"
 
-// Tells whether the kind of its part is none or one from two to seven.
+// Tells whether it has no part, or one whose kind is none or from two to seven.
 bool Owner6f6520::Function6f6520() const
 {
     bool allowed = true;

@@ -8,7 +8,7 @@
 
 constexpr std::uint32_t kMilliondf0f90 = 1000000;
 
-// guess: divides two whole numbers; 0xdf0fc0 does the same.
+// Divides two whole numbers.
 inline double Ratiodf0f90(std::uint64_t a_left, std::uint64_t a_right)
 {
     return static_cast<double>(a_left) / static_cast<double>(a_right);

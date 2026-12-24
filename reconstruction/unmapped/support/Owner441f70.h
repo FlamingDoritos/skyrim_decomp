@@ -6,7 +6,6 @@
 #pragma once
 
 #include <cstdint>
-#include <intrin.h>
 
 class Owner441f70
 {
@@ -14,6 +13,5 @@ public:
     void Function441f70(std::int16_t a_change);
 
     std::uint8_t unk00[0x14];  // 00
-    // volatile: threads change the count through interlocked operations
-    volatile long unk14;  // 14
+    long unk14;  // 14
 };

@@ -11,5 +11,5 @@
 bool Owner8115b0::Function8115b0(float a_center, float a_size) const
 {
     const float half = a_size * 0.5F;
-    return a_center - half >= unk08 && half + a_center <= unk0C;
+    return a_center - half >= unk08 && a_center + half <= unk0C;
 }

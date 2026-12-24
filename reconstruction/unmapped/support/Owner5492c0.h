@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Owner5492c0: GUESS(low) STANDIN
-// unk10, Function5492c0, unk00, unk12, unk6C, Bit3: GUESS(low)
+// a_number, unk10, Function5492c0, unk00, unk12, unk6C, Flag, ClearFlag, kFlag: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -10,10 +10,17 @@
 class Owner5492c0
 {
 public:
-    // Tells whether the flag with number 3 is set.
-    bool Bit3() const
+    static constexpr std::uint32_t kFlag = 3;  // its number
+
+    // Tells whether the flag with the number is set.
+    bool Flag(std::uint32_t a_number) const
     {
-        return ((unk10 >> 3) & 1) != 0;
+        return ((unk10 >> a_number) & 1) != 0;
+    }
+    // Clears the flag with the number.
+    void ClearFlag(std::uint32_t a_number)
+    {
+        unk10 &= ~(1 << a_number);
     }
     bool Function5492c0();
 

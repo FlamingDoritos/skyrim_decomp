@@ -8,6 +8,7 @@
 #include "Value1409640.h"
 
 // Copies the value.
+// guess: the compiler would write the same; the constructor may not have been written out in the original.
 Value1409640::Value1409640(const Value1409640& a_other) :
     Base1409640(a_other),
     unk10(a_other.unk10)

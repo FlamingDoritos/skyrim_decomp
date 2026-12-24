@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Entryf6a680, Ownerf6a680: GUESS(low) STANDIN
-// unk00, unk04, unk08, Functionf6a680, a_kind, a_key, unk10, unk12, index, i, entry: GUESS(low)
+// unk00, unk08, Functionf6a680, a_kind, a_key, unk10, unk12, index, i, entry: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -10,7 +10,6 @@
 struct Entryf6a680
 {
     std::uint32_t unk00;  // 00
-    std::uint8_t unk04[0x4];  // 04
     void* unk08;  // 08
 };
 

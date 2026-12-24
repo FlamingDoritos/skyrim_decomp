@@ -7,18 +7,18 @@
 // CI hash: 0xfaa670 ?Functionfaa670@Ownerfaa670@@QEAAXXZ
 #include "Ownerfaa670.h"
 
-// guess: takes the first value of the first and of the last key; the size of a key varies and the type of the value is unknown.
+// guess: takes the first value of the first and of the last key; the size of a key varies.
 void Ownerfaa670::Functionfaa670()
 {
-    unk38 = 0;
-    unk3C = 0;
+    unk38 = 0.0F;
+    unk3C = 0.0F;
     if (unk30) {
         const std::uint32_t count = unk30->unk10;
         const std::uint8_t step = unk30->unk24;
         const std::uint8_t* const keys = unk30->unk18;
         if (count) {
-            unk38 = *reinterpret_cast<const std::uint32_t*>(keys);
-            unk3C = *reinterpret_cast<const std::uint32_t*>(keys + (count - 1) * step);
+            unk38 = *reinterpret_cast<const float*>(keys);
+            unk3C = *reinterpret_cast<const float*>(keys + (count - 1) * step);
         }
     }
 }

@@ -8,6 +8,7 @@
 #include "Ownere2ce30.h"
 
 // Takes the limits over, brings the first one into its range and gives the second one a default when it is below one.
+// NOTE: original looks at the second limit in the argument, not in the copy.
 void Ownere2ce30::Functione2ce30(const Limitse2ce30& a_limits)
 {
     unk18 = a_limits;

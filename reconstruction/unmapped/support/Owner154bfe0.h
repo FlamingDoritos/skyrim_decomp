@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Shader154bfe0, Light154bfe0, Owner154bfe0: GUESS(low) STANDIN
-// unk00, unk40, unk90, unk94, g_shader20cff50, Function154bfe0, a_light, unk08, value: GUESS(low)
+// unk00, unk40, unk90, unk94, g_shader20cff50, Function154bfe0, a_light, unk08, kConstant, value: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -11,8 +11,10 @@
 class Shader154bfe0
 {
 public:
+    static constexpr std::uint32_t kConstant = 28;
+
     std::uint8_t unk00[0x40];  // 00
-    std::uint8_t unk40[0x20];  // 40
+    std::uint8_t unk40[0x20];  // 40; the length is a guess
 };
 
 class Light154bfe0

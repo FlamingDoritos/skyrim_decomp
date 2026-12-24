@@ -8,7 +8,7 @@
 #include <cfloat>
 #include <cstdint>
 
-constexpr float kNone10ca5e0 = FLT_MIN;  // stands for no value
+constexpr float kNone10ca5e0 = FLT_MIN;  // guess: stands for no value
 
 class Owner10ca5e0
 {
@@ -16,5 +16,5 @@ public:
     void Function10ca5e0(std::int32_t a_index, float a_value);
 
     std::uint8_t unk00[0x50];  // 00
-    float unk50[4];  // 50
+    float unk50[4];  // 50; the length is a guess
 };

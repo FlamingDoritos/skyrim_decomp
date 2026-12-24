@@ -7,7 +7,7 @@
 // CI hash: 0x1563be0 ??1BSClearZNode@@UEAA@XZ
 #include "BSClearZNode_1563be0.h"
 
-// Puts its values back to their defaults.
+// guess: puts its values back to their defaults.
 BSClearZNode::~BSClearZNode()
 {
     unk128 = false;

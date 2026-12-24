@@ -7,7 +7,7 @@
 
 #include <cstdint>
 
-// the type of the members is unknown
+// guess: the copy is written out because the values are copied one by one.
 struct Vector55a790
 {
     Vector55a790(const Vector55a790& a_other) :
@@ -17,17 +17,9 @@ struct Vector55a790
     {
     }
 
-    Vector55a790& operator=(const Vector55a790& a_other)
-    {
-        unk00 = a_other.unk00;
-        unk04 = a_other.unk04;
-        unk08 = a_other.unk08;
-        return *this;
-    }
-
-    std::uint32_t unk00;  // 00
-    std::uint32_t unk04;  // 04
-    std::uint32_t unk08;  // 08
+    float unk00;  // 00
+    float unk04;  // 04
+    float unk08;  // 08
 };
 
 struct Matrix55a790

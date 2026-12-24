@@ -10,11 +10,7 @@
 // guess: gives the pool for blocks of the size; there is one for every 16 bytes.
 void* Ownerce8a40::Functionce8a40(std::uint32_t a_size) const
 {
-    const std::uint64_t blocks = (static_cast<std::uint64_t>(a_size) + 15) >> 4;
-    std::uint64_t index = 1;
-    if (blocks > index) {
-        index = blocks;
-    }
-    --index;
-    return index < 32 ? unkA8[index] : nullptr;
+    const std::uint64_t blocks = (static_cast<std::uint64_t>(a_size) + kBlockSize - 1) / kBlockSize;
+    const std::uint64_t index = (blocks > 1 ? blocks : 1) - 1;
+    return index < kPools ? unkA8[index] : nullptr;
 }

@@ -25,6 +25,4 @@ class Owner1105450
 public:
     Part1105450* Function1104fb0(void* a_first);  // callee at 0x1104fb0
     void* Function1105450(void* a_first, std::int16_t a_index);
-
-    void* unk00;  // 00
 };
