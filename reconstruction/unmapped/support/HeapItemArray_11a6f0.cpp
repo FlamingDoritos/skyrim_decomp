@@ -99,7 +99,7 @@
 // Adapted bodies: none.
 #include "HeapItemArray_11a6f0.h"
 
-// The functions the image keeps out of line; the body is in the template.
+// The functions the image keeps out of line; the body is in the template. They are grouped by shape and address, not by a known original file.
 template ArrayIterator<Item11a6f0> HeapItemArray<Item11a6f0>::end();
 template ArrayIterator<Item1c9920> HeapItemArray<Item1c9920>::end();
 template ArrayIterator<Item1c9980> HeapItemArray<Item1c9980>::end();

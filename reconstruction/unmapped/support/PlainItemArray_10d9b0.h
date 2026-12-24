@@ -86,7 +86,7 @@ ArrayIterator<T> PlainItemArray<T>::end()
     return ArrayIterator<T>(items + count);
 }
 
-// Nothing to visit in an empty array.
+// There is no last item in an empty array.
 template <class T>
 ArrayIterator<T> PlainItemArray<T>::last()
 {

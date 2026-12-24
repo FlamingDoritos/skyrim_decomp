@@ -105,7 +105,7 @@
 // Adapted bodies: none.
 #include "PlainItemArray_10d9f0.h"
 
-// The functions the image keeps out of line; the body is in the template.
+// The functions the image keeps out of line; the body is in the template. They are grouped by shape and address, not by a known original file.
 template ArrayIterator<Item10d9f0> PlainItemArray<Item10d9f0>::end();
 template ArrayIterator<Item10da10> PlainItemArray<Item10da10>::end();
 template ArrayIterator<Item180380> PlainItemArray<Item180380>::end();
