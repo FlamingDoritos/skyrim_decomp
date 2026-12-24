@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // RefObject8d8ba0, Handle8d8ba0, Pointer8d8ba0, Actor8d8ba0, Owner8d8ba0: GUESS(low) STANDIN
-// unk08, g_objects331c620, unk00, a_other, Function687400, a_actor, a_value, unk10, unk14, unk18, unk1C, unk20, unk24, unk28, unk2C, unk30, value: GUESS(low)
+// unk08, g_objects331c620, unk00, a_other, Function687400, a_actor, unk10, unk14, unk18, unk1C, unk20, unk24, unk28, unk2C, unk30: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -51,9 +51,11 @@ public:
     void* unk00;  // 00
 };
 
-struct Actor8d8ba0;
-
-Handle8d8ba0& Function687400(Actor8d8ba0* a_actor, std::uint32_t& a_value);
+class Actor8d8ba0
+{
+public:
+    Handle8d8ba0 Function687400();
+};
 
 class Owner8d8ba0 : public RefObject8d8ba0
 {

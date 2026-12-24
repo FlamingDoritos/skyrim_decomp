@@ -17,6 +17,5 @@ Owner8d8ba0::Owner8d8ba0(Actor8d8ba0* a_actor) :
     unk28(0),
     unk2C(0)
 {
-    std::uint32_t value;
-    unk10 = Function687400(a_actor, value);
+    unk10 = a_actor->Function687400();
 }

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Token1375460, Source1375460, Queue1375460, Operation1375460: GUESS(low) STANDIN
-// unk00, unk08, Unk_00, Unk_01, Unk_02, Unk_03, Unk_04, a_reason, Function12dd9e0, a_token, Unk_05, Function1375460, unk008, unk160, unk168, unk170, unk1A0, token: GUESS(low)
+// unk00, unk08, Unk_00, Unk_01, Unk_02, Unk_03, Unk_04, a_reason, Function12dd9e0, a_token, Unk_05, Function1375460, unk008, unk160, unk168, unk170, unk1A0, token, a_other: GUESS(low)
 #pragma once
 
 #include <atomic>
@@ -17,6 +17,7 @@ public:
         unk08(nullptr)
     {
     }
+    Token1375460(Token1375460&& a_other);
     ~Token1375460()
     {
         if (unk08) {

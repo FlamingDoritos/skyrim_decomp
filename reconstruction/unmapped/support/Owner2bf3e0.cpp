@@ -7,7 +7,7 @@
 // CI hash: 0x2bf3e0 ?Function2bf3e0@Owner2bf3e0@@QEBAPEAXXZ
 #include "Owner2bf3e0.h"
 
-// Returns the own object, that of the world, or the default.
+// guess: returns the own object, that of the world, or the default.
 void* Owner2bf3e0::Function2bf3e0() const
 {
     if (void* const own = unk48.Function1669a0()) {

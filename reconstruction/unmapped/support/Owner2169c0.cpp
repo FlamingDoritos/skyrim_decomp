@@ -7,7 +7,7 @@
 // CI hash: 0x2169c0 ??1Owner2169c0@@QEAA@XZ
 #include "Owner2169c0.h"
 
-// Frees the textures and then the map.
+// guess: frees the textures and then the map.
 Owner2169c0::~Owner2169c0()
 {
     Function216ca0();

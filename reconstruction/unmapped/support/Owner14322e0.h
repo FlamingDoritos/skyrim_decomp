@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Token14322e0, First14322e0, Second14322e0, Third14322e0, Base14321a0, Owner14322e0: GUESS(low) STANDIN
-// unk00, unk08, Unk_00, Function130a840, unk198, unk10, unk18, unk20, unk28: GUESS(low)
+// unk00, unk08, Unk_00, Function130a840, unk198, unk10, unk18, unk20, unk28, Slot_00: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -47,7 +47,7 @@ public:
 class Third14322e0
 {
 public:
-    virtual void Unk_00();  // 00
+    virtual void Slot_00();  // 00
     void Function130a840();
 
     std::uint64_t unk08;       // 08
@@ -68,6 +68,7 @@ class Owner14322e0 : public Base14321a0
 public:
     ~Owner14322e0();
     void Unk_00() override;
+    void Slot_00() override;
 
     Token14322e0 unk198;  // 198
 };

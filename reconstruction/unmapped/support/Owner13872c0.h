@@ -17,6 +17,7 @@ struct Lock13821f0
 void Function13821f0(Lock13821f0* a_lock);
 void Function1382250(Lock13821f0* a_lock);
 
+// A guard that may also hold no lock.
 class Guard13872c0
 {
 public:
