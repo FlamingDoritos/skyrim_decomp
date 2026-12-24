@@ -1,0 +1,34 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original, from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// Adapted bodies: none
+// 0x1d7540 Function1d7540
+// CI hash: 0x1d7540 ?Function1d7540@@YAPEAXH@Z
+// 0x1d7580 Function1d7580
+// CI hash: 0x1d7580 ?Function1d7580@@YAPEAXH@Z
+#include "FreeFunction_1d7540.h"
+
+// Gives the entry of the first table, or of the one that follows it.
+void* Function1d7540(std::int32_t a_index)
+{
+    if (static_cast<std::uint32_t>(a_index) < kFirstCount1d7540) {
+        return g_table207b200[a_index];
+    }
+    if (a_index < 13) {
+        return g_table2078018[a_index - kFirstCount1d7540];
+    }
+    return nullptr;
+}
+
+// Gives the entry of the second table, or of the one that follows it.
+void* Function1d7580(std::int32_t a_index)
+{
+    if (static_cast<std::uint32_t>(a_index) < kFirstCount1d7540) {
+        return g_table207b250[a_index];
+    }
+    if (a_index < 13) {
+        return g_table2078018[a_index - kFirstCount1d7540];
+    }
+    return nullptr;
+}
