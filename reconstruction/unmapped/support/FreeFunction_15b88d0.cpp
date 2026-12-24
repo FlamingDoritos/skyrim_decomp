@@ -11,12 +11,13 @@
 
 #include <cstdlib>
 
-// Each allocates a block of one fixed size.
+// Allocates a block of one fixed size.
 void* AllocateBlock15b88d0()
 {
     return std::malloc(48);
 }
 
+// Allocates a block of another fixed size.
 void* AllocateBlock15b8dd0()
 {
     return std::malloc(88);

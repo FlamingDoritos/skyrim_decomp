@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; community declarations through the included shared header).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// NiBoneMatrixSetterI, BSReloadShaderI, BSShader, BSGrassShader, BSBloodSplatterShader, BSWaterShader, BSSkyShader, BSEffectShader, BSUtilityShader: EXE_RTTI STANDIN; members of the derived shaders are left out
+// NiBoneMatrixSetterI, BSReloadShaderI, BSShader, BSGrassShader, BSBloodSplatterShader, BSWaterShader, BSSkyShader, BSEffectShader, BSUtilityShader: EXE_RTTI STANDIN; partial: the members of BSShader and the derived shaders, and the other virtuals of all of them, are left out
 // g_BSGrassShaderInstance, g_bloodSplatterShader, g_BSWaterShaderInstance, g_skyShader, g_BSEffectShaderInstance, g_BSUtilityShaderInstance: GUESS(low)
 #pragma once
 
@@ -24,7 +24,6 @@ class BSShader : public NiRefObject, public NiBoneMatrixSetterI, public BSReload
 public:
     virtual ~BSShader();  // callee at 0x1578a30
 };
-static_assert(sizeof(BSShader) == 0x20, "the three bases");
 
 class BSGrassShader;
 extern BSGrassShader* g_BSGrassShaderInstance;

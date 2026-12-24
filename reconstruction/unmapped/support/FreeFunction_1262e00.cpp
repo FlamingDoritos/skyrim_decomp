@@ -17,7 +17,7 @@
 // CI hash: 0x1344910 ?Function1344910@@YAXPEAVOwner1344910@@@Z
 #include "FreeFunction_1262e00.h"
 
-// Each passes zero on to a method of the object, when there is one.
+// guess: passes zero on to a method of the object; a construction in place or a destructor call would look the same.
 void Function1262e00(Owner1262e00* a_owner)
 {
     if (a_owner) {
@@ -25,6 +25,7 @@ void Function1262e00(Owner1262e00* a_owner)
     }
 }
 
+// guess: passes zero on to a method of the object; a construction in place or a destructor call would look the same.
 void Function1293ab0(Owner1293ab0* a_owner)
 {
     if (a_owner) {
@@ -32,6 +33,7 @@ void Function1293ab0(Owner1293ab0* a_owner)
     }
 }
 
+// guess: passes zero on to a method of the object; a construction in place or a destructor call would look the same.
 void Function12a0e00(Owner12a0e00* a_owner)
 {
     if (a_owner) {
@@ -39,6 +41,7 @@ void Function12a0e00(Owner12a0e00* a_owner)
     }
 }
 
+// guess: passes zero on to a method of the object; a construction in place or a destructor call would look the same.
 void Function12f87e0(Owner12f87e0* a_owner)
 {
     if (a_owner) {
@@ -46,6 +49,7 @@ void Function12f87e0(Owner12f87e0* a_owner)
     }
 }
 
+// guess: passes zero on to a method of the object; a construction in place or a destructor call would look the same.
 void Function13079b0(Owner13079b0* a_owner)
 {
     if (a_owner) {
@@ -53,6 +57,7 @@ void Function13079b0(Owner13079b0* a_owner)
     }
 }
 
+// guess: passes zero on to a method of the object; a construction in place or a destructor call would look the same.
 void Function1344910(Owner1344910* a_owner)
 {
     if (a_owner) {

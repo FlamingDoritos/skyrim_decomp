@@ -6,5 +6,5 @@
 
 #include "BoundEvent_1226f0.h"
 
-// One base class, so that a pointer to a member function is a plain address.
+// The run-time type information shows single inheritance, so a pointer to a member function is a plain address.
 class __single_inheritance DownloadProgressBar;

@@ -43,23 +43,23 @@
 // CI hash: 0x108f30 ??__Eg_point3698b38@@YAXXZ
 #include "NiPoint3_1c0e0.h"
 
-// Each point starts as a copy of the shared zero point.
-NiPoint3 g_point31df570 = g_pointZero331c458;
-NiPoint3 g_point31df590 = g_pointZero331c458;
-NiPoint3 g_point31df580 = g_pointZero331c458;
-NiPoint3 g_point3203fc0 = g_pointZero331c458;
-NiPoint3 g_point3204070 = g_pointZero331c458;
-NiPoint3 g_point3244c90 = g_pointZero331c458;
-NiPoint3 g_point3255c70 = g_pointZero331c458;
-NiPoint3 g_point3258c20 = g_pointZero331c458;
-NiPoint3 g_point331c4b8 = g_pointZero331c458;
-NiPoint3 g_point331ed28 = g_pointZero331c458;
-NiPoint3 g_point332de10 = g_pointZero331c458;
-NiPoint3 g_point3436318 = g_pointZero331c458;
-NiPoint3 g_point3436328 = g_pointZero331c458;
-NiPoint3 g_point34363c0 = g_pointZero331c458;
-NiPoint3 g_point34363d0 = g_pointZero331c458;
-NiPoint3 g_point34363e0 = g_pointZero331c458;
-NiPoint3 g_point34363f0 = g_pointZero331c458;
-NiPoint3 g_point3698b48 = g_pointZero331c458;
-NiPoint3 g_point3698b38 = g_pointZero331c458;
+// Each point starts as a copy of one shared point, which is zero when the program is loaded.
+NiPoint3 g_point31df570 = g_point331c458;
+NiPoint3 g_point31df590 = g_point331c458;
+NiPoint3 g_point31df580 = g_point331c458;
+NiPoint3 g_point3203fc0 = g_point331c458;
+NiPoint3 g_point3204070 = g_point331c458;
+NiPoint3 g_point3244c90 = g_point331c458;
+NiPoint3 g_point3255c70 = g_point331c458;
+NiPoint3 g_point3258c20 = g_point331c458;
+NiPoint3 g_point331c4b8 = g_point331c458;
+NiPoint3 g_point331ed28 = g_point331c458;
+NiPoint3 g_point332de10 = g_point331c458;
+NiPoint3 g_point3436318 = g_point331c458;
+NiPoint3 g_point3436328 = g_point331c458;
+NiPoint3 g_point34363c0 = g_point331c458;
+NiPoint3 g_point34363d0 = g_point331c458;
+NiPoint3 g_point34363e0 = g_point331c458;
+NiPoint3 g_point34363f0 = g_point331c458;
+NiPoint3 g_point3698b48 = g_point331c458;
+NiPoint3 g_point3698b38 = g_point331c458;

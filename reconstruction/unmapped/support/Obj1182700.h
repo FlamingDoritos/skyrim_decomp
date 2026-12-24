@@ -5,8 +5,6 @@
 #pragma once
 #include <cstdint>
 
-struct PtrA1182700;
-
 struct PtrA1182700
 {
     std::uint64_t unk00;  // 00

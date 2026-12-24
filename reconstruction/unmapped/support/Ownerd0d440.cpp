@@ -17,17 +17,19 @@
 // CI hash: 0x15e0eb0 ?Function15e0eb0@@YAXXZ
 #include "Ownerd0d440.h"
 
-// Each passes the call on to a part of the object, or to a shared manager.
+// Passes the call on to the object it points to.
 void Ownerd0d440::Functiond0d440()
 {
     unk30->Functiond2b700();
 }
 
+// Passes the call on to the object it points to.
 void Ownerdf27a0::Functiondf27a0()
 {
     unk08->Functiondf4290();
 }
 
+// Passes the call on to the object it points to, when there is one.
 void Owner10ded80::Function10ded80()
 {
     if (unk10) {
@@ -35,17 +37,20 @@ void Owner10ded80::Function10ded80()
     }
 }
 
+// Passes the call on to a part of the object.
 void Owner1298580::Function1298580()
 {
     unk80.Function12626c0();
 }
 
+// Passes the call on to one global object.
 void Function15e0e90()
 {
-    g_manager369ade0->Function1181bb0();
+    g_object369ade0->Function1181bb0();
 }
 
+// Passes the call on to the same global object.
 void Function15e0eb0()
 {
-    g_manager369ade0->Function1181d10();
+    g_object369ade0->Function1181d10();
 }

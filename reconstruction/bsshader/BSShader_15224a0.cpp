@@ -17,32 +17,37 @@
 // CI hash: 0x15664c0 ??1BSUtilityShader@@UEAA@XZ
 #include "BSShader_15224a0.h"
 
-// Each shader has one instance, which its destructor forgets.
+// Forgets the one instance of the shader.
 BSGrassShader::~BSGrassShader()
 {
     g_BSGrassShaderInstance = nullptr;
 }
 
+// Forgets the one instance of the shader.
 BSBloodSplatterShader::~BSBloodSplatterShader()
 {
     g_bloodSplatterShader = nullptr;
 }
 
+// Forgets the one instance of the shader.
 BSWaterShader::~BSWaterShader()
 {
     g_BSWaterShaderInstance = nullptr;
 }
 
+// Forgets the one instance of the shader.
 BSSkyShader::~BSSkyShader()
 {
     g_skyShader = nullptr;
 }
 
+// Forgets the one instance of the shader.
 BSEffectShader::~BSEffectShader()
 {
     g_BSEffectShaderInstance = nullptr;
 }
 
+// Forgets the one instance of the shader.
 BSUtilityShader::~BSUtilityShader()
 {
     g_BSUtilityShaderInstance = nullptr;

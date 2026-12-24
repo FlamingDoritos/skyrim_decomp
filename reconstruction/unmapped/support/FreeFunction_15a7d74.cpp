@@ -11,19 +11,19 @@
 // CI hash: 0x15a8234 ?RuntimeForgetTypeInfo@@YAXXZ
 #include "FreeFunction_15a7d74.h"
 
-// Takes the lock of the runtime library.
+// guess: takes a lock of the runtime library.
 void RuntimeLock()
 {
     EnterCriticalSection(&g_lock369a230);
 }
 
-// Gives the lock back.
+// guess: gives the same lock back.
 void RuntimeUnlock()
 {
     LeaveCriticalSection(&g_lock369a230);
 }
 
-// Frees the names the runtime library made for type information.
+// guess: frees the names the runtime library made for type information.
 void RuntimeForgetTypeInfo()
 {
     __std_type_info_destroy_list(&g_typeInfoList369a280);

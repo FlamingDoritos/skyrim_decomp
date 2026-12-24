@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (pinned image listing).
 // Code origin: original reconstruction from the pinned image listing. Stamped as a twin of matched 0x110100 (unmapped/support/FreeFunction_110100): source copied, names replaced by placeholders.
 // SPDX-License-Identifier: CC0-1.0
-// Function10c960, Buffer10c960, unk00, end08: GUESS(low)
+// Function10c960, Buffer10c960, unk00, end08, a_buf, a_src: GUESS(low)
 #pragma once
 #include <cstddef>
 #include <cstdint>

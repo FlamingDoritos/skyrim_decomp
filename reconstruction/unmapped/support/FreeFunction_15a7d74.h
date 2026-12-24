@@ -1,7 +1,8 @@
 // Source exposure: binary-analysis (the pinned image listing and its import table).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// CriticalSection, TypeInfoList, g_lock369a230, g_typeInfoList369a280, RuntimeLock, RuntimeUnlock, RuntimeForgetTypeInfo: GUESS(low)
+// CriticalSection, TypeInfoList: GUESS(low) STANDIN; opaque views of the platform and runtime types
+// g_lock369a230, g_typeInfoList369a280, RuntimeLock, RuntimeUnlock, RuntimeForgetTypeInfo: GUESS(low)
 // EnterCriticalSection, LeaveCriticalSection, __std_type_info_destroy_list: OBSERVED; imports of the image
 #pragma once
 

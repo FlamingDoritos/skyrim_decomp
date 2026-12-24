@@ -53,7 +53,7 @@
 // CI hash: 0x143af0 ?_Calculate_growth@?$vector@UVectorElement143af0@@V?$allocator@UVectorElement143af0@@@std@@@std@@AEBA_K_K@Z
 #include "VectorElement10ee50.h"
 
-// Each is the growth rule of one vector: the old capacity plus half of it, or the wanted size when that is larger.
+// Each is the growth rule of one vector: the old capacity plus half of it, or the wanted size when that is larger or when the sum would pass the maximum.
 template std::vector<VectorElement10ee50>::size_type std::vector<VectorElement10ee50>::_Calculate_growth(size_type) const;
 template std::vector<VectorElement10efd0>::size_type std::vector<VectorElement10efd0>::_Calculate_growth(size_type) const;
 template std::vector<VectorElement115be0>::size_type std::vector<VectorElement115be0>::_Calculate_growth(size_type) const;

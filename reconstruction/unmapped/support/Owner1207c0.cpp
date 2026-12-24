@@ -9,7 +9,7 @@
 
 #include <intrin.h>
 
-// Counts one more user and returns the count from before.
+// Adds one to the count and returns the count from before.
 long Owner1207c0::AddOne()
 {
     return _InterlockedExchangeAdd(&count, 1);  // threads share the count

@@ -9,12 +9,13 @@
 // CI hash: 0xb5b3f0 ?Functionb5b3f0@Ownerb5b3d0@@QEAAXXZ
 #include "Ownerb5b3d0.h"
 
-// Both pass the call on to a part of the object.
+// Passes the call on to the object it points to.
 void Ownerb5b3d0::Functionb5b3d0()
 {
     unk10->Unk_09();
 }
 
+// Passes another call on to the same object.
 void Ownerb5b3d0::Functionb5b3f0()
 {
     unk10->Unk_0A();

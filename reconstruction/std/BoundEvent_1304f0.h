@@ -6,5 +6,5 @@
 
 #include "BoundEvent_1226f0.h"
 
-// One base class, so that a pointer to a member function is a plain address.
+// guess: single inheritance, like the other handler owners; the bound pointer to a member function is a plain address.
 class __single_inheritance Warning;

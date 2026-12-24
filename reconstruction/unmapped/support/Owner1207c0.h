@@ -12,6 +12,6 @@ public:
     long AddOne();
 
     std::uint64_t unk00;  // 00
-    // volatile: threads share the count, and the function changes it with a locked add
+    // volatile: several threads change the count, as its atomic update shows
     volatile long count;  // 08
 };

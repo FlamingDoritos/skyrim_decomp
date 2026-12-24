@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// Ownerd0d440, Functiond0d440, Partd0d440, Partd0d440::Functiond2b700, Ownerdf27a0, Functiondf27a0, Partdf27a0, Partdf27a0::Functiondf4290, Owner10ded80, Function10ded80, Part10ded80, Part10ded80::Functionb9cde0, Owner1298580, Function1298580, Part1298580, Part1298580::Function12626c0, Manager369ade0, g_manager369ade0, Manager369ade0::Function1181bb0, Manager369ade0::Function1181d10, Function15e0e90, Function15e0eb0: GUESS(low); named after their addresses
+// Ownerd0d440, Functiond0d440, Partd0d440, Partd0d440::Functiond2b700, Ownerdf27a0, Functiondf27a0, Partdf27a0, Partdf27a0::Functiondf4290, Owner10ded80, Function10ded80, Part10ded80, Part10ded80::Functionb9cde0, Owner1298580, Function1298580, Part1298580, Part1298580::Function12626c0, Object369ade0, g_object369ade0, Object369ade0::Function1181bb0, Object369ade0::Function1181d10, Function15e0e90, Function15e0eb0: GUESS(low); named after their addresses
 // unk00, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, unk70, unk78, unk80: GUESS(low)
 #pragma once
 
@@ -88,13 +88,13 @@ public:
     Part1298580 unk80;  // 80
 };
 
-class Manager369ade0
+class Object369ade0
 {
 public:
     void Function1181bb0();  // callee at 0x1181bb0
     void Function1181d10();  // callee at 0x1181d10
 };
-extern Manager369ade0* g_manager369ade0;
+extern Object369ade0* g_object369ade0;
 
 void Function15e0e90();
 void Function15e0eb0();
