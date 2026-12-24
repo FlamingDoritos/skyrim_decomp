@@ -15,7 +15,7 @@ void TESObjectREFR::Function2fffc0(float a_value)
 {
     float offset = 0.0f;
     if (baseForm->formType == kFormTypeLight) {
-        const float base = baseForm->fov;
+        const float base = baseForm->data.fov;
         const float distance = a_value - base;
         if (!AlmostEqual(base, a_value)) {
             offset = distance;
