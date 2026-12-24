@@ -7,7 +7,7 @@
 // CI hash: 0x329f40 ?Function329f40@Owner329f40@@QEAAXPEAVTESFile@@@Z
 #include "Owner329f40.h"
 
-// Reads the number of its form or its own number, whichever the chunk holds.
+// guess: reads the number of its form or its own number, whichever the chunk holds.
 void Owner329f40::Function329f40(TESFile* a_file)
 {
     if (a_file) {
@@ -15,7 +15,7 @@ void Owner329f40::Function329f40(TESFile* a_file)
         if (kind == kTagGNAM) {
             std::uint32_t id = 0;
             TESFileNumbers::ReadNumber(*a_file, id);
-            unk08 = reinterpret_cast<Form329f40*>(static_cast<std::uintptr_t>(id));
+            unk08 = TESFileNumbers::AsForm<Form329f40>(id);
         }
         else if (kind == kTagSNAM) {
             TESFileNumbers::ReadNumber(*a_file, unk10);

@@ -15,7 +15,7 @@ void Owner203ed0::Function203ed0(TESFile& a_file)
     TESFileNumbers::ReadNumbers(a_file, *this);
 }
 
-// Turns the bytes of its numbers around.
+// Turns the bytes of its numbers around. Most likely the copy of Swap that the image keeps out of line, so one function under two names.
 void Owner203ed0::Function203fd0()
 {
     Swap();

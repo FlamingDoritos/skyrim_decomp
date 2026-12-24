@@ -7,5 +7,5 @@
 // CI hash: 0x4e44e0 ??$Write@M@Owner4e44e0@@QEAA_NM@Z
 #include "Owner4e44e0.h"
 
-// guess: a float; only the length is known, and that the value comes the way a float does.
+// guess: a float; the length is known, and that the value is a floating-point one.
 template bool Owner4e44e0::Write<float>(float);

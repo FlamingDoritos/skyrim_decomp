@@ -2,10 +2,10 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Ownera436b0: GUESS(low) STANDIN
-// Function9d1b80, a_storage, a_value, Function9cfa00, Functiona436b0, unk10, unk14, unk18, unk1C, unk20, Function9b2890, g_machine21a36e0, unk210, read: GUESS(low)
+// Function9d1b80, a_storage, a_value, Function9cfa00, Functiona436b0, unk10, unk14, unk18, unk1C, unk20, Function9b2890, g_object21a36e0, unk210, read: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_14c50d0.h"
+#include "bscore/BSStorage.h"
 #include "unmapped/support/Owner9ad950.h"
 #include "unmapped/support/Owner9b2890.h"
 

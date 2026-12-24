@@ -7,14 +7,14 @@
 // CI hash: 0x3ae730 ?Function3ae730@Owner3ae730@@QEAAXAEAVTESFile@@@Z
 #include "Owner3ae730.h"
 
-// Reads which kind it holds, and then a kind or the number of a form.
+// Reads which kind it holds, and then a kind or, by a guess, the number of a form.
 void Owner3ae730::Function3ae730(TESFile& a_file)
 {
     Numbers3ae730 numbers{};
     TESFileNumbers::ReadNumbers(a_file, numbers);
     unk00 = numbers.unk00;
     if (unk00 == 0) {
-        unk08_form = reinterpret_cast<Form3ae730*>(static_cast<std::uintptr_t>(numbers.unk04));
+        unk08_form = TESFileNumbers::AsForm<Form3ae730>(numbers.unk04);
     }
     else {
         unk08_kind = Function3ee220(numbers.unk04);

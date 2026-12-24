@@ -5,11 +5,11 @@
 // a_storage, unk00, unk01, unk02, unk16, Function3e12b0, unk14, Function2fe9c0, unk10, Function632cc0, ReadByte, value, status, read, packed: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_14c50d0.h"
+#include "bscore/BSStorage.h"
 
 #include <cstdint>
 
-// A number of a form in three bytes.
+// guess: the number of a form in three bytes.
 class Packed3e12b0
 {
 public:

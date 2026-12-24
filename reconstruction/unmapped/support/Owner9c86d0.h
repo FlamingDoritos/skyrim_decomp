@@ -5,7 +5,7 @@
 // unk00, unk08, Function9c94f0, a_saver, unk10, unk14, Function9c86d0, a_storage, saver, saved: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_14c50d0.h"
+#include "bscore/BSStorage.h"
 
 #include <cstdint>
 
@@ -22,7 +22,7 @@ public:
 
     std::uint8_t unk00[0x10];  // 00
     std::uint32_t unk10;  // 10
-    std::uint8_t unk14[0x14];  // 14
+    std::uint8_t unk14[0x14];  // 14; guess: the length
 };
 
 class Owner9c86d0

@@ -11,7 +11,7 @@
 
 struct Vectorfe3870
 {
-    Vectorfe3870() = default;
+    // Copies number by number. The image does so too; a plain copy of the structure moves the numbers in larger pieces.
     Vectorfe3870& operator=(const Vectorfe3870& a_other)
     {
         unk00 = a_other.unk00;
@@ -65,13 +65,13 @@ class Writerfe3870
 public:
     void Functionfe4600(const void* a_data, std::uint32_t a_size);  // callee at 0xfe4600
 
-    void* unk00;  // 00
+    std::uint8_t unk00[0x8];  // 00
 };
 
 class Streamfe3870
 {
 public:
-    void* unk00;  // 00
+    std::uint8_t unk00[0x8];  // 00
     Writerfe3870 unk08;  // 08
 };
 

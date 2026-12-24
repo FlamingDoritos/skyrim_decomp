@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Numbers3ca5d0: GUESS(low) STANDIN
-// unk08, unk00, unk04, Function3ca5d0, a_file, a_numbers, Swap, i: GUESS(low)
+// unk08, unk00, Function3ca5d0, a_file, a_numbers, Swap, i: GUESS(low)
 #pragma once
 
 #include "skyrim_shared/forms/TESFileNumbers.h"
@@ -11,7 +11,7 @@
 
 struct Numbers3ca5d0
 {
-    // Turns the bytes of the last three numbers around; the first two are left as they are.
+    // Turns the bytes of the last three numbers around; what comes before them is left as it is.
     void Swap()
     {
         for (std::uint32_t i = 0; i < 3; ++i) {
@@ -19,8 +19,7 @@ struct Numbers3ca5d0
         }
     }
 
-    std::uint32_t unk00;  // 00
-    std::uint32_t unk04;  // 04
+    std::uint8_t unk00[0x8];  // 00
     std::uint32_t unk08[3];  // 08
 };
 

@@ -87,6 +87,7 @@ public:
     void Function1cdf30(std::uint32_t a_arg);
     bool     ReadData(void* a_buf, std::uint32_t a_size);  // callee at 0x1cdd10
 
+    // The length of the current chunk in bytes.
     std::uint32_t GetChunkSize() const { return actualChunkSize; }
     // Tells whether the file has the other byte order.
     bool SwapsBytes() const { return bigEndian != 0; }

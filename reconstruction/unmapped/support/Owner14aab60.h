@@ -5,7 +5,7 @@
 // Function14aab60, a_storage, a_value, unk00, unk10, read, value: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_14c50d0.h"
+#include "bscore/BSStorage.h"
 
 #include <cstdint>
 

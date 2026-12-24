@@ -1,11 +1,11 @@
 // Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Object9ad950, Pointer9ad950, Machine9ad950, Owner9ad950: GUESS(low) STANDIN
-// Function9ad950, a_storage, a_object, old, unk00, unk04, unk08, unk0C, unk10, g_machine21a36e0, unk210, read: GUESS(low)
+// Object9ad950, Pointer9ad950, Global9ad950, Owner9ad950: GUESS(low) STANDIN
+// Function9ad950, a_storage, a_object, old, unk00, unk04, unk08, unk0C, unk10, g_object21a36e0, unk210, read: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_14c50d0.h"
+#include "bscore/BSStorage.h"
 
 #include <cstdint>
 #include <intrin.h>
@@ -21,6 +21,7 @@ public:
 // partial: the destructor that gives the reference back is not declared
 struct Pointer9ad950
 {
+    // Holds another object: counts it first, then lets go of the old one.
     Pointer9ad950& operator=(Object9ad950* a_object)
     {
         if (a_object != unk00) {
@@ -43,14 +44,14 @@ struct Pointer9ad950
     Object9ad950* unk00;  // 00
 };
 
-class Machine9ad950
+class Global9ad950
 {
 public:
     std::uint8_t unk00[0x210];  // 00
     Object9ad950* unk210;  // 210
 };
 
-extern Machine9ad950* g_machine21a36e0;
+extern Global9ad950* g_object21a36e0;
 
 class Owner9ad950
 {

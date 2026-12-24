@@ -11,6 +11,6 @@
 bool Ownera436b0::Functiona436b0(BSStorage& a_storage)
 {
     const bool read = Function9b2890(a_storage) && Function9d1b80(a_storage, unk10) && Function9cfa00(a_storage, unk14) && a_storage.ReadValue(unk18) == 0;
-    unk20 = g_machine21a36e0->unk210;
+    unk20 = g_object21a36e0->unk210;
     return read;
 }
