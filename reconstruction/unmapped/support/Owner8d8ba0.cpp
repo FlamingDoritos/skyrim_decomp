@@ -4,7 +4,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // Adapted bodies: none
 // 0x8d8ba0 Owner8d8ba0::Owner8d8ba0
-// CI hash: 0x8d8ba0 ??0Owner8d8ba0@@QEAA@PEAUActor8d8ba0@@@Z
+// CI hash: 0x8d8ba0 ??0Owner8d8ba0@@QEAA@PEAVActor8d8ba0@@@Z
 #include "Owner8d8ba0.h"
 
 // guess: makes an empty path for the actor.
