@@ -5,7 +5,7 @@
 // unk00, unk358: GUESS(low)
 #pragma once
 
-#include "unmapped/support/Owner12ac6f0.h"
+#include "unmapped/support/Owner127a610.h"
 
 #include <cstdint>
 
@@ -22,5 +22,5 @@ class Owner1336b80 : public Base1336b80
 public:
     ~Owner1336b80();
 
-    Optional12ac6f0<std::uint8_t> unk358;  // 358
+    Optional127a610<std::uint8_t> unk358;  // 358
 };

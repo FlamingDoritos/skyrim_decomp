@@ -5,7 +5,7 @@
 // unk00, unk10, unk20, unk30, unk40: GUESS(low)
 #pragma once
 
-#include "unmapped/support/Owner12ac6f0.h"
+#include "unmapped/support/Owner127a610.h"
 
 #include <cstdint>
 
@@ -15,8 +15,8 @@ public:
     ~Owner1259750();
 
     std::uint8_t unk00[0x10];  // 00
-    Optional12ac6f0<std::uint64_t> unk10;  // 10
-    Optional12ac6f0<std::uint64_t> unk20;  // 20
+    Optional127a610<std::uint64_t> unk10;  // 10
+    Optional127a610<std::uint64_t> unk20;  // 20
     std::uint8_t unk30[0x10];  // 30
     void* unk40;  // 40
 };

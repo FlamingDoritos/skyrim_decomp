@@ -5,14 +5,14 @@
 // unk00, unk10, Function1277ec0, a_pair: GUESS(low)
 #pragma once
 
-#include "unmapped/support/Owner12ac6f0.h"
+#include "unmapped/support/Owner127a610.h"
 
 #include <cstdint>
 
 struct Pair1277ec0
 {
-    Optional12ac6f0<std::uint64_t> unk00;  // 00
-    Optional12ac6f0<std::uint64_t> unk10;  // 10
+    Optional127a610<std::uint64_t> unk00;  // 00
+    Optional127a610<std::uint64_t> unk10;  // 10
 };
 
 void Function1277ec0(Pair1277ec0* a_pair);

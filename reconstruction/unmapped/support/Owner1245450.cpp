@@ -12,7 +12,7 @@
 // Adds an item and gives its place.
 std::uint32_t Owner1245450::Function1245450(const std::uint32_t& a_item)
 {
-    const Functor91e660<SmallStorage91e660<4>> functor(&unk00);
+    const Functor1245450<SmallStorage1245450<4>> functor(&unk00);
     const std::uint32_t index = unk10.Functionce0a20(functor, unk00.GetCapacity(), sizeof(a_item));
     if (index != 0xFFFFFFFF) {
         new (&unk00.GetItems()[index]) std::uint32_t(a_item);
