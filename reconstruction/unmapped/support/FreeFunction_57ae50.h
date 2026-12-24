@@ -18,7 +18,7 @@ struct stbi_io_callbacks
 };
 
 // What the library knows about its input. The image holds an older release than the cited one: it has no
-// callback_already_read.
+// callback_already_read, and nothing here shows the img_buffer_original_end that the cited one has at the end.
 struct stbi__context
 {
     std::uint32_t img_x;  // 00

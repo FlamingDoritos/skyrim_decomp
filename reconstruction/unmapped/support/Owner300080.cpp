@@ -7,7 +7,8 @@
 // CI hash: 0x300080 ?Function300080@Owner300080@@QEAAXM@Z
 #include "Owner300080.h"
 
-// Passes on how far a value is above the base value of its object, or zero when both are almost the same or the object is of another kind.
+// Passes on the difference between a value and one of its object, or zero when both are almost the same or the object has another number.
+// guess: the value of the object is the base value, and the number tells its kind.
 void Owner300080::Function300080(float a_value)
 {
     float over = 0.0f;

@@ -8,8 +8,8 @@
 #include <cstdint>
 
 // The run-time type information names the functor of 0x91e660: BSTArrayAllocatorFunctor<BSTSmallArrayHeapAllocator<12>>;
-// 0x1245450 has the same one with 4. bscore/BSTArray.h of this project uses these names for its own declarations, whose
-// file was searched for them and not used here, so the types have other names.
+// 0x1245450 has the same one with 4. bscore/BSTArray.h of this project has its own declarations with these names,
+// so the types here have other names; nothing was taken from that file.
 class ArrayBase91e660
 {
 public:
