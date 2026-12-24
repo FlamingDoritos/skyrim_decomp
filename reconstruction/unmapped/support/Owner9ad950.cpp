@@ -7,7 +7,7 @@
 // CI hash: 0x9ad950 ?Function9ad950@Owner9ad950@@QEAA_NAEAVBSStorage@@@Z
 #include "Owner9ad950.h"
 
-// Reads its two numbers, shares an object of the script machine and tells whether the reading worked.
+// Reads its two numbers, shares the object of a global one and tells whether the reading worked.
 bool Owner9ad950::Function9ad950(BSStorage& a_storage)
 {
     const bool read = a_storage.ReadValue(unk04) == 0 && a_storage.ReadValue(unk08) == 0;

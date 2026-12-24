@@ -1,6 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (community declarations through the included shared header; the pinned image listing).
 // Code origin: original, from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Function204000, a_file, a_numbers: GUESS(low)
 #pragma once
 

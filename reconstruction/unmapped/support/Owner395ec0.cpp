@@ -7,7 +7,7 @@
 // CI hash: 0x395ec0 ?Function395ec0@Owner395ec0@@QEAA_NPEAVTESFile@@@Z
 #include "Owner395ec0.h"
 
-// Reads the number of its form, up to the chunk that ends the entry; tells whether the chunk was long enough.
+// Reads the number of its form, up to the chunk that ends the entry; tells whether the chunk had the length of one number.
 bool Owner395ec0::Function395ec0(TESFile* a_file)
 {
     for (std::uint32_t kind = a_file->GetCurrentSubRecordType(); kind != 0; kind = a_file->GetCurrentSubRecordType()) {

@@ -2,14 +2,12 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Numbers3e2a80, Owner3e2a80: GUESS(low) STANDIN
-// unk00, unk04, Function3e2a80, a_file, unk01, unk10, Swap, kTagQSTA: GUESS(low)
+// unk00, unk04, Function3e2a80, a_file, unk01, unk10, numbers, Swap, kTagQSTA: GUESS(low)
 #pragma once
 
 #include "skyrim_shared/forms/TESFileNumbers.h"
 
 #include <cstdint>
-
-constexpr std::uint32_t kTagQSTA = 0x41545351;  // the characters of the name
 
 struct Numbers3e2a80
 {

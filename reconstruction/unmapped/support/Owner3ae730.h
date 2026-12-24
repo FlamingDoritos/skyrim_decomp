@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Form3ae730, Numbers3ae730, Owner3ae730: GUESS(low) STANDIN
-// unk04, unk00, unk01, Function3ee220, a_kind, Function3ae730, a_file, unk08_form, unk08_kind, Swap: GUESS(low)
+// unk04, unk00, unk01, Function3ee220, a_kind, Function3ae730, a_file, unk08_form, unk08_kind, numbers, Swap: GUESS(low)
 #pragma once
 
 #include "skyrim_shared/forms/TESFileNumbers.h"

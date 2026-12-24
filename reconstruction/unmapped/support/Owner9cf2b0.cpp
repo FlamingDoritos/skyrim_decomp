@@ -7,7 +7,7 @@
 // CI hash: 0x9cf2b0 ?Function9cf2b0@Owner9cf2b0@@QEAA_NAEAVBSStorage@@@Z
 #include "Owner9cf2b0.h"
 
-// Shares an object of the script machine, reads its number and tells whether that worked.
+// Shares the object of a global one, reads its number and tells whether that worked.
 bool Owner9cf2b0::Function9cf2b0(BSStorage& a_storage)
 {
     unk08 = g_machine21a36e0->unk210;

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Saver9c86d0, Table9c86d0, Owner9c86d0: GUESS(low) STANDIN
-// unk00, unk08, Function9c94f0, a_saver, unk10, unk14, Function9c86d0, a_storage, saved: GUESS(low)
+// unk00, unk08, Function9c94f0, a_saver, unk10, unk14, Function9c86d0, a_storage, saver, saved: GUESS(low)
 #pragma once
 
 #include "bscore/BSStorage_9b0ce0.h"

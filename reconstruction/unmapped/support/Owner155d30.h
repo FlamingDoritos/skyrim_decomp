@@ -2,14 +2,12 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Form155d30, Numbers155d30, Owner155d30: GUESS(low) STANDIN
-// unk00, unk04, unk08, Function155d30, a_file, unk0C, unk10, Swap, kTagCOED, numbers: GUESS(low)
+// unk00, unk04, unk08, Function155d30, a_file, unk0C, unk10, numbers, Swap, kTagCOED: GUESS(low)
 #pragma once
 
 #include "skyrim_shared/forms/TESFileNumbers.h"
 
 #include <cstdint>
-
-constexpr std::uint32_t kTagCOED = 0x44454F43;  // the characters of the name
 
 class Form155d30;
 

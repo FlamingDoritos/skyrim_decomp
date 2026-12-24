@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Object9c1ba0, Pointer9c1ba0, Machine9c1ba0, Owner9c1ba0: GUESS(low) STANDIN
-// a_flags, unk08, a_object, unk00, unk210, g_machine21a36e0, Function9c1ba0, a_storage, unk04, Release, old: GUESS(low)
+// unk08, a_object, unk00, unk210, g_machine21a36e0, Function9c1ba0, a_storage, unk04, old: GUESS(low)
 #pragma once
 
 #include "bscore/BSStorage_9b0ce0.h"
@@ -10,15 +10,15 @@
 #include <cstdint>
 #include <intrin.h>
 
-// partial: the destructor that gives the reference back is not declared
 class Object9c1ba0
 {
 public:
-    virtual void Release(std::uint32_t a_flags);  // 00
+    virtual ~Object9c1ba0();  // 00
 
     long unk08;  // 08
 };
 
+// partial: the destructor that gives the reference back is not declared
 struct Pointer9c1ba0
 {
     Pointer9c1ba0& operator=(Object9c1ba0* a_object)
@@ -33,7 +33,7 @@ struct Pointer9c1ba0
             if (old) {
                 // threads share the count, so it is lowered atomically
                 if (_InterlockedExchangeAdd(&old->unk08, -1) == 1) {
-                    old->Release(1);
+                    delete old;
                 }
             }
         }

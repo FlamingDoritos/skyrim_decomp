@@ -9,8 +9,6 @@
 
 #include <cstdint>
 
-constexpr std::uint32_t kTagCNAM = 0x4D414E43;  // the characters of the name
-
 class Owner44eb40
 {
 public:

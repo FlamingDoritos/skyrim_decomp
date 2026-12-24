@@ -7,7 +7,8 @@
 // CI hash: 0x38e3c0 ?Function38e3c0@Owner38e3c0@@QEAA_NAEAVTESFile@@@Z
 #include "Owner38e3c0.h"
 
-// Reads the number of a form into its pointer; the pointers are set after all forms are loaded.
+// Reads the number of a form into its pointer.
+// guess: the pointer itself is set later, once all forms are loaded.
 bool Owner38e3c0::Function38e3c0(TESFile& a_file)
 {
     if (a_file.GetChunkSize() != sizeof(std::uint32_t)) {

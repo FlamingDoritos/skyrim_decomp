@@ -7,7 +7,8 @@
 // CI hash: 0x14b7c80 ?Function14b7c80@Owner14b7c80@@QEAAXAEAVBSStorage@@@Z
 #include "Owner14b7c80.h"
 
-// Writes the number that stands for nothing.
+// Writes the number with all bits set.
+// guess: it stands for nothing.
 // guess: a member function, as its first argument is not used.
 void Owner14b7c80::Function14b7c80(BSStorage& a_storage)
 {

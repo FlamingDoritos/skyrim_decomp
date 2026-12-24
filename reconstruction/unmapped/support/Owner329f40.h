@@ -9,9 +9,6 @@
 
 #include <cstdint>
 
-constexpr std::uint32_t kTagGNAM = 0x4D414E47;  // the characters of the name
-constexpr std::uint32_t kTagSNAM = 0x4D414E53;  // the characters of the name
-
 class Form329f40;
 
 class Owner329f40

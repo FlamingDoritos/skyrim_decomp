@@ -11,7 +11,7 @@
 
 struct Numbers3ca5d0
 {
-    // Turns the bytes of the last three numbers around; the first two words are not numbers of four bytes.
+    // Turns the bytes of the last three numbers around; the first two are left as they are.
     void Swap()
     {
         for (std::uint32_t i = 0; i < 3; ++i) {

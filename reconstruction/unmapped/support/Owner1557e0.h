@@ -9,10 +9,6 @@
 
 #include <cstdint>
 
-constexpr std::uint32_t kTagETYP = 0x50595445;  // the characters of the name
-constexpr std::uint32_t kTagMDOB = 0x424F444D;  // the characters of the name
-constexpr std::uint32_t kTagDESC = 0x43534544;  // the characters of the name
-
 class Form1557e0;
 
 class Part1557e0

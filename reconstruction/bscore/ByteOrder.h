@@ -41,10 +41,7 @@ public:
     }
 
 private:
-    // Every inlined copy in the image loads the value from memory and stores it back, also where a register still
-    // holds it, and the loops over such values are neither unrolled nor given one common pointer. Plain references,
-    // memcpy, unions, packed types and shifts were compiled as well; none of them keeps these accesses.
-    // volatile: the image reloads the value around each swap and never unrolls a loop of swaps
+    // volatile: the image loads the value again around each swap (0x146c20) and does not unroll a loop of swaps (0xcdce30, 0x4e4260)
     static void SwapNumber(volatile std::uint16_t& a_value)
     {
         a_value = _byteswap_ushort(a_value);  // turns the two bytes around

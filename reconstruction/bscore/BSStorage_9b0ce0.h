@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; community headers; CrashLogger PDB names).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSStorage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI STANDIN; partial: only what the reading and writing of single values needs. bscore/BSStorage.h declares the same class for its destructor and is being extended elsewhere; the two belong together
+// BSStorage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI STANDIN; partial: only what the reading and writing of single values needs; bscore/BSStorage.h declares the same class for its destructor
 // BSStorage::Read, BSStorage::Write: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the two slots
 // WriteBuffer, WriteBuffer::curPtr, BSStorage::swapBytes, BSStorage::buffer, BSStorage::bWriteToBuffer: CRASHLOGGER_PDB(59818@2026.10.24)
 // ReadValue, WriteValue, Reserve, a_value, a_size, a_to, a_from, value, status, to, Unk_01, Unk_02, Unk_03, unk00, unk08, unk0D, unk19: GUESS(low)

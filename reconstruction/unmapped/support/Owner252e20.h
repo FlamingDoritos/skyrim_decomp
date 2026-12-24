@@ -9,9 +9,6 @@
 
 #include <cstdint>
 
-constexpr std::uint32_t kTagRDSA = 0x41534452;  // the characters of the name
-constexpr std::uint32_t kTagRDMO = 0x4F4D4452;  // the characters of the name
-
 class Form252e20;
 
 class List252e20
