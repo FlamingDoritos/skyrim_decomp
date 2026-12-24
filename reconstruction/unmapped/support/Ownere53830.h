@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Parte53830, Ownere53830: GUESS(low) STANDIN
-// a_value, unk88, unk58, Functione53520, a_position, a_unused, unk00, unk50, unk60, Functione53830, a_offset, unk18, unk20, unk68, unk70, Set: GUESS(low)
+// a_value, unk88, unk58, Functione53520, a_position, a_unused, unk00, unk50, unk60, Functione53830, a_offset, unk18, unk20, unk68, unk70, Set, IsSet, a_flag: GUESS(low)
 #pragma once
 
 #include <cstdint>
