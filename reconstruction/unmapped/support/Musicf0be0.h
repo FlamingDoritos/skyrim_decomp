@@ -7,9 +7,6 @@
 
 #include <cstdint>
 
-template <class T>
-class Arrayf0be0;
-
 class Allocatorce0cb0
 {
 public:

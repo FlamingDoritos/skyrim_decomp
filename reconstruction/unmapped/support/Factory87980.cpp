@@ -11,5 +11,3 @@
 
 // Enters the factory in its table when the program starts, and takes it out at the end.
 Factory87980 g_factory20b2ff0;
-
-

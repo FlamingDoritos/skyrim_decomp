@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Body1072ae0, Skeleton1072ae0, Data1072ae0, Owner1072ae0: GUESS(low) STANDIN
-// Functionb4aff0, unk00, unk30, unk10, unk18, unk38, unk40, Function1072ae0, unk50, count, i, index, body: GUESS(low)
+// Functionb4aff0, unk00, unk30, unk10, unk18, unk38, unk40, Function1072ae0, unk50, count, i, Get, a_index: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -21,6 +21,8 @@ struct Skeleton1072ae0
 
 struct Data1072ae0
 {
+    Body1072ae0* Get(int a_index) const { return a_index < 0 ? nullptr : unk10[a_index]; }
+
     std::uint8_t unk00[0x10];      // 00
     Body1072ae0* const* unk10;     // 10
     std::uint8_t unk18[0x18];      // 18

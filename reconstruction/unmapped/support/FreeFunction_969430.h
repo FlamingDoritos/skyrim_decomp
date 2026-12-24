@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Menu969430, Manager969430, Input969430, Value969430, Params969430: GUESS(low) STANDIN
-// Function9718d0, a_name, Function1170450, Functioncefd60, a_value, unk08, unk10, unk00, unk18, unk20, unk28, unk30, g_manager369b060, g_input31a5690, Function969430, a_params, IsManaged, GetText, menu: GUESS(low)
+// Function9718d0, a_name, Function1170450, Functioncefd60, a_value, unk08, unk10, unk00, unk18, unk20, unk28, unk30, g_manager369b060, g_input31a5690, Function969430, a_params, IsManaged, GetText, menu, text, managed: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -29,14 +29,14 @@ struct Value969430
 {
     bool IsManaged() const { return (unk08 >> 6) & 1; }
     // a managed string is reached through one more pointer
-    const char* GetText() const { return IsManaged() ? *unk10.unk08 : unk10.unk00; }
+    const char* GetText() const { return IsManaged() ? *unk10.managed : unk10.text; }
 
     void* unk00;          // 00
     std::uint32_t unk08;  // 08
     union
     {
-        const char* unk00;
-        const char* const* unk08;
+        const char* text;
+        const char* const* managed;
     } unk10;  // 10
 };
 

@@ -7,7 +7,7 @@
 // CI hash: 0x8540a0 ?Function8540a0@Owner8540a0@@QEAAXPEAX@Z
 #include "Owner8540a0.h"
 
-// Updates the items and adds up their sizes.
+// guess: updates the items and adds up their sizes.
 void Owner8540a0::Function8540a0(void* a_data)
 {
     unk5C = 0;

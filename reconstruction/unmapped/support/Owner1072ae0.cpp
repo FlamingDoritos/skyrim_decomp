@@ -12,8 +12,7 @@ void Owner1072ae0::Function1072ae0()
 {
     const int count = unk50 ? unk50->unk40->unk30 : 0;
     for (int i = 0; i < count; ++i) {
-        const int index = unk50->unk30[i];
-        Body1072ae0* const body = index < 0 ? nullptr : unk50->unk10[index];
-        body->Functionb4aff0();
+        // NOTE: original does not test the body, although there may be none
+        unk50->Get(unk50->unk30[i])->Functionb4aff0();
     }
 }

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Optional1259880, Value1259880, Token1259880, Owner1259880: GUESS(low) STANDIN
-// unk08, unk00, unk0000, unk410, unk420, unk0430, unk440, unk0448, unk1878: GUESS(low)
+// unk08, unk00, unk0000, unk410, unk420, unk0430, unk440, unk0448, unk1878, Reset: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -12,14 +12,20 @@ template <class T>
 class Optional1259880
 {
 public:
-    ~Optional1259880()
+    ~Optional1259880() { Reset(); }
+
+    void Reset()
     {
         if (unk08) {
+            unk00.~T();
             unk08 = false;
         }
     }
 
-    T unk00;     // 00
+    union
+    {
+        T unk00;  // 00
+    };
     bool unk08;  // 08
 };
 

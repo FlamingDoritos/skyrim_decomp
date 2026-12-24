@@ -11,5 +11,3 @@
 
 // Adds the listener to its event source when the program starts, and removes it at the end.
 Listener1a870 g_listener207bb38;
-
-

@@ -13,7 +13,7 @@ bool Function547c60(Source547c60* a_source, void* a_data)
     bool result = false;
     Pointer547c60 object;
     if (a_source->Unk_02(object)) {
-        Visitor547c60 visitor(a_data, result);
+        Visitor547c60 visitor(a_data, false);
         object.unk00->Function549d10(visitor);
         result = visitor.unk08;
     }
