@@ -5,7 +5,7 @@
 // unk00, unk08, Function9c94f0, a_saver, unk10, unk14, Function9c86d0, a_storage, saver, saved: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_9b0ce0.h"
+#include "bscore/BSStorage_14c50d0.h"
 
 #include <cstdint>
 

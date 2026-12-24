@@ -1,14 +1,56 @@
 // Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Owner9ad950: GUESS(low) STANDIN
-// Function9ad950, a_storage, unk00, unk04, unk08, unk0C, unk10, g_machine21a36e0, unk210, read: GUESS(low)
+// Object9ad950, Pointer9ad950, Machine9ad950, Owner9ad950: GUESS(low) STANDIN
+// Function9ad950, a_storage, a_object, old, unk00, unk04, unk08, unk0C, unk10, g_machine21a36e0, unk210, read: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_9b0ce0.h"
-#include "unmapped/support/Owner9c1ba0.h"
+#include "bscore/BSStorage_14c50d0.h"
 
 #include <cstdint>
+#include <intrin.h>
+
+class Object9ad950
+{
+public:
+    virtual ~Object9ad950();  // 00
+
+    long unk08;  // 08
+};
+
+// partial: the destructor that gives the reference back is not declared
+struct Pointer9ad950
+{
+    Pointer9ad950& operator=(Object9ad950* a_object)
+    {
+        if (a_object != unk00) {
+            Object9ad950* const old = unk00;
+            if (a_object) {
+                // threads share the count, so it is raised atomically
+                _InterlockedIncrement(&a_object->unk08);
+            }
+            unk00 = a_object;
+            if (old) {
+                // threads share the count, so it is lowered atomically
+                if (_InterlockedExchangeAdd(&old->unk08, -1) == 1) {
+                    delete old;
+                }
+            }
+        }
+        return *this;
+    }
+
+    Object9ad950* unk00;  // 00
+};
+
+class Machine9ad950
+{
+public:
+    std::uint8_t unk00[0x210];  // 00
+    Object9ad950* unk210;  // 210
+};
+
+extern Machine9ad950* g_machine21a36e0;
 
 class Owner9ad950
 {
@@ -19,5 +61,5 @@ public:
     std::uint32_t unk04;  // 04
     std::uint32_t unk08;  // 08
     std::uint8_t unk0C[0x4];  // 0C
-    Pointer9c1ba0 unk10;  // 10
+    Pointer9ad950 unk10;  // 10
 };

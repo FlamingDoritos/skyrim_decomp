@@ -5,9 +5,9 @@
 // Function9d1b80, a_storage, a_value, Function9cfa00, Functiona436b0, unk10, unk14, unk18, unk1C, unk20, Function9b2890, g_machine21a36e0, unk210, read: GUESS(low)
 #pragma once
 
-#include "bscore/BSStorage_9b0ce0.h"
+#include "bscore/BSStorage_14c50d0.h"
+#include "unmapped/support/Owner9ad950.h"
 #include "unmapped/support/Owner9b2890.h"
-#include "unmapped/support/Owner9c1ba0.h"
 
 #include <cstdint>
 
@@ -23,5 +23,5 @@ public:
     std::uint32_t unk14;  // 14
     std::uint32_t unk18;  // 18
     std::uint8_t unk1C[0x4];  // 1C
-    Pointer9c1ba0 unk20;  // 20
+    Pointer9ad950 unk20;  // 20
 };

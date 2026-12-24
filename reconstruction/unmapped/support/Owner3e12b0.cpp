@@ -12,7 +12,7 @@
 bool Owner3e12b0::Function3e12b0(BSStorage& a_storage)
 {
     bool read = Function2fe9c0(a_storage);
-    Packed3acbb0 packed;
+    Packed3e12b0 packed;
     read = read && a_storage.Read(sizeof(packed), &packed) == 0;
     unk10 = packed.Function632cc0();
     return read && a_storage.ReadValue(unk14) == 0 && ReadByte(a_storage) == 0;
