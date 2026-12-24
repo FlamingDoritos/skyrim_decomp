@@ -1,0 +1,11 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original, from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// Adapted bodies: none
+// 0x1791420 g_pointers3210e40 (teardown)
+// CI hash: 0x1791420 ??__Fg_pointers3210e40@@YAXXZ
+#include "PointerList1791420.h"
+
+// Frees the list when the program ends.
+PointerList1791420 g_pointers3210e40;
