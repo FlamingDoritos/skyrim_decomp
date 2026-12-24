@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// Color132dc0, Owner132dc0: GUESS(low) STANDIN
+// Color132dc0, Owner132dc0: GUESS(low) STANDIN; one owner for both functions is a guess, they do the same
 // unk00, unk01, unk02, unk03, Function132dc0, a_color, a_last, Function132dd0: GUESS(low)
 #pragma once
 

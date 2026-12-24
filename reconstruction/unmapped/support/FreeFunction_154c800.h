@@ -18,6 +18,7 @@ struct Vector154c800
 };
 
 // Puts four numbers into the buffer.
+// guess: one helper for both functions; that it takes the numbers one by one is a guess as well.
 inline void PutConstant(ConstantBuffer154be50& a_buffer, std::uint32_t a_place, float a_first, float a_second, float a_third, float a_fourth)
 {
     float* const to = &a_buffer.data[a_place];

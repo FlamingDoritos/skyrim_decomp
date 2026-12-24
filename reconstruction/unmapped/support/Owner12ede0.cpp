@@ -7,7 +7,8 @@
 // CI hash: 0x12ede0 ?Function12ede0@Owner12ede0@@QEAAXXZ
 #include "Owner12ede0.h"
 
-// Takes the last value away.
+// Moves its pointer back by one value.
+// guess: the pointer is the end of a list, so this takes the last value away.
 void Owner12ede0::Function12ede0()
 {
     --unk08;

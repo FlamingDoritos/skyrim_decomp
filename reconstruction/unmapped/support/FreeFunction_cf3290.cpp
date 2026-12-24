@@ -13,25 +13,25 @@
 // CI hash: 0xcf32c0 ?Functioncf32c0@@YANN@Z
 #include "FreeFunction_cf3290.h"
 
-// guess: turns pixels into the unit of the player, which is a twentieth of one.
+// guess: turns pixels into the unit of the Flash player, which is a twentieth of one.
 float Functioncf3290(float a_value)
 {
     return a_value * 20.0f;
 }
 
-// guess: turns pixels into the unit of the player, which is a twentieth of one.
+// guess: turns pixels into the unit of the Flash player, which is a twentieth of one.
 double Functioncf32a0(double a_value)
 {
     return a_value * 20.0;
 }
 
-// guess: turns the unit of the player into pixels.
+// guess: turns the unit of the Flash player into pixels.
 float Functioncf32b0(float a_value)
 {
     return a_value / 20.0f;
 }
 
-// guess: turns the unit of the player into pixels.
+// guess: turns the unit of the Flash player into pixels.
 double Functioncf32c0(double a_value)
 {
     return a_value / 20.0;

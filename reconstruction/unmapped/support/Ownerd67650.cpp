@@ -7,7 +7,7 @@
 // CI hash: 0xd67650 ?Functiond67650@Ownerd67650@@QEAAXXZ
 #include "Ownerd67650.h"
 
-// Clears three bytes.
+// Clears two small numbers.
 void Ownerd67650::Functiond67650()
 {
     unk70 = 0;

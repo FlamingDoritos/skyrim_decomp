@@ -7,7 +7,8 @@
 // CI hash: 0x12ed30 ?Function12ed30@Owner12ed30@@QEBAPEA_KXZ
 #include "Owner12ed30.h"
 
-// Gives the place of the last value.
+// Gives the place before the one its pointer leads to.
+// guess: the pointer is the end of a list, so this is the last value.
 std::uint64_t* Owner12ed30::Function12ed30() const
 {
     return unk08 - 1;

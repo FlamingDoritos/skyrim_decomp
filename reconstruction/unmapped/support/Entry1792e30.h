@@ -5,6 +5,7 @@
 // unk00, g_entries3220a10: GUESS(low)
 #pragma once
 
+// Only the size of an entry is known; the field stands for it.
 class Entry1792e30
 {
 public:

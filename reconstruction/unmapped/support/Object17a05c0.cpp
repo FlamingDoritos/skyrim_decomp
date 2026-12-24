@@ -7,6 +7,5 @@
 // CI hash: 0x17a05c0 ??__Fg_object20b8bc0@@YAXXZ
 #include "Object17a05c0.h"
 
-// Ends the object when the program ends.
-// guess: the function at 0x7dcff0 clears it.
+// Destroys the array when the program ends.
 Object17a05c0 g_object20b8bc0;

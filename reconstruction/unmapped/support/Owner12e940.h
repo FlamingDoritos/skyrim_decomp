@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// Owner12e940: GUESS(low) STANDIN
+// Owner12e940: GUESS(low) STANDIN; the same function as in Owner12e9c0, most likely one template for two types
 // Function12e940, a_count, unk00: GUESS(low)
 #pragma once
 

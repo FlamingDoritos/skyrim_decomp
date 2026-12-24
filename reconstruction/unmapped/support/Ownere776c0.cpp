@@ -7,8 +7,8 @@
 // CI hash: 0xe776c0 ?Functione776c0@Ownere776c0@@QEBAIH@Z
 #include "Ownere776c0.h"
 
-// Tells whether its number is below another one.
-// guess: the source asks for the sign of the difference; a comparison would give another result after an overflow.
+// Tells whether its number minus another one is negative.
+// guess: this is how it tells which of the two is lower.
 std::uint32_t Ownere776c0::Functione776c0(std::int32_t a_value) const
 {
     return unk28 - a_value < 0;
