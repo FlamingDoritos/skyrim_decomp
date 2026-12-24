@@ -9,6 +9,7 @@
 
 constexpr std::uint8_t kActorType502680 = 0x3E;
 
+// the type of the members is unknown; they are copied like whole numbers
 struct Vector502680
 {
     Vector502680(const Vector502680& a_other) :

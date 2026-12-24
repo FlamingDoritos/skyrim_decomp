@@ -10,6 +10,6 @@
 // Goes back to the default number and vector.
 void Owner441ef0::Function441ef0()
 {
-    unk00 = g_default219e55c;
+    unk00 = g_none219e55c;
     unk04 = g_vector331c458;
 }

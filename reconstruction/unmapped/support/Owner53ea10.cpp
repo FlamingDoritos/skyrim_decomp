@@ -10,7 +10,7 @@
 // Turns a place in a square of five by five around the centre into one number.
 std::uint16_t Owner53ea10::Function53ea10() const
 {
-    if (static_cast<std::uint32_t>(unk00 + 2) <= 4 && static_cast<std::uint32_t>(unk04 + 2) <= 4) {
+    if (unk00 >= -2 && unk00 <= 2 && unk04 >= -2 && unk04 <= 2) {
         return static_cast<std::uint16_t>((unk04 + 2) * 5 + unk00 + 2);
     }
     return 0xFFFF;

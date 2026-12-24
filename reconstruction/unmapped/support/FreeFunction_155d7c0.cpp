@@ -14,7 +14,7 @@ std::int32_t Function155d7c0()
     if (g_bits20d8ff8) {
         std::uint32_t mask = 1;
         while (!(mask & g_bits20d8ff8)) {
-            mask += mask;
+            mask <<= 1;
             ++index;
         }
         g_bits20d8ff8 &= ~mask;

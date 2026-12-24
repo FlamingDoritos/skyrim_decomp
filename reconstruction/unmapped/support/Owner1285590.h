@@ -1,17 +1,13 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// Text1285590, Owner1285590: GUESS(low) STANDIN
-// Function10d710, a_text, Function1285590, a_code, a_unused, unk00, unk08, unk10, text, code: GUESS(low)
+// Owner1285590: GUESS(low) STANDIN
+// Function1285590, a_code, a_unused, a_text, unk00, unk08, unk10, Function10d710, text, code: GUESS(low)
 #pragma once
 
-#include <cstdint>
+#include "Owner10f8f0.h"
 
-class Text1285590
-{
-public:
-    void Function10d710(const char* a_text);  // callee at 0x10d710
-};
+#include <cstdint>
 
 class Owner1285590
 {
@@ -20,5 +16,5 @@ public:
 
     void* unk00;  // 00
     std::int32_t* unk08;  // 08
-    Text1285590* unk10;  // 10
+    Text10f8f0* unk10;  // 10
 };

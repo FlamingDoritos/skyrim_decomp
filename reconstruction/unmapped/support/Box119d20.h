@@ -5,7 +5,6 @@
 // a_first, a_second, unk00, unk04, Function119d20, Function119da0, Function11a3a0, a_center, Function11ade0, Function12c690, a_offset, Function12def0, a_amount, Function12e0f0, Function12e5d0, unk08, unk0C, offset, left, right, top, bottom: GUESS(low)
 #pragma once
 
-// guess: the two sides of a box on each axis, the lower ones first.
 struct Point119d20
 {
     Point119d20(float a_first, float a_second) :
@@ -18,6 +17,7 @@ struct Point119d20
     float unk04;  // 04
 };
 
+// guess: the two sides of a box on each axis, the lower ones first.
 struct Box119d20
 {
     Box119d20& Function119d20(float a_first, float a_second);

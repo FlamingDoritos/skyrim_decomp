@@ -14,6 +14,6 @@ void Owner1285590::Function1285590(const std::int32_t& a_code, void* a_unused, c
     const std::int32_t code = a_code;
     *unk08 = code;
     if (code == 0 && text && *text) {
-        unk10->Function10d710(text);
+        unk10->Function10d710(text, 0);
     }
 }

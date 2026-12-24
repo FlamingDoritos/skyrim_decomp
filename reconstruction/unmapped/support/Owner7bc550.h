@@ -2,8 +2,10 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Handle7bc550, Owner7bc550: GUESS(low) STANDIN
-// a_value, unk00, g_none219e55c, Function7bc550, unk18, unk20, unk28, unk2C, unk30, unk34, unk38, next: GUESS(low)
+// a_value, unk00, Function7bc550, unk18, unk20, unk28, unk2C, unk30, unk34, unk38, g_none219e55c, next: GUESS(low)
 #pragma once
+
+#include "Owner441ef0.h"
 
 #include <cstdint>
 
@@ -16,8 +18,6 @@ struct Handle7bc550
 
     std::uint32_t unk00;  // 00
 };
-
-extern std::uint32_t g_none219e55c;
 
 class Owner7bc550
 {

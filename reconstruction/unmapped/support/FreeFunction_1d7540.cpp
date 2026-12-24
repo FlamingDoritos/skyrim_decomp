@@ -10,24 +10,26 @@
 #include "FreeFunction_1d7540.h"
 
 // Gives the entry of the first table, or of the one that follows it.
+// NOTE: original does not refuse a negative index, which reads in front of the second table.
 void* Function1d7540(std::int32_t a_index)
 {
     if (static_cast<std::uint32_t>(a_index) < kFirstCount1d7540) {
         return g_table207b200[a_index];
     }
-    if (a_index < 13) {
+    if (a_index < kCount1d7540) {
         return g_table2078018[a_index - kFirstCount1d7540];
     }
     return nullptr;
 }
 
 // Gives the entry of the second table, or of the one that follows it.
+// NOTE: original does not refuse a negative index, which reads in front of the second table.
 void* Function1d7580(std::int32_t a_index)
 {
     if (static_cast<std::uint32_t>(a_index) < kFirstCount1d7540) {
         return g_table207b250[a_index];
     }
-    if (a_index < 13) {
+    if (a_index < kCount1d7540) {
         return g_table2078018[a_index - kFirstCount1d7540];
     }
     return nullptr;

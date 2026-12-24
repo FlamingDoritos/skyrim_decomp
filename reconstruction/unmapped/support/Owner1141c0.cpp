@@ -13,34 +13,12 @@
 // guess: a member function, as its first argument is not used.
 Iterator1141c0 Owner1141c0::Function1141c0(const std::uint64_t& a_key)
 {
-    Node1141c0* node = g_tree369ad38;
-    Node1141c0* next = node->unk08;
-    while (!next->unk19) {
-        if (next->unk20 < a_key) {
-            next = next->unk10;
-        }
-        else {
-            node = next;
-            next = next->unk00;
-        }
-    }
-    return Iterator1141c0(node);
+    return Iterator1141c0(Find1141c0(a_key));
 }
 
 // Finds the same entry and gives its node.
 // guess: a member function, as its first argument is not used.
 Node1141c0* Owner1141c0::Function1156c0(const std::uint64_t& a_key)
 {
-    Node1141c0* node = g_tree369ad38;
-    Node1141c0* next = node->unk08;
-    while (!next->unk19) {
-        if (next->unk20 < a_key) {
-            next = next->unk10;
-        }
-        else {
-            node = next;
-            next = next->unk00;
-        }
-    }
-    return node;
+    return Find1141c0(a_key);
 }

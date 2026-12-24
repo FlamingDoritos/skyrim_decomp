@@ -2,13 +2,12 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // SmallArray2fc210, Element2fc210, Element36deb0, Element5e6af0, Element5ebde0, Element79b900, Element79b930, Element8fcb20, Element929090, Elementcd4790, Elementcd47c0, Elementcd47f0, Elementcdb4e0, Element1245540, Element122f140, Element124af10: GUESS(low) STANDIN
-// a_item, unk00, unk04, Iterator, heap, local, GetData, End, Count: GUESS(low)
+// a_item, unk00, unk08_inside, unk08_block, unk04, Iterator, unkAfter, GetData, End, Count: GUESS(low)
 #pragma once
 
 #include <cstdint>
 
 // An array that keeps up to Count elements in itself and more of them in a block of their own.
-// guess: BSTSmallArray (bscore/BSTArray.h) has the same layout; which class this one was is unknown.
 template <class T, std::uint32_t Count>
 class SmallArray2fc210
 {
@@ -27,23 +26,23 @@ public:
     // The elements, wherever they are kept.
     T* GetData()
     {
-        return unk00 < 0 ? reinterpret_cast<T*>(local) : heap;
+        return unk00 < 0 ? reinterpret_cast<T*>(unk08_inside) : unk08_block;
     }
 
     // Gives the position after the last element.
     Iterator End()
     {
-        return unkSize == 0 ? Iterator(nullptr) : Iterator(GetData() + unkSize);
+        return unkAfter == 0 ? Iterator(nullptr) : Iterator(GetData() + unkAfter);
     }
 
     std::int32_t unk00;  // 00; negative while the elements are kept in the array itself
     std::uint32_t unk04;  // 04
     union
     {
-        T* heap;
-        std::uint8_t local[Count * sizeof(T)];
+        T* unk08_block;
+        std::uint8_t unk08_inside[Count * sizeof(T)];
     };  // 08
-    std::uint32_t unkSize;  // after the elements; how many are in use
+    std::uint32_t unkAfter;  // after the elements; how many are in use
 };
 
 // The elements; only their sizes are known.

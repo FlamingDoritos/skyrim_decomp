@@ -10,7 +10,7 @@
 // guess: sets or clears flags of one actor value.
 void Function443570(std::int32_t a_index, std::uint32_t a_flags, bool a_on)
 {
-    if (static_cast<std::uint32_t>(a_index) <= 163) {
+    if (a_index >= 0 && a_index <= 163) {
         Info443570* const info = g_list219dec8->unk08[a_index];
         if (info) {
             if (a_on) {
