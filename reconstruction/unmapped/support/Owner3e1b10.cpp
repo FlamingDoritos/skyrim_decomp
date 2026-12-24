@@ -7,7 +7,7 @@
 // CI hash: 0x3e1b10 ?Function3e1b10@Owner3e1b10@@QEAA_NPEAVTESFile@@@Z
 #include "Owner3e1b10.h"
 
-// Reads its flags when their chunk is next, goes on, and reads the number of its form in the same way; tells whether the file goes on.
+// Reads its flags when their chunk is next, goes on, and reads another number in the same way; tells whether the file goes on.
 bool Owner3e1b10::Function3e1b10(TESFile* a_file)
 {
     if (!a_file) {

@@ -41,7 +41,7 @@ public:
     }
 
 private:
-    // volatile: the image loads the value again around each swap (0x146c20) and does not unroll a loop of swaps (0xcdce30, 0x4e4260)
+    // volatile: the image loads the value again right after it was stored (0x1462a0, 0x146330) and does not unroll a loop of swaps (0x203fd0, 0xcdce30)
     static void SwapNumber(volatile std::uint16_t& a_value)
     {
         a_value = _byteswap_ushort(a_value);  // turns the two bytes around

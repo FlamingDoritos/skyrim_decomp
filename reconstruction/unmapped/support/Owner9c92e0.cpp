@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
@@ -7,7 +7,8 @@
 // CI hash: 0x9c92e0 ?Function9c92e0@Owner9c92e0@@QEAA_NAEAVBSStorage@@@Z
 #include "Owner9c92e0.h"
 
-// Writes the count of its table and then the entries; tells whether all of it worked.
+// Writes a number of its table and then the rest of it; tells whether all of it worked.
+// guess: the number is the count of the entries.
 bool Owner9c92e0::Function9c92e0(BSStorage& a_storage)
 {
     bool saved = a_storage.WriteValue(unk08.unk10) == 0;

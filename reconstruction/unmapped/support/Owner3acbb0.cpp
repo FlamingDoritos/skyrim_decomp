@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
@@ -7,7 +7,8 @@
 // CI hash: 0x3acbb0 ?Function3acbb0@Owner3acbb0@@QEAA_NAEAVBSStorage@@@Z
 #include "Owner3acbb0.h"
 
-// Reads the number of a form and another number, and tells whether that worked.
+// Reads two numbers and tells whether that worked.
+// guess: the first one, in three bytes, is the number of a form.
 bool Owner3acbb0::Function3acbb0(BSStorage& a_storage)
 {
     bool read = Function2fe9c0(a_storage);

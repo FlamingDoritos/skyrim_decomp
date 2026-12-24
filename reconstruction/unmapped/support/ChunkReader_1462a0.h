@@ -2,9 +2,8 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // ChunkReader, Read, ReadVector, Has, a_value, a_form, a_size, data, next, size, unk18, swapBytes, id, value: GUESS(low) STANDIN
-// TESFile: EXE_RTTI STANDIN; only a pointer is used
 // Vector1cec70, Value1462a0, Value1462d0, Value146300, Value14c270, Value14c430, Value14c460, Value14c490, Value14c4c0, Value14c4f0, Value14c520, Value14e5b0, Value17ab80, Value1e7320, Value1e7350, Value1e7380, Value28db00, Value28db30, Value3ed4e0, Value4a82d0, Value4a8340: GUESS(low) STANDIN; stand for unknown types of the given size, which may be numbers
-// unk00: GUESS(low)
+// unk00, unk04, unk08: GUESS(low)
 #pragma once
 
 #include "bscore/ByteOrder.h"
