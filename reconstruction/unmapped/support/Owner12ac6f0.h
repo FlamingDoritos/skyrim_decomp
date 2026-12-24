@@ -16,7 +16,9 @@ template <class T>
 class Optional12ac6f0
 {
 public:
-    // The check in Value() disappears here, but it leaves its mark: the image keeps an exception state around it.
+    // guess: the value is reached through a checked accessor. The exception data of 0x12ac6f0, and of the other functions
+    // that use this class, has a terminate state although this code calls nothing that throws; the check in Value(), which
+    // is always met here, gives such a state.
     ~Optional12ac6f0()
     {
         if (hasValue) {

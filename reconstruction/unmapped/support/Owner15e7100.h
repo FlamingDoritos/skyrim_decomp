@@ -2,20 +2,13 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Rect15e7100, Owner15e7100: GUESS(low) STANDIN
-// a_left, a_top, a_right, a_bottom, unk00, unk04, unk08, unk0C, a_other, a_x, a_y, Function15e7100, Move, rect: GUESS(low)
+// a_other, unk00, unk04, unk08, unk0C, a_x, a_y, Function15e7100, Move, rect: GUESS(low)
 #pragma once
 
 #include <cstdint>
 
 struct Rect15e7100
 {
-    Rect15e7100(float a_left, float a_top, float a_right, float a_bottom) :
-        unk00(a_left),
-        unk04(a_top),
-        unk08(a_right),
-        unk0C(a_bottom)
-    {
-    }
     Rect15e7100(const Rect15e7100& a_other) :
         unk00(a_other.unk00),
         unk04(a_other.unk04),

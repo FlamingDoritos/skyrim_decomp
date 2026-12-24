@@ -7,7 +7,8 @@
 // CI hash: 0x1291f80 ?Function1291f80@Owner1291f80@@QEAAXXZ
 #include "Owner1291f80.h"
 
-// Sets its two numbers and its text to one of the known cases.
+// Sets its two numbers and its text.
+// guess: the values stand for one of several known cases.
 void Owner1291f80::Function1291f80()
 {
     unk00 = 6;

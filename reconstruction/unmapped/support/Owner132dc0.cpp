@@ -9,14 +9,16 @@
 // CI hash: 0x132dd0 ?Function132dd0@Owner132dc0@@QEAAXUColor132dc0@@E@Z
 #include "Owner132dc0.h"
 
-// Takes a color over and sets its last value.
+// Takes four values over and sets the last one.
+// guess: they are a color.
 void Owner132dc0::Function132dc0(const Color132dc0& a_color, std::uint8_t a_last)
 {
     unk00 = a_color;
     unk00.unk03 = a_last;
 }
 
-// Takes a color over and sets its last value.
+// Takes four values over and sets the last one.
+// guess: they are a color.
 void Owner132dc0::Function132dd0(Color132dc0 a_color, std::uint8_t a_last)
 {
     unk00 = a_color;

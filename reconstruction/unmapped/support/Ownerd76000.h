@@ -14,6 +14,7 @@ public:
     std::int32_t Functiond76000() const;
 
     std::uint8_t unk00[0x20];  // 00
+    // guess: threads share the counters, as each one is read by itself before the values are used
     std::atomic<std::int32_t> unk20;  // 20
     std::atomic<std::int32_t> unk24;  // 24
 };

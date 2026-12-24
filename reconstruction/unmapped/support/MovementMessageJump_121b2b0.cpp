@@ -7,7 +7,7 @@
 // CI hash: 0x121b2b0 ??0MovementMessageJump@@QEAA@XZ
 #include "MovementMessageJump_121b2b0.h"
 
-// Starts without a reference.
+// Starts with a zero in its own member.
 MovementMessageJump::MovementMessageJump() :
     unk18(0)
 {

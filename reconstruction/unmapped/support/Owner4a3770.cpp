@@ -7,7 +7,8 @@
 // CI hash: 0x4a3770 ?Function4a3770@Owner4a3770@@QEAAXE@Z
 #include "Owner4a3770.h"
 
-// Holds a value of the eleventh kind from now on.
+// Takes a value over, with the number 11 beside it.
+// guess: the number tells the kind of the value.
 void Owner4a3770::Function4a3770(std::uint8_t a_value)
 {
     unk08 = 11;

@@ -18,7 +18,7 @@ struct Vector154c800
 struct Shader154c800
 {
     std::uint8_t unk00[0x40];  // 00
-    std::uint8_t unk40[1];  // 40
+    std::uint8_t unk40[1];  // 40, a table; its size is not known
 };
 
 extern Shader154c800* g_shader20cff50;

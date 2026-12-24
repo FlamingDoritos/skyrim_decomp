@@ -7,7 +7,7 @@
 
 #include <vector>
 
-// A list of pointers.
+// A list of pointers. guess: a class of its own; a plain std::vector<void*> gives the same code.
 class PointerList1791420 : public std::vector<void*>
 {
 };

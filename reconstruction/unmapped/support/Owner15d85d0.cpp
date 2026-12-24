@@ -7,7 +7,8 @@
 // CI hash: 0x15d85d0 ?Function15d85d0@Owner15d85d0@@QEAAXPEBEHPEAXI@Z
 #include "Owner15d85d0.h"
 
-// Reads from a block of bytes from now on.
+// Takes a block of bytes over and passes the flags on.
+// guess: the bytes are read from here on.
 void Owner15d85d0::Function15d85d0(const std::uint8_t* a_data, std::int32_t a_size, void* a_unused, std::uint32_t a_flags)
 {
     unk20 = a_data;

@@ -7,7 +7,8 @@
 // CI hash: 0x1624e70 ?Function1624e70@Owner1624e70@@QEAAXPEAX@Z
 #include "Owner1624e70.h"
 
-// Sets its pointer and lets the object react to it.
+// Sets its pointer and calls one of its virtual functions.
+// guess: there the object reacts to the new pointer.
 void Owner1624e70::Function1624e70(void* a_value)
 {
     unk58 = a_value;

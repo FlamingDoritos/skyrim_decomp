@@ -7,7 +7,8 @@
 // CI hash: 0xcbf220 ?Functioncbf220@Ownercbf220@@QEBA_JXZ
 #include "Ownercbf220.h"
 
-// Gives the first place that is in use, or the place after the last one.
+// Gives the first place whose number is not -1, or the place after the last one.
+// guess: such a place is in use.
 std::int64_t Ownercbf220::Functioncbf220() const
 {
     std::int32_t index = 0;

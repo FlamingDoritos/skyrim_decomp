@@ -33,9 +33,10 @@ class Arraybd2b0 : public Storagebd2b0, public Countbd2b0
 {
 public:
     Arraybd2b0() {}
-    ~Arraybd2b0();
+    ~Arraybd2b0();  // at 0x3eb2c0 for the first type, at 0x9727f0 for the second, inlined for the third
 };
 
+// guess: three types of items, as each array is ended in its own way.
 class Firstbd2b0;
 class Secondbd2b0;
 class Thirdbd2b0;
@@ -43,7 +44,7 @@ class Thirdbd2b0;
 struct Arraysbd2b0
 {
     Arraysbd2b0() {}
-    ~Arraysbd2b0();
+    ~Arraysbd2b0();  // inlined in the teardown at 0x17a9640
 
     Arraybd2b0<Firstbd2b0> unk00;  // 00
     Arraybd2b0<Secondbd2b0> unk18;  // 18

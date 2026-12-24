@@ -14,5 +14,6 @@ public:
     bool Functione145d0() const;
 
     std::uint8_t unk00[0xC];  // 00
+    // guess: threads share the counter, as it is read by itself before the value is used
     std::atomic<std::int32_t> unk0C;  // 0C
 };

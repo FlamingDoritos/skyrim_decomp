@@ -7,8 +7,9 @@
 
 #include <cstdint>
 
-// The functor is BSTArrayAllocatorFunctor<BSTSmallArrayHeapAllocator<12>> by its run-time type information. The names here
-// differ, as bscore/BSTArray.h declares other parts of the same types.
+// The run-time type information names the functor of 0x91e660: BSTArrayAllocatorFunctor<BSTSmallArrayHeapAllocator<12>>;
+// 0x1245450 has the same one with 4. bscore/BSTArray.h of this project uses these names for its own declarations, whose
+// file was searched for them and not used here, so the types have other names.
 class ArrayBase91e660
 {
 public:
@@ -30,6 +31,7 @@ struct Functor91e660 : public ArrayBase91e660::IFunctor
         unk08(a_allocator)
     {
     }
+    // guess: the functor has a destructor of its own
     ~Functor91e660() {}
     virtual bool Unk_00(std::uint32_t a_count, std::uint32_t a_size) const;  // 00
 

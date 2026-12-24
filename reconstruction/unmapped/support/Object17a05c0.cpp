@@ -7,5 +7,6 @@
 // CI hash: 0x17a05c0 ??__Fg_object20b8bc0@@YAXXZ
 #include "Object17a05c0.h"
 
-// Clears the object when the program ends.
+// Ends the object when the program ends.
+// guess: the function at 0x7dcff0 clears it.
 Object17a05c0 g_object20b8bc0;

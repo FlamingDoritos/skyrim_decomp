@@ -10,6 +10,6 @@
 // Asks its object while no other thread can use it.
 std::uint64_t Owner117d840::Function117d840()
 {
-    Guard117d840 guard(&unk98);
+    Guard117d290 guard(&unk98);
     return unkC8->Function1194080();
 }

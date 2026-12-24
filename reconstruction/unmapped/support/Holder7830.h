@@ -32,13 +32,14 @@ class Array7830 : public Storage7830, public Count7830
 {
 public:
     Array7830() {}
-    ~Array7830();
+    ~Array7830();  // see the holder
 };
 
+// guess: the array stands alone in an object.
 struct Holder7830
 {
     Holder7830() {}
-    ~Holder7830();
+    ~Holder7830();  // at 0x10bf00; guess: it may also be the one of the array
 
     Array7830 unk00;  // 00
 };

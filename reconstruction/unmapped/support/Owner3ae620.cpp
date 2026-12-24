@@ -7,7 +7,8 @@
 // CI hash: 0x3ae620 ?Function3ae620@Owner3ae620@@QEAAXI@Z
 #include "Owner3ae620.h"
 
-// Holds a value of the first kind from now on.
+// Takes a value over, with the number 1 beside it.
+// guess: the number tells the kind of the value.
 void Owner3ae620::Function3ae620(std::uint32_t a_value)
 {
     unk00 = 1;

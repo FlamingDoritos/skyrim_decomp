@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing and its run-time type information; the F3 sibling is cited only as a resemblance note and was not opened).
+// Source exposure: mixed (the pinned image listing and its run-time type information; the F3 sibling is cited only because the origin check of the project reported a resemblance; it was not opened).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // hkpAllCdPointCollector, hkpCdPointCollector: EXE_RTTI STANDIN; partial
