@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Object9ad950, Pointer9ad950, Global9ad950, Owner9ad950: GUESS(low) STANDIN
@@ -18,9 +18,10 @@ public:
     long unk08;  // 08
 };
 
-// partial: the destructor that gives the reference back is not declared
 struct Pointer9ad950
 {
+    ~Pointer9ad950();  // guess: gives the reference back; no function here ends such a pointer
+
     // Holds another object: counts it first, then lets go of the old one.
     Pointer9ad950& operator=(Object9ad950* a_object)
     {

@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // a_numbers, a_count, Functioncdce30, a_data, a_size, a_bits, SwapAll, i, count: GUESS(low)

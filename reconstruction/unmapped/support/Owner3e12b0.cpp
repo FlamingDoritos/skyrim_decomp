@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations, run-time type information and CrashLogger PDB names through the included shared header; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
@@ -15,5 +15,5 @@ bool Owner3e12b0::Function3e12b0(BSStorage& a_storage)
     Packed3e12b0 packed;
     read = read && a_storage.Read(sizeof(packed), &packed) == 0;
     unk10 = packed.Function632cc0();
-    return read && a_storage.ReadValue(unk14) == 0 && ReadByte(a_storage) == 0;
+    return read && a_storage.ReadValue(unk14) == 0 && a_storage.ReadValue(unk16) == 0;
 }

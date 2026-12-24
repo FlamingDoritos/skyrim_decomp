@@ -1,6 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (community declarations through the included gamebryo/nimain/NiQuatTransform.h; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x1462a0 ChunkReader::Read<Value1462a0>
 // CI hash: 0x1462a0 ??$Read@UValue1462a0@@@ChunkReader@@QEAAXAEAUValue1462a0@@@Z
@@ -42,8 +42,8 @@
 // CI hash: 0x4a82d0 ??$Read@UValue4a82d0@@@ChunkReader@@QEAAXAEAUValue4a82d0@@@Z
 // 0x4a8340 ChunkReader::Read<Value4a8340>
 // CI hash: 0x4a8340 ??$Read@UValue4a8340@@@ChunkReader@@QEAAXAEAUValue4a8340@@@Z
-// 0x1cec70 ChunkReader::ReadVector
-// CI hash: 0x1cec70 ?ReadVector@ChunkReader@@QEAAXAEAUVector1cec70@@@Z
+// 0x1cec70 ChunkReader::ReadPoint
+// CI hash: 0x1cec70 ?ReadPoint@ChunkReader@@QEAAXAEAVNiPoint3@@@Z
 // Adapted bodies: none.
 #include "ChunkReader_1462a0.h"
 
@@ -69,18 +69,15 @@ template void ChunkReader::Read<Value3ed4e0>(Value3ed4e0&);
 template void ChunkReader::Read<Value4a82d0>(Value4a82d0&);
 template void ChunkReader::Read<Value4a8340>(Value4a8340&);
 
-// Reads three numbers at once. They stay as they were when the contents have ended.
-void ChunkReader::ReadVector(Vector1cec70& a_value)
+// Copies the next three numbers, turns them around when the contents have the other byte order, and moves on.
+void ChunkReader::ReadPoint(NiPoint3& a_value)
 {
     if (Has(sizeof(a_value))) {
-        const Vector1cec70* const value = reinterpret_cast<const Vector1cec70*>(next);
-        a_value.unk00 = value->unk00;
-        a_value.unk04 = value->unk04;
-        a_value.unk08 = value->unk08;
+        a_value = *reinterpret_cast<const NiPoint3*>(next);
         if (swapBytes) {
-            ByteOrder::Swap(a_value.unk00);
-            ByteOrder::Swap(a_value.unk04);
-            ByteOrder::Swap(a_value.unk08);
+            ByteOrder::Swap(a_value.x);
+            ByteOrder::Swap(a_value.y);
+            ByteOrder::Swap(a_value.z);
         }
         next += sizeof(a_value);
     }

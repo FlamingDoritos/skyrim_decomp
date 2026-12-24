@@ -1,11 +1,11 @@
-// Source exposure: mixed (names and declarations from community headers; base classes, sizes and the compared functions from the pinned image; CrashLogger PDB names).
+// Source exposure: mixed (names and declarations from community headers; base classes, sizes and the compared functions from the pinned image; CrashLogger PDB names; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStorage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
-// BSStorage::~BSStorage, BSStorage::Read, BSStorage::Write, BSStorage::unk08: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSStorage::~BSStorage, BSStorage::Read, BSStorage::Write, BSStorage::unk08, BSStorage::unk0D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // WriteBuffer, WriteBuffer::curPtr: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; only the member that is used
 // BSStorage::swapBytes, BSStorage::buffer, BSStorage::bWriteToBuffer: CRASHLOGGER_PDB(59818@2026.10.24)
-// ReadValue, WriteValue, Reserve, a_value, a_size, a_to, a_from, value, status, to, Unk_01, Unk_02, Unk_03, unk00, unk0D, unk19: GUESS(low)
+// ReadValue, WriteValue, Reserve, a_value, a_size, a_to, a_from, value, status, to, Unk_01, Unk_02, Unk_03, unk00, unk19: GUESS(low)
 #pragma once
 
 #include "ByteOrder.h"
@@ -31,7 +31,7 @@ public:
     virtual std::int32_t Read(std::uint32_t a_size, void* a_to);  // 04
     virtual std::int32_t Write(std::uint32_t a_size, const void* a_from);  // 05
 
-    // Makes room in the buffer.
+    // guess: makes room in the buffer.
     std::int32_t Reserve(std::uint32_t a_size);  // callee at 0x2fec00
 
     // Reads one value in the byte order of the storage.
@@ -51,6 +51,7 @@ public:
 };
 static_assert(sizeof(BSStorage) == 0x20, "BSStorage size");
 
+// Reads one value and turns it around when the storage has the other byte order. After an error the value stays as it was.
 template <class T>
 std::int32_t BSStorage::ReadValue(T& a_value)
 {
@@ -65,6 +66,7 @@ std::int32_t BSStorage::ReadValue(T& a_value)
     return status;
 }
 
+// Writes one value, turned around when the storage has the other byte order, into the buffer or straight to the storage.
 template <class T>
 std::int32_t BSStorage::WriteValue(T a_value)
 {
