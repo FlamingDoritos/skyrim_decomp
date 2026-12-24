@@ -1,0 +1,24 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original, from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// Adapted bodies: none
+// 0xfe3870 Ownerfe3870::Functionfe3870
+// CI hash: 0xfe3870 ?Functionfe3870@Ownerfe3870@@QEAAXIPEAVStreamfe3870@@I_N@Z
+#include "Ownerfe3870.h"
+
+// Writes a short description of one of its items, turned around when the other byte order is wanted.
+void Ownerfe3870::Functionfe3870(std::uint32_t a_index, Streamfe3870* a_stream, std::uint32_t a_count, bool a_swap)
+{
+    const Itemfe3870* const item = unk160[a_index];
+    Recordfe3870 record;
+    record.unk00 = item->unk1C;
+    record.unk0C = item->unk2C;
+    record.unk20 = a_count;
+    record.unk1C = item->unk4C;
+    record.unk18 = item->unk48;
+    if (a_swap) {
+        record.Swap();
+    }
+    a_stream->unk08.Functionfe4600(&record, sizeof(record));
+}

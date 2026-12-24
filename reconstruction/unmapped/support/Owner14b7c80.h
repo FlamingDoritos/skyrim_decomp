@@ -1,0 +1,16 @@
+// Source exposure: mixed (community declarations through the included shared header; the pinned image listing).
+// Code origin: original, from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Owner14b7c80: GUESS(low) STANDIN
+// Function14b7c80, a_storage: GUESS(low)
+#pragma once
+
+#include "bscore/BSStorage_9b0ce0.h"
+
+#include <cstdint>
+
+class Owner14b7c80
+{
+public:
+    void Function14b7c80(BSStorage& a_storage);
+};

@@ -1,0 +1,20 @@
+// Source exposure: mixed (community declarations through the included shared header; the pinned image listing).
+// Code origin: original, from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// Adapted bodies: none
+// 0x9c92e0 Owner9c92e0::Function9c92e0
+// CI hash: 0x9c92e0 ?Function9c92e0@Owner9c92e0@@QEAA_NAEAVBSStorage@@@Z
+#include "Owner9c92e0.h"
+
+// Writes the count of its table and then the entries; tells whether all of it worked.
+bool Owner9c92e0::Function9c92e0(BSStorage& a_storage)
+{
+    bool saved = a_storage.WriteValue(unk08.unk10) == 0;
+    if (saved) {
+        Saver9c86d0 saver{ true, &a_storage };
+        unk08.Function9c94f0(saver);
+        saved = saver.unk00;
+    }
+    return saved;
+}
