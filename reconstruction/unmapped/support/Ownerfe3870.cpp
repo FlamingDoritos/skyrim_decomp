@@ -7,7 +7,8 @@
 // CI hash: 0xfe3870 ?Functionfe3870@Ownerfe3870@@QEAAXIPEAVStreamfe3870@@I_N@Z
 #include "Ownerfe3870.h"
 
-// Writes a short description of one of its items, turned around when the other byte order is wanted.
+// Writes one record made from an item, turned around when the other byte order is wanted.
+// guess: the record describes the item.
 void Ownerfe3870::Functionfe3870(std::uint32_t a_index, Streamfe3870* a_stream, std::uint32_t a_count, bool a_swap)
 {
     const Itemfe3870* const item = unk160[a_index];

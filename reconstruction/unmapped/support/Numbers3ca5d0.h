@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Numbers3ca5d0: GUESS(low) STANDIN
-// unk08, unk00, Function3ca5d0, a_file, a_numbers, Swap, i: GUESS(low)
+// unk08, unk00, Swap, i: GUESS(low)
 #pragma once
 
 #include "skyrim_shared/forms/TESFileNumbers.h"
@@ -22,5 +22,3 @@ struct Numbers3ca5d0
     std::uint8_t unk00[0x8];  // 00
     std::uint32_t unk08[3];  // 08
 };
-
-bool Function3ca5d0(TESFile& a_file, Numbers3ca5d0& a_numbers);

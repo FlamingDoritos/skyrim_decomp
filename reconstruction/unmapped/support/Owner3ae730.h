@@ -29,7 +29,6 @@ public:
     void Function3ae730(TESFile& a_file);
 
     std::uint32_t unk00;  // 00
-    std::uint8_t unk04[0x4];  // 04
     union
     {
         Form3ae730* unk08_form;

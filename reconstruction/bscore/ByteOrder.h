@@ -1,8 +1,9 @@
 // Source exposure: mixed (the pinned image listing; the Fallout New Vegas sibling source).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// ByteOrder, ByteOrderNumber, Type, SwapNumber, Swap, a_value, Size: GUESS(low)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/speedtree/bstreenode_o2_variant.cpp:2169; turns twelve numbers around in place, each through a volatile access; it is the evidence for the qualifier here (opened after drafting; nothing was adapted from it; CC0-1.0)
+// ByteOrder, ByteOrderNumber: GUESS(low) STANDIN
+// Type, SwapNumber, Swap, a_value, Size: GUESS(low)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/speedtree/bstreenode_o2_variant.cpp:2169; it turns twelve numbers around in place with the same qualifier, which is a hint about the style only (opened after drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -51,20 +52,20 @@ private:
     // A single byte has no order.
     static void SwapNumber(std::uint8_t&) {}
 
-    // volatile: the New Vegas sibling writes this step with volatile accesses as well (see the source line above);
-    // guess: that the original helper had the qualifier.
+    // guess: that the original helper has the qualifier; the image shows only how the memory is used.
+    // volatile: the image reads each number from memory again after storing it, also where it was just at hand (0x1462a0, 0x203fd0)
     static void SwapNumber(volatile std::uint16_t& a_value)
     {
         a_value = _byteswap_ushort(a_value);  // turns the two bytes around
     }
 
-    // volatile: as above, for four bytes
+    // volatile: as for two bytes
     static void SwapNumber(volatile std::uint32_t& a_value)
     {
         a_value = _byteswap_ulong(a_value);  // turns the four bytes around
     }
 
-    // volatile: as above, for eight bytes
+    // volatile: as for two bytes
     static void SwapNumber(volatile std::uint64_t& a_value)
     {
         a_value = _byteswap_uint64(a_value);  // turns the eight bytes around

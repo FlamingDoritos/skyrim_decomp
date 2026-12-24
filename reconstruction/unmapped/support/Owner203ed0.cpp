@@ -11,6 +11,12 @@
 // CI hash: 0x204000 ??$ReadNumbers@VOwner203ed0@@@TESFileNumbers@@SA_NAEAVTESFile@@AEAVOwner203ed0@@@Z
 #include "Owner203ed0.h"
 
+// Reads its numbers from the current chunk of the file.
+void Owner203ed0::Function203ed0(TESFile& a_file)
+{
+    TESFileNumbers::ReadNumbers(a_file, *this);
+}
+
 // Turns the bytes of its numbers around.
 void Owner203ed0::Swap()
 {
@@ -22,9 +28,3 @@ void Owner203ed0::Swap()
 
 // The copy that the image keeps out of line; the body is in the template.
 template bool TESFileNumbers::ReadNumbers<Owner203ed0>(TESFile&, Owner203ed0&);
-
-// Reads its numbers from the current chunk of the file.
-void Owner203ed0::Function203ed0(TESFile& a_file)
-{
-    TESFileNumbers::ReadNumbers(a_file, *this);
-}

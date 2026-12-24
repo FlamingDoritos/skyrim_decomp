@@ -2,7 +2,8 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // kTagCNAM, kTagGNAM, kTagQSTA, kTagSNAM: GUESS(low); the values are the four characters of each name
-// TESFileNumbers, ReadNumber, ReadNumbers, AsForm, a_id, a_file, a_value, a_numbers, read: GUESS(low)
+// TESFileNumbers: GUESS(low) STANDIN
+// ReadNumber, ReadNumbers, AsForm, a_id, a_file, a_value, a_numbers, read: GUESS(low)
 #pragma once
 
 #include "bscore/ByteOrder.h"

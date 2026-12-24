@@ -7,7 +7,7 @@
 // CI hash: 0x14aab60 ?Function14aab60@Owner14aab60@@QEAA_NAEAVBSStorage@@AEAI@Z
 #include "Owner14aab60.h"
 
-// Reads a number that is two or four bytes long, by its kind, and tells whether that worked.
+// Reads a number that is two or four bytes long, by its kind, and tells whether that worked. For any other kind it reads nothing and reports success.
 bool Owner14aab60::Function14aab60(BSStorage& a_storage, std::uint32_t& a_value)
 {
     bool read = true;

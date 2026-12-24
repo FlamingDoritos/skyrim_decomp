@@ -1,7 +1,7 @@
 // Source exposure: mixed (community declarations through the included gamebryo/nimain/NiQuatTransform.h; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// ChunkReader, Read, ReadPoint, Has, a_value, a_size, data, next, size, unk18, swapBytes, value: GUESS(low) STANDIN
+// ChunkReader, Read, ReadPoint, Has, a_value, a_size, data, next, size, unk18, swapBytes: GUESS(low) STANDIN
 // Value1462a0, Value1462d0, Value146300, Value14c270, Value14c430, Value14c460, Value14c490, Value14c4c0, Value14c4f0, Value14c520, Value14e5b0, Value17ab80, Value1e7320, Value1e7350, Value1e7380, Value28db00, Value28db30, Value3ed4e0, Value4a82d0, Value4a8340: GUESS(low) STANDIN; stand for unknown types of the given size, which may be numbers
 // NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); that the three numbers of 0x1cec70 are a point is a guess
 // unk00: GUESS(low)
@@ -48,7 +48,8 @@ void ChunkReader::Read(T& a_value)
     }
 }
 
-// Values of twenty kinds. Only their length is known, and that the whole value is one number when its bytes are turned around.
+// Values of twenty kinds: the image keeps a copy of the function for each of them, so their types are different there.
+// Only their length is known, and that the whole value is one number when its bytes are turned around.
 struct Value1462a0
 {
     std::uint32_t unk00;  // 00

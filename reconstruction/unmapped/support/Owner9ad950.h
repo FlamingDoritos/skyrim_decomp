@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Object9ad950, Pointer9ad950, Global9ad950, Owner9ad950: GUESS(low) STANDIN
-// Function9ad950, a_storage, a_object, old, unk00, unk04, unk08, unk0C, unk10, g_object21a36e0, unk210, read: GUESS(low)
+// Function9ad950, a_storage, a_object, old, unk00, unk04, unk08, unk10, g_object21a36e0, unk210, read: GUESS(low)
 #pragma once
 
 #include "bscore/BSStorage.h"
@@ -34,7 +34,7 @@ struct Pointer9ad950
             unk00 = a_object;
             if (old) {
                 // threads share the count, so it is lowered atomically
-                if (_InterlockedExchangeAdd(&old->unk08, -1) == 1) {
+                if (_InterlockedDecrement(&old->unk08) == 0) {
                     delete old;
                 }
             }
@@ -62,6 +62,5 @@ public:
     std::uint8_t unk00[0x4];  // 00
     std::uint32_t unk04;  // 04
     std::uint32_t unk08;  // 08
-    std::uint8_t unk0C[0x4];  // 0C
     Pointer9ad950 unk10;  // 10
 };
