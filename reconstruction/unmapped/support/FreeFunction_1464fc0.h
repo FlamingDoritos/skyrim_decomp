@@ -15,7 +15,7 @@ enum class Head1464fc0 : std::int32_t
     kLong = 2
 };
 
-// Gives the kind of head for the content.
+// guess: gives the kind of head for the content; the kind is worked out first and tested afterwards.
 inline Head1464fc0 HeadFor1464fc0(std::uint64_t a_size)
 {
     if (a_size <= 125) {

@@ -12,5 +12,5 @@ class Owner3ea4c0
 public:
     bool Function3ea4c0(std::int32_t a_row, std::uint32_t a_bit) const;
 
-    std::uint32_t unk00[1][8];  // 00
+    std::uint32_t unk00[1][8];  // 00; the number of rows is unknown
 };

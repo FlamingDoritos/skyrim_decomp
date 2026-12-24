@@ -11,7 +11,7 @@
 void Owner24f780::Function24f780(Object24f780* a_object)
 {
     unk30 = a_object;
-    if (a_object && Flag() && !g_object219ded8->unkDA8) {
+    if (a_object && Bit6() && !g_object219ded8->unkDA8) {
         a_object->Function30dc50(true);
     }
 }

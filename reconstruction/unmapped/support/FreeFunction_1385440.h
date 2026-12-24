@@ -10,6 +10,6 @@ extern const char* g_name20d6018;
 extern const char* g_name20d6020;
 extern const char* g_name20d6028;
 extern const char* g_name20d6030;
-extern const char g_text1b58020[1];  // the length is unknown
+extern const char g_text1b58020[1];  // an empty text
 
 const char* Function1385440(std::int32_t a_kind, bool a_other);

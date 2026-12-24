@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Part7fc1f0, Owner7fc1f0: GUESS(low) STANDIN
-// a_left, a_right, unk00, unk134, unk1D4, Function7fc1f0, unk110, unk118, unk1A4, unk1A8, Larger7fc1f0, Smaller7fc1f0, Flag: GUESS(low)
+// a_left, a_right, unk00, unk134, unk1D4, Function7fc1f0, unk110, unk118, unk1A4, unk1A8, Larger7fc1f0, Smaller7fc1f0, Bit5: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -30,7 +30,7 @@ class Owner7fc1f0
 {
 public:
     // Tells whether the flag with number 5 is set.
-    bool Flag() const
+    bool Bit5() const
     {
         return ((unk1D4 >> 5) & 1) != 0;
     }

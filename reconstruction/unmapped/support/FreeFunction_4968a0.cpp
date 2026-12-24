@@ -11,5 +11,5 @@
 bool Function4968a0(float a_value, float a_whole)
 {
     const std::int32_t percent = a_whole > 0.0F ? static_cast<std::int32_t>(a_value / a_whole * 100.0F) : 100;
-    return percent > g_limit20b2918;
+    return percent > g_setting20b2910.unk08_whole;
 }

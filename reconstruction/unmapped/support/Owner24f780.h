@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Object24f780, Shared24f780, Owner24f780: GUESS(low) STANDIN
-// Function30dc50, a_on, unk00, unkDA8, g_object219ded8, unk10, Function24f780, a_object, unk14, unk30, Flag: GUESS(low)
+// Function30dc50, a_on, unk00, unkDA8, g_object219ded8, unk10, Function24f780, a_object, unk14, unk30, Bit6: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -26,7 +26,7 @@ class Owner24f780
 {
 public:
     // Tells whether the flag with number six is set.
-    bool Flag() const
+    bool Bit6() const
     {
         return ((unk10 >> 6) & 1) != 0;
     }

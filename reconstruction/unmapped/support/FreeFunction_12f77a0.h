@@ -9,6 +9,6 @@
 extern const char g_text1ae54d0[1];  // the length is unknown
 extern const char g_text1ae54e0[1];  // the length is unknown
 extern const char g_text1ae54f0[1];  // the length is unknown
-extern const char g_text1b58020[1];  // the length is unknown
+extern const char g_text1b58020[1];  // an empty text
 
 const char* Function12f77a0(std::int64_t a_kind);

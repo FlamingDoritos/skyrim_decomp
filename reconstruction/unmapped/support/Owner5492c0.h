@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Owner5492c0: GUESS(low) STANDIN
-// unk10, Function5492c0, unk00, unk12, unk6C, Flag: GUESS(low)
+// unk10, Function5492c0, unk00, unk12, unk6C, Bit3: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -11,7 +11,7 @@ class Owner5492c0
 {
 public:
     // Tells whether the flag with number 3 is set.
-    bool Flag() const
+    bool Bit3() const
     {
         return ((unk10 >> 3) & 1) != 0;
     }

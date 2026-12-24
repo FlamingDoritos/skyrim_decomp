@@ -13,11 +13,11 @@ bool Owner7fe590::Function7fe590() const
     if (!unk60) {
         return true;
     }
-    if (First()) {
+    if (Bit25()) {
         if (!unkA8 && !unkA0) {
             return true;
         }
-        if (Second()) {
+        if (Bit22()) {
             return true;
         }
     }

@@ -10,6 +10,7 @@
 #include "Owner15f1520.h"
 
 // guess: sets the opacity of the second colour, which is its highest byte.
+// NOTE: original swaps the byte by adding the new one and taking the old one away.
 void Owner15f1520::Function15f1520(float a_opacity)
 {
     const std::uint32_t color = unkA0;
@@ -21,6 +22,7 @@ void Owner15f1520::Function15f1520(float a_opacity)
 }
 
 // guess: sets the opacity of the first colour, which is its highest byte.
+// NOTE: original swaps the byte by adding the new one and taking the old one away.
 void Owner15f1520::Function15f1560(float a_opacity)
 {
     const std::uint32_t color = unk9C;

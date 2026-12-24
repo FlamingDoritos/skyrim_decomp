@@ -2,12 +2,13 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Owner10ca5e0: GUESS(low) STANDIN
-// g_none18e2960, Function10ca5e0, a_index, a_value, unk00, unk50: GUESS(low)
+// Function10ca5e0, a_index, a_value, unk00, unk50, kNone10ca5e0: GUESS(low)
 #pragma once
 
+#include <cfloat>
 #include <cstdint>
 
-extern const float g_none18e2960;
+constexpr float kNone10ca5e0 = FLT_MIN;  // stands for no value
 
 class Owner10ca5e0
 {

@@ -10,8 +10,8 @@
 // Clears the flag once its count is zero and tells whether it did.
 bool Owner5492c0::Function5492c0()
 {
-    if (Flag() && unk6C == 0) {
-        unk10 &= ~8;
+    if (Bit3() && unk6C == 0) {
+        unk10 &= ~(1 << 3);
         return true;
     }
     return false;

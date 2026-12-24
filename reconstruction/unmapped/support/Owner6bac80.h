@@ -13,6 +13,7 @@ public:
     void* unk00;  // 00
 };
 
+// Each thread has its own; the number in the name is its place in the block of the thread.
 extern __declspec(thread) void* g_object_tls_0x698;
 
 class Owner6bac80

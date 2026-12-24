@@ -10,7 +10,7 @@
 // Sets one value, or the mean of the old and the new one when there was one.
 void Owner10ca5e0::Function10ca5e0(std::int32_t a_index, float a_value)
 {
-    if (unk50[a_index] == g_none18e2960) {
+    if (unk50[a_index] == kNone10ca5e0) {
         unk50[a_index] = a_value;
     }
     else {

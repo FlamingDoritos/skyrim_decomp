@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Owner7fe590: GUESS(low) STANDIN
-// unk1D4, Function7fe590, unk00, unk60, unk68, unkA0, unkA8, unkB0, First, Second: GUESS(low)
+// unk1D4, Function7fe590, unk00, unk60, unk68, unkA0, unkA8, unkB0, Bit25, Bit22: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -11,13 +11,13 @@ class Owner7fe590
 {
 public:
     // Tells whether the flag with number 25 is set.
-    bool First() const
+    bool Bit25() const
     {
         return ((unk1D4 >> 25) & 1) != 0;
     }
 
     // Tells whether the flag with number 22 is set.
-    bool Second() const
+    bool Bit22() const
     {
         return ((unk1D4 >> 22) & 1) != 0;
     }

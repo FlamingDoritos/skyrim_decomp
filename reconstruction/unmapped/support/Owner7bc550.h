@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Handle7bc550, Owner7bc550: GUESS(low) STANDIN
-// a_value, unk00, Function7bc550, unk18, unk20, unk28, unk2C, unk30, unk34, unk38, g_none219e55c, next: GUESS(low)
+// a_value, unk00, Function7bc550, unk18, unk20, unk28, unk2C, unk30, unk34, unk38, g_none219e55c, handle, next: GUESS(low)
 #pragma once
 
 #include "Owner441ef0.h"

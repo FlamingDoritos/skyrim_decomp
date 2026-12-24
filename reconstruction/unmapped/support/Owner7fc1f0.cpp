@@ -10,7 +10,7 @@
 // Sets the value of its part to its own one, kept between zero and one.
 void Owner7fc1f0::Function7fc1f0()
 {
-    if (unk110 && Flag()) {
+    if (unk110 && Bit5()) {
         unk110->unk134 = Larger7fc1f0(Smaller7fc1f0(unk1A4, 1.0F), 0.0F);
     }
 }

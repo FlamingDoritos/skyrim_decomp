@@ -10,5 +10,5 @@
 // Tells whether it is the shared object and the value of another one is above the limit.
 bool Function686070(const void* a_object)
 {
-    return a_object == g_object31df300 && g_object3230778->unk8D0 != 0 && g_limit20aa160 < g_object3230778->unk8DC;
+    return a_object == g_object31df300 && g_object3230778->unk8D0 != 0 && g_setting20aa158.unk08_number < g_object3230778->unk8DC;
 }

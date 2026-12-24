@@ -2,13 +2,15 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Owner1a1e90: GUESS(low) STANDIN
-// g_count2077750, g_count2077768, Function1a1e90, Function1a1ed0, unk00, unkC8, unkD0, count, i: GUESS(low)
+// g_setting2077748, g_setting2077760, Function1a1e90, Function1a1ed0, unk00, unkC8, unkD0, unk08_whole, count, i: GUESS(low)
 #pragma once
+
+#include "FreeFunction_14ebf40.h"
 
 #include <cstdint>
 
-extern std::int32_t g_count2077750;
-extern std::int32_t g_count2077768;
+extern SettingT<INISettingCollection> g_setting2077748;
+extern SettingT<INISettingCollection> g_setting2077760;
 
 class Owner1a1e90
 {
