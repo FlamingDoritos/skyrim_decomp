@@ -2,10 +2,12 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Part437e90, Owner437e90: GUESS(low) STANDIN
-// Function15a4eb0, a_first, a_index, Function15a5140, Function437e90, unk00, unk10: GUESS(low)
+// Function15a4eb0, a_first, a_index, Function15a5140, Function437e90, unk00, unk10, kFirstEntries437e90: GUESS(low)
 #pragma once
 
 #include <cstdint>
+
+constexpr std::uint32_t kFirstEntries437e90 = 176;
 
 class Part437e90
 {

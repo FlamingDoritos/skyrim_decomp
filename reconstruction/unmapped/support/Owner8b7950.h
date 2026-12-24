@@ -7,7 +7,7 @@
 
 #include <cstdint>
 
-// the type of the members is unknown; they are copied like whole numbers
+// the type of the members is unknown
 struct Vector8b7950
 {
     Vector8b7950(const Vector8b7950& a_other) :

@@ -9,8 +9,8 @@
 // CI hash: 0x1d7580 ?Function1d7580@@YAPEAXH@Z
 #include "FreeFunction_1d7540.h"
 
-// Gives the entry of the first table, or of the one that follows it.
-// NOTE: original does not refuse a negative index, which reads in front of the second table.
+// Gives the entry of its first table; from ten on the entry comes from a table that both functions share.
+// NOTE: original does not refuse a negative index, which reads in front of the shared table.
 void* Function1d7540(std::int32_t a_index)
 {
     if (static_cast<std::uint32_t>(a_index) < kFirstCount1d7540) {
@@ -22,8 +22,8 @@ void* Function1d7540(std::int32_t a_index)
     return nullptr;
 }
 
-// Gives the entry of the second table, or of the one that follows it.
-// NOTE: original does not refuse a negative index, which reads in front of the second table.
+// Gives the entry of its first table; from ten on the entry comes from the shared table.
+// NOTE: original does not refuse a negative index, which reads in front of the shared table.
 void* Function1d7580(std::int32_t a_index)
 {
     if (static_cast<std::uint32_t>(a_index) < kFirstCount1d7540) {

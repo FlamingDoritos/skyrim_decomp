@@ -8,6 +8,7 @@
 #include "Item11a3ce0.h"
 
 // Puts itself into the list in front of the other link and keeps the values.
+// guess: one argument is not used; it is there because the later ones are.
 Item11a3ce0::Item11a3ce0(void* a_unused, Link11a3ce0* a_next, void* a_first, std::uint32_t a_second, void* a_third)
 {
     unk08 = a_next->unk08;

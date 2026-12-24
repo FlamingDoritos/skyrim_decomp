@@ -13,7 +13,7 @@
 void* Owner218680::Function218680(const void* a_key)
 {
     if (a_key) {
-        for (std::int32_t i = 0; i < 42; ++i) {
+        for (std::int32_t i = 0; i < kEntries218680; ++i) {
             if (unk10[i].unk20 == a_key) {
                 return unk10[i].unk00;
             }
@@ -26,7 +26,7 @@ void* Owner218680::Function218680(const void* a_key)
 Entry218680* Owner218680::Function2186f0(const void* a_key)
 {
     if (a_key) {
-        for (std::int32_t i = 0; i < 42; ++i) {
+        for (std::int32_t i = 0; i < kEntries218680; ++i) {
             if (unk10[i].unk00 == a_key) {
                 return &unk10[i];
             }

@@ -7,7 +7,7 @@
 // CI hash: 0xfaa670 ?Functionfaa670@Ownerfaa670@@QEAAXXZ
 #include "Ownerfaa670.h"
 
-// guess: takes the times of the first and the last key; the size of a key varies.
+// guess: takes the first value of the first and of the last key; the size of a key varies and the type of the value is unknown.
 void Ownerfaa670::Functionfaa670()
 {
     unk38 = 0;

@@ -8,6 +8,7 @@
 #include "Owner1285590.h"
 
 // guess: gives a result back: its code and, if that is zero, its text.
+// guess: one argument is not used; it is there because the later ones are.
 void Owner1285590::Function1285590(const std::int32_t& a_code, void* a_unused, const char* const& a_text)
 {
     const char* const text = a_text;

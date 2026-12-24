@@ -7,7 +7,7 @@
 // CI hash: 0x10c08b0 ?Function10c08b0@Owner10c08b0@@QEAAXAEAUInfo10c08b0@@@Z
 #include "Owner10c08b0.h"
 
-// guess: lets its base fill the description and adds its own two vectors and limits.
+// guess: lets another function fill the description and adds its own two vectors and limits.
 void Owner10c08b0::Function10c08b0(Info10c08b0& a_info)
 {
     Function1090fa0(a_info);

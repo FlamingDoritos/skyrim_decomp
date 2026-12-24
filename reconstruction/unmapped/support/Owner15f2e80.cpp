@@ -8,6 +8,7 @@
 #include "Owner15f2e80.h"
 
 // Turns the percentage into a factor and calls the object when it is not one.
+// guess: one argument is not used; it is there because the later ones are.
 void Owner15f2e80::Function15f2e80(void* a_unused, const std::uint32_t* const& a_percent)
 {
     const float factor = static_cast<float>(*a_percent) * 0.01F;

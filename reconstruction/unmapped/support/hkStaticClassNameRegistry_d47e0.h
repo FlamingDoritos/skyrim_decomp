@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // a_classes, a_version, a_name, g_classes1a877f0, g_name19e5788, g_registry3260f78: GUESS(low)
-// hkStaticClassNameRegistry: CRASHLOGGER_PDB(59818@2026.10.24)
+// hkStaticClassNameRegistry: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; partial
 #pragma once
 
 #include <cstdint>

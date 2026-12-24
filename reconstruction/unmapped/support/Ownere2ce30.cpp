@@ -7,7 +7,7 @@
 // CI hash: 0xe2ce30 ?Functione2ce30@Ownere2ce30@@QEAAXAEBULimitse2ce30@@@Z
 #include "Ownere2ce30.h"
 
-// Takes the limits over and brings the first two into their range.
+// Takes the limits over, brings the first one into its range and gives the second one a default when it is below one.
 void Ownere2ce30::Functione2ce30(const Limitse2ce30& a_limits)
 {
     unk18 = a_limits;

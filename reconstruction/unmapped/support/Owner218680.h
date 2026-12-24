@@ -2,10 +2,12 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Entry218680, Owner218680: GUESS(low) STANDIN
-// unk00, unk08, unk20, unk28, unk70, Function218680, a_key, Function2186f0, unk10, i: GUESS(low)
+// unk00, unk08, unk20, unk28, unk70, Function218680, a_key, Function2186f0, unk10, kEntries218680, i: GUESS(low)
 #pragma once
 
 #include <cstdint>
+
+constexpr std::int32_t kEntries218680 = 42;
 
 struct Entry218680
 {
@@ -23,5 +25,5 @@ public:
     Entry218680* Function2186f0(const void* a_key);
 
     std::uint8_t unk00[0x10];  // 00
-    Entry218680 unk10[42];  // 10
+    Entry218680 unk10[kEntries218680];  // 10
 };

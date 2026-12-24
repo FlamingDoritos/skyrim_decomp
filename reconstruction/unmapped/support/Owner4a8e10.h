@@ -24,7 +24,7 @@ struct Info4a8e10
     std::uint64_t unk48;  // 48
 };
 
-extern Info4a8e10 g_infos207ea90[1];  // guess: one for each script function
+extern Info4a8e10 g_infos207ea90[1];  // guess: one for each script function; the length is unknown
 
 class Owner4a8e10
 {

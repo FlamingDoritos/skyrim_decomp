@@ -10,6 +10,7 @@
 #include "Owner10f8f0.h"
 
 // Starts one entry of the first table with a text.
+// guess: one argument is not used; it is there because the later ones are.
 void Owner10f8f0::Function10f8f0(std::uint32_t a_index, void* a_unused, const char* const& a_text)
 {
     Text10f8f0& text = unk00[a_index];
@@ -19,6 +20,7 @@ void Owner10f8f0::Function10f8f0(std::uint32_t a_index, void* a_unused, const ch
 }
 
 // Starts one entry of the second table with a text.
+// guess: one argument is not used; it is there because the later ones are.
 void Owner10f8f0::Function10f920(std::uint32_t a_index, void* a_unused, const char* const& a_text)
 {
     Text10f8f0& text = unk08[a_index];
