@@ -7,7 +7,7 @@
 // CI hash: 0x8d8ba0 ??0Owner8d8ba0@@QEAA@PEAUActor8d8ba0@@@Z
 #include "Owner8d8ba0.h"
 
-// Makes an empty path for the actor.
+// guess: makes an empty path for the actor.
 Owner8d8ba0::Owner8d8ba0(Actor8d8ba0* a_actor) :
     unk14(0),
     unk18(0),

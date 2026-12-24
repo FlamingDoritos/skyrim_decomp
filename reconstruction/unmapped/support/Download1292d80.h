@@ -2,20 +2,22 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Eventce7930, Download1292d80: GUESS(low) STANDIN
-// a_name, unk00, Function1292e50, unk08, unk18, unk40, unk58, unk68, unk70: GUESS(low)
+// a_number, unk00, Function1292e50, unk08, unk18, unk40, unk58, unk68, unk70: GUESS(low)
 #pragma once
 
 #include "unmapped/support/Content125ac80.h"
 
 #include <cstdint>
 
+// guess: a named event; its name is made from the number.
 class Eventce7930
 {
 public:
-    explicit Eventce7930(const char* a_name);
+    explicit Eventce7930(int a_number);
     ~Eventce7930();
 
-    std::uint8_t unk00[0x18];  // 00
+    int unk00;             // 00
+    String125ac80 unk08;  // 08
 };
 
 class Download1292d80

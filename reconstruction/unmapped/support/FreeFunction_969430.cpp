@@ -14,5 +14,5 @@ void Function969430(const Params969430& a_params)
     if (menu && a_params.unk30 == 1 && g_manager369b060->Function1170450(a_params.unk28->GetText())) {
         menu->Function9718d0(a_params.unk28->GetText());
     }
-    g_log31a5690->Functioncefd60(0);
+    g_input31a5690->Functioncefd60(0);
 }

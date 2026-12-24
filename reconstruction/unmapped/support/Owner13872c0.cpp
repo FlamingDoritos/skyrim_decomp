@@ -10,7 +10,7 @@
 // Sets the flag, unless the other one is set.
 bool Owner13872c0::Function13872c0(bool a_value)
 {
-    const Guard13872c0 guard(unk58);
+    const Guard13872c0 guard(&unk58);
     if (a_value && unk00) {
         return false;
     }

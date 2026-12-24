@@ -16,7 +16,7 @@ public:
     }
     virtual ~RefCounte6c140();  // 00
 
-    // volatile: the image writes the count between two stores of the table and never folds its changes
+    // volatile: the count of owners; the listing keeps its first write apart from the rest of the constructor
     volatile int unk08;  // 08
 };
 
@@ -36,7 +36,7 @@ public:
 struct Objecte6c140
 {
     void* unk00;         // 00
-    // volatile: the image loads the count, raises it and stores it in three steps
+    // volatile: the count of owners; the listing does not raise it in place
     volatile int unk08;  // 08
 };
 

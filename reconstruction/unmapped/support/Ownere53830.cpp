@@ -13,5 +13,5 @@ void Ownere53830::Functione53830(std::uint64_t a_offset)
     unk70 = a_offset;
     --unk18->unk50;
     unk18->Set(true);
-    unk18->Functione53520(unk60 + unk70, 0, (unk18->unk89 & 1) != 0);
+    unk18->Functione53520(unk60 + unk70, 0, unk18->IsSet(0x100));
 }

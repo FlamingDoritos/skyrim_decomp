@@ -12,13 +12,13 @@
 class Part1256c10
 {
 public:
-    bool Function12b8300(Contenta682f0 a_content);
+    bool Function12b8300(Content125ac80 a_content);
 };
 
 class Owner1256c10
 {
 public:
-    bool Function1256c10(Contenta682f0 a_content);
+    bool Function1256c10(Content125ac80 a_content);
 
     std::uint8_t unk00[0x48];  // 00
     Part1256c10* unk48;        // 48

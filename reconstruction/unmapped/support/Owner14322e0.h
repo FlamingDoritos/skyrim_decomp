@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Token14322e0, First14322e0, Second14322e0, Third14322e0, Base14321a0, Owner14322e0: GUESS(low) STANDIN
-// unk00, unk08, Unk_00, Function130a840, unk198: GUESS(low)
+// unk00, unk08, Unk_00, Function130a840, unk198, unk10, unk18, unk20, unk28: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -50,7 +50,11 @@ public:
     virtual void Unk_00();  // 00
     void Function130a840();
 
-    std::uint8_t unk08[0x70];  // 08
+    std::uint64_t unk08;       // 08
+    void* unk10;               // 10
+    void* unk18;               // 18
+    void* unk20;               // 20
+    std::uint8_t unk28[0x50];  // 28
 };
 
 class Base14321a0 : public First14322e0, public Second14322e0, public Third14322e0

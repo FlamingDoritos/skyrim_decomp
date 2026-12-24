@@ -7,5 +7,5 @@
 // CI hash: 0xf0be0 ??__Eg_music20d3cb0@@YAXXZ
 #include "Musicf0be0.h"
 
-// Makes the music type that plays nothing when the program starts.
+// guess: makes the music type that plays nothing when the program starts.
 Musicf0be0 g_music20d3cb0;

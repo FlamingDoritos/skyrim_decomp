@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Heap406fb0, ListBase406fb0, List406fb0, Owner406fb0: GUESS(low) STANDIN
-// Functioncde250, a_size, a_alignment, a_aligned, Functioncde810, a_state, g_state369ac98, g_heap369a810, unk18, unk08, unk10, unk00, unk0C, GetSingleton: GUESS(low)
+// Functioncde250, a_size, a_alignment, a_aligned, Functioncde810, a_state, g_state369ac98, g_heap369a810, unk18, unk08, unk10, unk00, unk0C, GetSingleton, Functioncde6a0, a_memory, Free: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -13,6 +13,7 @@ class Heap406fb0
 public:
     void* Functioncde250(std::size_t a_size, std::uint32_t a_alignment, bool a_aligned);
     void Functioncde810(std::uint32_t* a_state);
+    void Functioncde6a0(void* a_memory, bool a_aligned);
 
     static Heap406fb0* GetSingleton()
     {
@@ -21,6 +22,9 @@ public:
         }
         return &g_heap369a810;
     }
+
+    // noexcept: the exception data of 0x17b1040 has a terminate state around this helper
+    static void Free(void* a_memory) noexcept { GetSingleton()->Functioncde6a0(a_memory, false); }
 
     static std::uint32_t g_state369ac98;
     static Heap406fb0 g_heap369a810;

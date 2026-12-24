@@ -13,8 +13,8 @@ Ownerd0bce0::Ownerd0bce0(Environmentd0bce0* a_environment, const Valued0bce0& a_
 {
     unk08.Functiond0b700(a_value);
     if (a_value.unk00 == 7) {
-        unk28 = unk00 && a_value.unk08 ? a_value.unk08->Functiond37030(unk00->Functiond27d70()) : nullptr;
+        unk28.Start(unk00 && a_value.unk08 ? a_value.unk08->Functiond37030(unk00->Functiond27d70()) : nullptr);
     } else {
-        unk28 = nullptr;
+        unk28.Start(nullptr);
     }
 }

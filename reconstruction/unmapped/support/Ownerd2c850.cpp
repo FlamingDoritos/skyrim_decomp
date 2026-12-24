@@ -12,18 +12,14 @@ void Ownerd2c850::Functiond2c850()
 {
     if (unk00 - 3 < unk08) {
         for (std::uint32_t i = 3; i > 0; --i) {
-            unk00->Functiond0be30();
-            --unk00;
+            Pop();
             if (unk00 < unk08) {
                 Functioncf69d0();
             }
         }
     } else {
-        unk00->Functiond0be30();
-        --unk00;
-        unk00->Functiond0be30();
-        --unk00;
-        unk00->Functiond0be30();
-        --unk00;
+        Pop();
+        Pop();
+        Pop();
     }
 }

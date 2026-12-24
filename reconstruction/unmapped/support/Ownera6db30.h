@@ -10,14 +10,14 @@
 class Entrya6db30
 {
 public:
-    void Function58ef50(const Contenta682f0& a_content);
+    void Function58ef50(const Content125ac80& a_content);
 };
 
 class Ownera6db30
 {
 public:
-    void Functiona6db30(Contenta682f0 a_content, Contenta682f0 a_other);
-    Entrya6db30* Functiona6ff20(Contenta682f0 a_content);
+    void Functiona6db30(Content125ac80 a_content, Content125ac80 a_other);
+    Entrya6db30* Functiona6ff20(Content125ac80 a_content);
 
     void* unk00;  // 00
 };

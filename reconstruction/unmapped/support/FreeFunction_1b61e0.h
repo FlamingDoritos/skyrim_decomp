@@ -39,7 +39,7 @@ public:
         _mm_mfence();
     }
 
-    // volatile: the image opens the lock with a plain store of its own
+    // volatile: threads share the lock, and the listing opens it with a plain write
     volatile long unk00;  // 00
 };
 

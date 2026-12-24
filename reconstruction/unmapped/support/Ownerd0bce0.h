@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Characterd0bce0, Handled0bce0, Environmentd0bce0, Valued0bce0, Pointerd0bce0, Ownerd0bce0: GUESS(low) STANDIN
-// unk00, unk08, Functiond37030, a_root, Functiond27d70, Functiond0b700, a_other, unk10, unk18, a_object, a_environment, a_value, unk28: GUESS(low)
+// unk00, unk08, Functiond37030, a_root, Functiond27d70, Functiond0b700, a_other, unk10, unk18, a_object, a_environment, a_value, unk28, Functiond0be30, Start: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -10,7 +10,7 @@
 struct Characterd0bce0
 {
     void* unk00;         // 00
-    // volatile: the image loads the count, raises it and stores it in three steps
+    // volatile: the count of owners; the listing does not raise it in place
     volatile int unk08;  // 08
 };
 
@@ -29,6 +29,7 @@ public:
 struct Valued0bce0
 {
     void Functiond0b700(const Valued0bce0& a_other);
+    void Functiond0be30();
 
     std::uint8_t unk00;   // 00
     Handled0bce0* unk08;  // 08
@@ -39,7 +40,8 @@ struct Valued0bce0
 class Pointerd0bce0
 {
 public:
-    void operator=(Characterd0bce0* a_object)
+    // for a pointer that holds nothing yet
+    void Start(Characterd0bce0* a_object)
     {
         unk00 = a_object;
         if (a_object) {

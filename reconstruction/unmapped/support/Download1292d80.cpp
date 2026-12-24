@@ -9,7 +9,7 @@
 
 // Makes a download of nothing.
 Download1292d80::Download1292d80() :
-    unk40(nullptr)
+    unk40(0)
 {
     Function1292e50();
 }

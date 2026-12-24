@@ -7,7 +7,7 @@
 // CI hash: 0x1072ae0 ?Function1072ae0@Owner1072ae0@@QEAAXXZ
 #include "Owner1072ae0.h"
 
-// Wakes all bodies.
+// guess: wakes all bodies.
 void Owner1072ae0::Function1072ae0()
 {
     const int count = unk50 ? unk50->unk40->unk30 : 0;

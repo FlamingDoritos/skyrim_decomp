@@ -15,6 +15,6 @@ void Function2b7bc0(Job2b7bc0* a_job)
         const Scopeebb430 scope(data);
         a_job->Function2b9b90(data);
     }
-    // the original writes here even when there is no job
+    // NOTE: original writes here even when there is no job
     a_job->unk140 = nullptr;
 }

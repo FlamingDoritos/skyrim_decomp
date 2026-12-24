@@ -14,7 +14,7 @@ void Function4290e0(bool a_on)
     Manager4290e0* const manager = g_manager31e1178;
     Group4290e0* group = &manager->unk0D0;
     if (a_on) {
-        for (std::size_t i = 2; i > 0; --i) {
+        for (std::size_t i = 0; i < 2; ++i) {
             manager->unk0D0.unk128.Function429970(group);
         }
     } else {

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // String125ac80, Content125ac80: GUESS(low) STANDIN
-// unk00, unk08, a_text, Function10d710, a_length, Function125b7a0, a_kind, a_flags, a_name, unk04, unk18, Get: GUESS(low)
+// unk00, unk08, a_text, Function10d710, a_length, Function125b7a0, a_kind, a_flags, a_name, unk04, unk18, Get, a_other: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -34,6 +34,8 @@ class Content125ac80
 {
 public:
     Content125ac80();
+    Content125ac80(const Content125ac80& a_other);
+    ~Content125ac80();
     void Function125b7a0(int a_kind, std::uint32_t a_flags, const char* a_name);
 
     int unk00;            // 00

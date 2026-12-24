@@ -7,7 +7,7 @@
 // CI hash: 0x71fa50 ?Function71fa50@Owner71fa50@@QEAAXHPEAUForm71fa50@@@Z
 #include "Owner71fa50.h"
 
-// Sets or clears one of the things the actor looks at.
+// guess: sets or clears one of the things the actor looks at.
 void Owner71fa50::Function71fa50(int a_index, Form71fa50* a_target)
 {
     unk140[a_index] = Handle71fa50::Get(a_target);

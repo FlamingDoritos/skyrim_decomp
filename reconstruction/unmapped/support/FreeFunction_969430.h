@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Menu969430, Manager969430, Input969430, Value969430, Params969430: GUESS(low) STANDIN
-// Function9718d0, a_name, Function1170450, Functioncefd60, a_value, unk08, unk10, unk00, unk18, unk20, unk28, unk30, g_manager369b060, g_log31a5690, Function969430, a_params, IsManaged, GetText, menu: GUESS(low)
+// Function9718d0, a_name, Function1170450, Functioncefd60, a_value, unk08, unk10, unk00, unk18, unk20, unk28, unk30, g_manager369b060, g_input31a5690, Function969430, a_params, IsManaged, GetText, menu: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -50,6 +50,6 @@ struct Params969430
 };
 
 extern Manager969430* g_manager369b060;
-extern Input969430* g_log31a5690;
+extern Input969430* g_input31a5690;
 
 void Function969430(const Params969430& a_params);
