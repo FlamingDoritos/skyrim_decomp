@@ -8,7 +8,6 @@
 #include "FreeFunction_3eeea0.h"
 
 // Tells whether a kind is the one with this number.
-// guess: a kind of forms.
 bool Function3eeea0(std::uint8_t a_kind)
 {
     return a_kind == 0x4C;

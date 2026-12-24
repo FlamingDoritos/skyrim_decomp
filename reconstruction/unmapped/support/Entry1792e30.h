@@ -8,7 +8,7 @@
 class Entry1792e30
 {
 public:
-    Entry1792e30();
+    Entry1792e30();  // guess: that it has one; only the teardown is compared
     ~Entry1792e30();  // callee at 0x60eeb0
 
     void* unk00;  // 00

@@ -13,5 +13,5 @@ public:
     bool Function11a250() const;
 
     std::uint8_t unk00[0x38];  // 00
-    Owner11a250* unk38;  // 38
+    const void* unk38;  // 38
 };

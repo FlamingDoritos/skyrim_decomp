@@ -7,7 +7,8 @@
 
 #include <vector>
 
-// guess: the list belongs to a class; which one is not known.
+// The class only names the place of the list; its real owner is not known.
+// guess: a list of pointers; only the size of an element is known.
 class Owner173bd40
 {
 public:

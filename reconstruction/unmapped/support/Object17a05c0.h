@@ -12,13 +12,14 @@
 class Object17a05c0
 {
 public:
-    Object17a05c0();
+    Object17a05c0();  // guess: that it has one; only the teardown is compared
+    // Lets go of everything it holds; the array takes itself down after that.
     ~Object17a05c0() { Function7dcff0(true); }
 
     void Function7dcff0(bool a_all);  // callee at 0x7dcff0
 
     std::uint8_t unk00[0x828];  // 00
-    BSTArrayBase unk828;  // 828
+    BSTArrayBase unk828;  // 828; its destructor is the second call of 0x17a05c0
 };
 
 extern Object17a05c0 g_object20b8bc0;
