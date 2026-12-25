@@ -23,7 +23,7 @@ static inline const std::uint32_t& Min117f270(const std::uint32_t& a_first, cons
 BSStringT_117f270& BSStringT_117f270::operator+=(const wchar_t* a_string)
 {
     if (a_string) {
-        std::uint32_t count = static_cast<std::uint32_t>(std::wcslen(a_string));
+        std::uint32_t count = static_cast<std::uint32_t>(wcslen(a_string));
         std::uint32_t length = GetLength() + count;
         if (length >= _capacity) {
             Set(_data, length);

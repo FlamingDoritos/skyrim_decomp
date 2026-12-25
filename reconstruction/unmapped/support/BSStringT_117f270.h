@@ -7,7 +7,7 @@
 #pragma once
 
 #include <cstdint>
-#include <cwchar>
+#include <cstring>
 
 // A string of wide characters on the heap.
 class BSStringT_117f270
@@ -18,7 +18,7 @@ public:
     std::uint32_t GetLength() const
     {
         if (_size == 0xFFFF) {
-            return static_cast<std::uint32_t>(std::wcslen(_data));
+            return static_cast<std::uint32_t>(wcslen(_data));
         }
         return _size;
     }

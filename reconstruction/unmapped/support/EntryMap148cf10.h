@@ -1,6 +1,6 @@
-// Source exposure: mixed (this project's unit for 0x4030f0; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations, through the included header; this project's unit for 0x4030f0; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Name148cf10, Name14ae460, Counted148cf10, Holder148cf10, Counted14ae460, Holder14ae460, EntryMap148cf10: GUESS(low) STANDIN
 // text, Release, object, Key, Value, Entry, key, value, next, ClearEntries, a_release, entry, entries, left, capacity, BeforeDestroy, heap, freeCount, lastFree, a_entry, a_value, unk00, sentinel: GUESS(low)
 // ScrapHeap, Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); from the included header
