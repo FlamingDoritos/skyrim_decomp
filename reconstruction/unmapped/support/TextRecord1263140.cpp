@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x1263140 TextRecord1263140::TextRecord1263140
+// CI hash: 0x1263140 ??0TextRecord1263140@@QEAA@$$QEAV0@@Z
 // 0x13d3550 TextRecord13d3550::TextRecord13d3550
 // Adapted bodies: none.
 #include "TextRecord1263140.h"

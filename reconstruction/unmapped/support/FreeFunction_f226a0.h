@@ -1,7 +1,7 @@
 // Source exposure: mixed (this project's unit for 0xf22820; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
-// Functionf23900, Subf22820, a_sub, Functionf226a0, a_dt, Objf22820, a_a, a_b, Paramf22820, a_pA, a_pB, Functionf22760, subA, sub40, subB, ptr60, Functionf23910, Functionf23fd0, val1C, valB, val18, valA, ptrB, ptr10, ptrA, Functionf24010: GUESS(low)
+// Functionf23900, Functionf226a0, Functionf22760, subA, subB, valB, valA, ptrB, ptrA: GUESS(low)
 #pragma once
 
 #include "FreeFunction_f22820.h"

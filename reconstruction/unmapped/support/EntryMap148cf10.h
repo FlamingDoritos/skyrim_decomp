@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // Name148cf10, Name14ae460, Counted148cf10, Holder148cf10, Counted14ae460, Holder14ae460, EntryMap148cf10: GUESS(low) STANDIN
-// text, Release, object, Key, Value, Entry, key, value, next, ClearEntries, a_release, entry, entries, left, capacity, BeforeDestroy, heap, Deallocate, freeCount, lastFree, a_entry, a_value, unk00, sentinel, ScrapHeap: GUESS(low)
+// text, Release, object, Key, Value, Entry, key, value, next, ClearEntries, a_release, entry, entries, left, capacity, BeforeDestroy, heap, freeCount, lastFree, a_entry, a_value, unk00, sentinel: GUESS(low)
 // ScrapHeap, Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); from the included header
 #pragma once
 
@@ -59,8 +59,8 @@ class EntryMap148cf10
 public:
     struct Entry
     {
-        Key    key;    // 00
-        Value  value;  // 08
+        Key   key;    // 00
+        Value value;  // 08
         Entry* next;   // 10; null while the entry is not in use
     };
 

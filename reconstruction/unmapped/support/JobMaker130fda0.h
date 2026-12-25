@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // OptionalFlag130fda0, Job139d100, Job139d300, JobMaker130fda0: GUESS(low) STANDIN
-// a_value, hasValue, value, a_other, shared_ptr, a_shared, a_second, a_flag, a_fourth, unk000, Job, MakeWith, Make, memory, Global3356368, unk, move: GUESS(low)
+// a_value, hasValue, value, a_other, a_shared, a_second, a_flag, a_fourth, unk000, Job, MakeWith, Make, memory: GUESS(low)
 #pragma once
 
 #include "Global3356368.h"

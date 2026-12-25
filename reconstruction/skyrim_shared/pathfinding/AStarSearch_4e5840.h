@@ -77,7 +77,7 @@ public:
     {}
 
     std::uint32_t capacityAndLocal;  // 00; the top bit is set while the elements are stored inline
-    std::uint32_t unk04;             // 04
+    std::uint32_t unk04;  // 04
     union
     {
         void* heap;

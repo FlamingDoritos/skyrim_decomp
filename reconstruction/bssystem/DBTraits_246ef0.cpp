@@ -11,7 +11,7 @@
 // 0x1177280 BSResource::EntryDB_42eed0<ScaleformFile::DBTraits>::RemoveEntry
 // CI hash: 0x1177280 ?RemoveEntry@?$EntryDB_42eed0@UDBTraits@ScaleformFile@@@BSResource@@UEAAHAEBUResourceKey_42eed0@2@PEAX@Z
 // Adapted bodies: none.
-#include "EntryDB_246ef0.h"
+#include "DBTraits_246ef0.h"
 
 // The same code for every database.
 template int BSResource::EntryDB_42eed0<LipSynchAnimDB::DBTraits>::RemoveEntry(const BSResource::ResourceKey_42eed0&, void*);

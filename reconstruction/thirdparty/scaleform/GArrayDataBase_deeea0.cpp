@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xdeeea0 GArrayDataBase<Elementdeeea0,GlobalHeapAllocator<2>>::Reserve
+// CI hash: 0xdeeea0 ?Reserve@?$GArrayDataBase@UElementdeeea0@@U?$GlobalHeapAllocator@$01@@@@QEAAXPEBX_K@Z
 // 0xe2b2d0 GArrayDataBase<Elemente2b2d0,GlobalHeapAllocator<2>>::Reserve
 // 0xe2cd90 GArrayDataBase<Elemente2cd90,GlobalHeapAllocator<2>>::Reserve
 // 0xe44b80 GArrayDataBase<Elemente44b80,GivenHeapAllocator<2>>::Reserve

@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: written from the pinned image listing; the form follows the merged unit at 0x8a93b0 (skyrim/ai/combat/CombatBehaviorTakeoff_8a93b0), and through it the one at 0x8b9770.
 // 0x87ff30 CombatBehaviorAction_87ff30::Enter
+// CI hash: 0x87ff30 ?Enter@CombatBehaviorAction_87ff30@@QEAAXXZ
 // 0x8805a0 CombatBehaviorAction_8805a0::Enter
 // Adapted bodies: the attacker lock statement, from 0x8b9770 (skyrim/ai/combat/CombatBehaviorAttack_8b9770.cpp, MIT)
 #include "CombatBehaviorAction_87ff30.h"

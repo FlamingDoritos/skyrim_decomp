@@ -5,6 +5,7 @@
 // CreateFromStream_f901d0, SaveToStream_f902e0, Copy_f90340, CreateArray_f90360, DeleteArray_f90420, Interpolate_f90640, Equal_f90710, Insert_f90470: SYMBOLS(tesv-2013-map); the suffix is the address
 // NiLinColorKey_e6a60, Kinds, COLORKEY, ms_registered_331f059, index: GUESS(low)
 #pragma once
+
 #include "NiAnimationKeyKinds_e5ce0.h"
 
 // The static functions of NiLinColorKey that its loader registers; the merged class declares only some of them.

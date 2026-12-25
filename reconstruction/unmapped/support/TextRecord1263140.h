@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // MovableText13f2610: from TextWithWords13f2610.h, labelled there
 // FixedText1379590, Append, length, text: declared and labelled in FixedText1379590.h
-// MovableText13d3550, TextRecord1263140, TextRecord13d3550, a_other: GUESS(low) STANDIN; records that start with a text
+// MovableText13d3550, TextRecord1263140, TextRecord13d3550: GUESS(low) STANDIN; records that start with a text
 #pragma once
 
 #include "../buffers/FixedText1379590.h"

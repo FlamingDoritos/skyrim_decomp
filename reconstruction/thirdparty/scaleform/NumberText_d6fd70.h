@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; the other constructors of the object in NumberTextd6fef0_d6fef0.h.
 // SPDX-License-Identifier: CC0-1.0
 // TextPartd6fef0, NumberFormatd6fef0, TextSourced6fef0: declared and labelled in the included header
-// NumberText_d6fd70, base, isSigned, isLong, value, buffer, kDefaultBase, a_owner, a_value: GUESS(low) STANDIN; the class NumberTextd6fef0 of the included header with the constructors it does not declare
+// NumberText_d6fd70, base, isSigned, isLong, value, buffer: GUESS(low) STANDIN; the class NumberTextd6fef0 of the included header with the constructors it does not declare
 #pragma once
 
 #include <cstdint>
@@ -24,9 +24,9 @@ public:
     void Slot00() override;
     void Slot01() override;
 
-    std::uint32_t base : 5;      // 30
+    std::uint32_t base : 5;  // 30
     bool          isSigned : 1;  // 34; set for the signed types
     bool          isLong : 1;    // 34; set for the type of 64 bits
-    std::uint64_t value;         // 38
-    char          buffer[29];    // 40
+    std::uint64_t value;       // 38
+    char          buffer[29];  // 40
 };

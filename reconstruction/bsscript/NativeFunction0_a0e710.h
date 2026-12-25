@@ -1,9 +1,9 @@
-// Source exposure: mixed (the pinned image listing; its run-time type information; community declarations through the included shared headers).
-// Code origin: explicit instantiations of the project's dispatcher template in NativeFunction0.h, set out like the project's unit for 0xa0eef0.
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (the pinned image listing and its RTTI; community declarations in NativeFunctionBase.h).
+// Code origin: written from the pinned image listing on the community declarations in NativeFunctionBase.h; the template has the form of NativeFunction1 in the merged NativeFunction1_a18d10.h, without the argument.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NativeFunction0, Actor, BGSListForm, IngredientItem, TESFaction, TESForm, TESNPC, TESObjectREFR, TESQuest, TESWeather: EXE_RTTI; the template and its arguments, as the run-time type information records them
-// PackObject: GUESS(low); as in NativeFunction1_a59550.h
-// a_src, type, result: GUESS(low)
+// NativeFunctionBase::MarshallAndDispatch, NativeFunctionBase::a_baseValue, NativeFunctionBase::a_vm, NativeFunctionBase::a_stackID, NativeFunctionBase::a_resultValue, NativeFunctionBase::a_frame: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Base, R, Stub, a_base, stack, callback, stub, success, base: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -23,8 +23,8 @@ class TESWeather;
 namespace BSScript
 {
     // A native function with no arguments that runs on a script object of type Base and returns the number R.
-    // NativeFunction0.h declares the same class with an early return for a null object; here a success flag is set
-    // before the object is read, and the number results only match that way. Include one of the two headers, not both.
+    // NativeFunction0.h declares the same class with an early return for a null object; this one is written like the
+    // class for number results in NativeFunction1_a18d10.h. Include one of the two headers, not both.
     template <class Base, class R>
     class NativeFunction0 : public NativeFunctionBase
     {

@@ -6,7 +6,7 @@
 // AutoMemContext, MemoryManager: declared and labelled in the included headers
 // CreateObject, CreateStreamObject: GUESS(low); two makers of the same object, as the merged NiBSplineData has them
 // ms_objectCount: GUESS(low); the number at 0x33377f0, which goes up with every object
-// unk10, unk18, unk20, unk28, unk40, kAlignment, a_size, a_object: GUESS(low)
+// unk10, unk18, unk20, unk28, unk40, kAlignment, context: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // ArraySet_e4e50: GUESS(low) STANDIN
-// unk48, unk4C, unk50, Arrayf0be0, unk00, unk18, unk30, g_arrays331c3c0, g_arrays3699210: GUESS(low)
+// unk48, unk4C, unk50, unk00, unk18, unk30, g_arrays331c3c0, g_arrays3699210: GUESS(low)
 // Arrayf0be0: declared and labelled in the included header
 #pragma once
 

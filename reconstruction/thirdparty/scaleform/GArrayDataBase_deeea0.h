@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GArrayDataBase, GMemory, GMemoryHeap, AllocInfo, GlobalHeapAllocator, AutoHeapAllocator: from GArrayDataBase_e5f480.h, labelled there
 // Elementdeeea0, Elemente2b2d0, Elemente2cd90, Elemente44b80, Elemente44c20, Elemente67c30, Elemente70300: GUESS(low) STANDIN; what the arrays hold is not known, only the size of an element
-// OwnerHeapAllocator, GivenHeapAllocator, StatID, a_owner, a_heap, a_size, info, unk00: GUESS(low)
+// OwnerHeapAllocator, GivenHeapAllocator, a_owner, a_heap, info, unk00: GUESS(low)
 #pragma once
 
 #include <cstdint>

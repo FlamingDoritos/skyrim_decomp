@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ConstPolicyArray, GArrayConstPolicy, GlobalHeapAllocator: from ConstPolicyArray_d76650.h and GArrayDataBase_e5f480.h, labelled there
 // Elementd2d810, unk00: GUESS(low) STANDIN; only the element size is known
+// ElementArrayd2d810: GUESS(low)
 #pragma once
 
 #include <cstdint>

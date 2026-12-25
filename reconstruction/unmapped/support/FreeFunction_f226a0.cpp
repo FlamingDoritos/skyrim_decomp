@@ -4,6 +4,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // Adapted bodies: none
 // 0xf226a0 Functionf226a0
+// CI hash: 0xf226a0 ?Functionf226a0@@YA_NMPEAUObjf22820@@0PEBUParamf22820@@1@Z
 // 0xf22760 Functionf22760
 #include "FreeFunction_f226a0.h"
 

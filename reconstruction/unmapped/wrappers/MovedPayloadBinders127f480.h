@@ -5,7 +5,7 @@
 // MovedCallableBase127f480, MovedCallable127f480: GUESS(low) STANDIN; for five of the eight the type information gives CallableBase and CopyableCallable of a bnet_std function object
 // SharedCapture127f480, SharedCapture1332790, SharedCapture13328c0, SharedCapture13329f0, SharedCapture1333570, SharedCapture138c050, SharedCapture138c280, SharedCapture138c860: GUESS(low) STANDIN; lambdas in the type information, what they share is not known
 // MovedPayloadBinders127f480, Bind, Destroy, DestroyAndFree, Slot1, Slot2, Slot3, Capture, capture, shared: GUESS(low)
-// a_callable, a_source, a_storage, a_capacity, heap: GUESS(low)
+// a_callable, a_source, a_storage, a_capacity, heap, Interface, Callable: GUESS(low)
 // bnet::UniquePtr: EXE_RTTI; declared and labelled in UniquePtr.h, that the binder returns one is a guess
 // gAllocFn_3356368, gLogChannel_20d5024, LogFilter_128c360, LogConsoleEn_128c380, LogVerbosity_128c340, LogSinkEn_128c1a0, LogConsole_12586a0, LogSink_12586e0, Text_1acd8d0: declared and labelled in SboPayloadBinders3.h
 #pragma once

@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x12bb8e0 MovedText12bb8e0<99, Text12bb8e0>::MovedText12bb8e0
+// CI hash: 0x12bb8e0 ??0?$MovedText12bb8e0@$0GD@UText12bb8e0@@@@QEAA@$$QEAV0@@Z
 // 0x137bbd0 MovedText12bb8e0<63, Text137bbd0>::MovedText12bb8e0
 // 0x12bbc60 HookAllocator12655f0<InlineText130c6e0<99, Text12bbc60>>::construct
 // 0x142e4f0 HookAllocator12655f0<InlineText130c6e0<63, Text142e4f0>>::construct

@@ -5,10 +5,10 @@
 // CombatBehaviorThread, g_currentThread_tls_0x6a0: from the merged header CombatBehaviorThread.h, labelled there
 // CombatController, CombatActorLock, Actor: from the merged header CombatActorRef.h, labelled there
 // CombatBehaviorController: CRASHLOGGER_PDB(59818@2026.10.24); from its generated header
-// CombatBehaviorAction_87ff30, CombatBehaviorAction_8805a0: GUESS(low) STANDIN; two behaviors with the same function, not identified
+// CombatBehaviorAction_87ff30, CombatBehaviorAction_8805a0, CombatAnimationIndex_87ff30: GUESS(low) STANDIN; two behaviors with the same function, not identified
 // Enter: GUESS(low); the name the merged CombatBehaviorTreeNodeObjectBase_879640.h gives such a function
-// Function80e4c0, CombatAnimationIndex_87ff30: as Function80e4c0 and Index in the merged CombatBehaviorContextRanged_55dba0.h, where they are GUESS(low)
-// kUnk4, a_actor, a_animation, thread, attacker: GUESS(low)
+// Function80e4c0: GUESS(low); as in the merged CombatBehaviorContextRanged_55dba0.h, whose Index CombatAnimationIndex_87ff30 stands for
+// kUnk4, a_actor, a_animation, attacker: GUESS(low)
 #pragma once
 
 #include "../../../generated/crashlogger_pdb/types/CombatBehaviorController.h"

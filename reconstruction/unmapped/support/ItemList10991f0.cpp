@@ -5,6 +5,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // Adapted bodies: the cited sibling function
 // 0x10991f0 ItemList10991f0<Item10991f0>::Remove
+// CI hash: 0x10991f0 ?Remove@?$ItemList10991f0@UItem10991f0@@@@QEAA_NAEBQEAUItem10991f0@@@Z
 // 0x10992b0 ItemList10991f0<Item10992b0>::Remove
 #include "ItemList10991f0.h"
 

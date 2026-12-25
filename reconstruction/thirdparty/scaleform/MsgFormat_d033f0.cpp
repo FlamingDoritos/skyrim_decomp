@@ -4,6 +4,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142050000_2_o2.cpp:309
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh-reconstruction.json
 // 0xd033f0 MsgFormat_d033f0::FormatValue<DoubleFormatterd033f0, float>
+// CI hash: 0xd033f0 ??$FormatValue@VDoubleFormatterd033f0@@M@MsgFormat_d033f0@@QEAAXAEBM@Z
 // 0xe16400 MsgFormat_d033f0::FormatValue<LongFormattere16400, std::uint16_t>
 // 0xe37d90 MsgFormat_d033f0::FormatValue<BoolFormattere37d90, bool>
 // Adapted bodies: FormatValue follows the cited function of momusdigital/f4_decomp@ac7151ed (CC0-1.0).

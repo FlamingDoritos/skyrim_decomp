@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x5d4030 EffectCollector_5d4030::~EffectCollector_5d4030
+// CI hash: 0x5d4030 ??1EffectCollector_5d4030@@UEAA@XZ
 // 0x5d4120 EffectCollector_5d4120::~EffectCollector_5d4120
 // Adapted bodies: none.
 #include "EffectCollector_5d4030.h"

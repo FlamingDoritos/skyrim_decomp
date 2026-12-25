@@ -5,6 +5,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // Adapted bodies: the cited sibling function
 // 0x62ae20 CallbackTable62ae20<Item62ae20>::Clear
+// CI hash: 0x62ae20 ?Clear@?$CallbackTable62ae20@UItem62ae20@@@@QEAAXP6AXPEAU?$TableSlot62ae20@UItem62ae20@@@@PEAUItem62ae20@@@Z_N@Z
 // 0x14c4f10 CallbackTable62ae20<Item14c4f10>::Clear
 // 0x14c4ff0 CallbackTable62ae20<Item14c4ff0>::Clear
 #include "CallbackTable62ae20.h"

@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x127f480 MovedPayloadBinders127f480<SharedCapture127f480>::Bind
+// CI hash: 0x127f480 ?Bind@?$MovedPayloadBinders127f480@USharedCapture127f480@@@@SA?AV?$UniquePtr@V?$MovedCallableBase127f480@USharedCapture127f480@@@@@bnet@@$$QEAUSharedCapture127f480@@PEAX_K@Z
 // 0x1332790 MovedPayloadBinders127f480<SharedCapture1332790>::Bind
 // 0x13328c0 MovedPayloadBinders127f480<SharedCapture13328c0>::Bind
 // 0x13329f0 MovedPayloadBinders127f480<SharedCapture13329f0>::Bind

@@ -2,7 +2,6 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // Byte128d7f0, Byte12f0d80: GUESS(low) STANDIN
-// vector, HookAllocator12655f0, _Reallocate_exactly: GUESS(low)
 #pragma once
 
 #include "../../std/HookAllocator12655f0.h"

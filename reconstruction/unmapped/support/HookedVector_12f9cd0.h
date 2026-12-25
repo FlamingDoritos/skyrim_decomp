@@ -2,7 +2,6 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // Target12f9cd0, Target1346660: GUESS(low) STANDIN
-// HookedVector, bnet, UniquePtr: GUESS(low)
 // bnet::UniquePtr: EXE_RTTI; declared in the included header, that the vectors hold such pointers is a guess
 #pragma once
 

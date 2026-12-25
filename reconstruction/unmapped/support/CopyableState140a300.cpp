@@ -4,6 +4,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // Adapted bodies: none
 // 0x140a300 CopyableState140a300::Clone
+// CI hash: 0x140a300 ?Clone@CopyableState140a300@@UEBA?AV?$OwningPointer131b290@VCopyableObject140a300@@@@XZ
 // 0x1459070 CopyableState1459070::Clone
 #include "CopyableState140a300.h"
 

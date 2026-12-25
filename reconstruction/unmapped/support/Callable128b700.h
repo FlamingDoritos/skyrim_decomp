@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // Signature128b700, Signature128e7e0, CallableOwner128b700, CallableObject128b700, Callable128b700, Function128b700: GUESS(low) STANDIN
-// Signature, Release, a_other, release, data, Reset, Slot00, Slot01, Slot02, MoveInto, a_buffer, a_size, owner, buffer, moved, move: GUESS(low)
+// Signature, Release, a_other, release, data, Reset, Slot00, Slot01, Slot02, MoveInto, a_buffer, a_size, owner, buffer, moved: GUESS(low)
 #pragma once
 
 #include <cstddef>

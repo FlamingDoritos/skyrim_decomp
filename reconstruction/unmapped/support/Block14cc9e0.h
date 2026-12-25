@@ -2,7 +2,8 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // ProcessMemory14cc9e0, Block14cc9e0, Member630200, Block630200: GUESS(low) STANDIN
-// a_memory, MemoryManager, Instance, Deallocate, references, unk00, Clear, unk08, Block, ReleaseBlock14cc9e0, a_block, _InterlockedDecrement: GUESS(low)
+// a_memory, references, unk00, Clear, unk08, Block, ReleaseBlock14cc9e0, a_block: GUESS(low)
+// MemoryManager: declared and labelled in bscore/MemoryManager.h
 #pragma once
 
 #include "bscore/MemoryManager.h"

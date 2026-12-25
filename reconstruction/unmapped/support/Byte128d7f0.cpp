@@ -7,7 +7,7 @@
 // 0x12f0d80 vector::_Reallocate_exactly
 // CI hash: 0x128d7f0 ?_Reallocate_exactly@?$vector@W4Byte128d7f0@@U?$HookAllocator12655f0@W4Byte128d7f0@@@@@std@@AEAAX_K@Z
 // CI hash: 0x12f0d80 ?_Reallocate_exactly@?$vector@W4Byte12f0d80@@U?$HookAllocator12655f0@W4Byte12f0d80@@@@@std@@AEAAX_K@Z
-#include "ByteVector128d7f0.h"
+#include "Byte128d7f0.h"
 
 // The move to a block of a given size.
 template void std::vector<Byte128d7f0, HookAllocator12655f0<Byte128d7f0>>::_Reallocate_exactly(std::size_t);

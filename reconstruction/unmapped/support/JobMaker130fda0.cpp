@@ -4,6 +4,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // Adapted bodies: none
 // 0x130fda0 JobMaker130fda0<Job139d100>::MakeWith
+// CI hash: 0x130fda0 ?MakeWith@?$JobMaker130fda0@VJob139d100@@@@SAPEAVJob139d100@@AEBV?$shared_ptr@X@std@@AEBQEAXAEB_NPEAX@Z
 // 0x130fe40 JobMaker130fda0<Job139d100>::Make
 // 0x130fee0 JobMaker130fda0<Job139d300>::MakeWith
 // 0x130ff80 JobMaker130fda0<Job139d300>::Make

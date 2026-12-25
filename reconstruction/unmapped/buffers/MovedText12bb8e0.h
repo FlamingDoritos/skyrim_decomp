@@ -2,7 +2,8 @@
 // Code origin: original, written from the pinned image listing on the merged text class of InlineText130c6e0.h.
 // SPDX-License-Identifier: CC0-1.0
 // InlineText130c6e0, HookAllocator12655f0: declared and labelled in the included header
-// MovedText12bb8e0, Text12bb8e0, Text137bbd0, Text12bbc60, Text142e4f0, Capacity, Tag, a_other: GUESS(low) STANDIN; the text types are not identified, their capacities are those of the append methods at 0x1271380 and 0x1270cc0
+// MovedText12bb8e0, Text12bb8e0, Text137bbd0, Text12bbc60, Text142e4f0, Tag: GUESS(low) STANDIN; the text types are not identified, their capacities are those of the append methods at 0x1271380 and 0x1270cc0
+// text: GUESS(low)
 #pragma once
 
 #include <cstddef>

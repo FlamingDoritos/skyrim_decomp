@@ -1,6 +1,6 @@
-// Source exposure: mixed (the pinned image listing; its run-time type information; community declarations through the included shared headers).
-// Code origin: explicit instantiations of the project's dispatcher template in NativeFunction0.h, set out like the project's unit for 0xa0eef0.
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (the pinned image listing and its RTTI; community declarations in NativeFunctionBase.h).
+// Code origin: written from the pinned image listing on the community declarations in NativeFunctionBase.h; the template has the form of NativeFunction1 in the merged NativeFunction1_a18d10.h, without the argument.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xa0e710 BSScript::NativeFunction0<Actor, std::int32_t>::MarshallAndDispatch
 // CI hash: 0xa0e710 ?MarshallAndDispatch@?$NativeFunction0@VActor@@H@BSScript@@UEBA_NAEAVVariable@2@AEAVIVirtualMachine@2@I0AEBVStackFrame@2@@Z

@@ -5,7 +5,7 @@
 // MsgFormat_d033f0, NextFormatter, Bind, DataSize, MemPool: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the class MsgFormat, with a suffix because the merged one binds formatters of one type
 // StackMemPool: from MsgFormat_e57110.h, labelled there
 // Formatterd033f0, DoubleFormatterd033f0, LongFormattere16400, BoolFormattere37d90: GUESS(low) STANDIN; only their sizes and what they are made from are known
-// FormatValue, Formatter, T, unk00, unk0A, a_size, a_pool, a_format, a_value, a_formatter, a_allocated: GUESS(low)
+// FormatValue, Formatter, T, unk00, unk0A: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -63,7 +63,7 @@ public:
     template <class Formatter, class T>
     void FormatValue(const T& a_value);
 
-    std::uint8_t unk00[0x9];    // 000
+    std::uint8_t unk00[0x9];  // 000
     std::uint8_t DataSize;      // 009, the number of the current argument
     std::uint8_t unk0A[0x1D6];  // 00A
     StackMemPool MemPool;       // 1E0

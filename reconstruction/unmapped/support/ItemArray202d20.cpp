@@ -5,6 +5,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // Adapted bodies: the cited sibling function
 // 0x202d20 ItemArray202d20<Element202d20>::Erase
+// CI hash: 0x202d20 ?Erase@?$ItemArray202d20@UElement202d20@@@@QEAA?AU?$ArrayPlace202d20@UElement202d20@@@@U2@@Z
 // 0x82c710 ItemArray202d20<Element82c710>::Erase
 // 0x9f74f0 ItemArray202d20<Element9f74f0>::Erase
 // 0x1051860 ItemArray202d20<Element1051860>::Erase

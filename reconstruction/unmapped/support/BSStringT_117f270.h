@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStringT_117f270: GUESS(low) STANDIN
-// GetLength, wcslen, a_text, a_length, a_string, Min117f270, a_first, a_second, count, length, Function10c1d0, Function10c240, end: GUESS(low)
+// GetLength, a_text, a_length, a_string, Min117f270, a_first, a_second, length, end: GUESS(low)
 // _data, _size, _capacity, Set: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 

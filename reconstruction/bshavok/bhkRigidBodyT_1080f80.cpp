@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x1080f80 bhkRigidBodyT::CreateObject
+// CI hash: 0x1080f80 ?CreateObject@bhkRigidBodyT@@SAPEAV1@XZ
 // 0x10818a0 bhkRigidBodyT::CreateStreamObject
 // Adapted bodies: the compared bodies, from their twin 0xf76df0 (reconstruction/gamebryo/nimain/NiBSplineData_f76df0.cpp)
 #include "bhkRigidBodyT_1080f80.h"
