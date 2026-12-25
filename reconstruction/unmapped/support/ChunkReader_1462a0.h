@@ -48,7 +48,7 @@ void ChunkReader::Read(T& a_value)
     }
 }
 
-// Values of twenty kinds: the image keeps a copy of the function for each of them, so their types are different there.
+// guess: values of twenty kinds; the image keeps a copy of the function for each of them, so their types are probably different there.
 // Only their length is known, and that the whole value is one number when its bytes are turned around.
 struct Value1462a0
 {

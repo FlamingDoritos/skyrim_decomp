@@ -1,12 +1,14 @@
-// Source exposure: mixed (community declarations through the included gamebryo/nimain/NiQuatTransform.h; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
+// Source exposure: mixed (community declarations through the included gamebryo/nimain/NiQuatTransform.h and bssystem/BSIOStreamTraits_fe4600.h, whose names also come from the CrashLogger PDB and an FO4 PDB layout; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Recordfe3870, Itemfe3870, Writerfe3870, Streamfe3870, Ownerfe3870: GUESS(low) STANDIN
+// Recordfe3870, Itemfe3870, Streamfe3870, Ownerfe3870: GUESS(low) STANDIN
+// BSIOStreamTraits, Write: from bssystem/BSIOStreamTraits_fe4600.h, labelled there
 // NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); that the numbers are points is a guess
-// unk00, unk08, unk0C, unk18, unk1C, unk20, unk28, unk2C, unk38, unk48, unk4C, Functionfe4600, a_data, a_size, Functionfe3870, a_index, a_stream, a_count, a_swap, unk160, Swap, item, record: GUESS(low)
+// unk00, unk08, unk0C, unk18, unk1C, unk20, unk28, unk2C, unk38, unk48, unk4C, Functionfe3870, a_index, a_stream, a_count, a_swap, unk160, Swap, item, record: GUESS(low)
 #pragma once
 
 #include "bscore/ByteOrder.h"
+#include "bssystem/BSIOStreamTraits_fe4600.h"
 #include "gamebryo/nimain/NiQuatTransform.h"
 
 #include <cstdint>
@@ -46,19 +48,11 @@ public:
     std::uint32_t unk4C;  // 4C
 };
 
-class Writerfe3870
-{
-public:
-    void Functionfe4600(const void* a_data, std::uint32_t a_size);  // callee at 0xfe4600
-
-    std::uint8_t unk00[0x8];  // 00
-};
-
 class Streamfe3870
 {
 public:
-    std::uint8_t unk00[0x8];  // 00
-    Writerfe3870 unk08;  // 08
+    std::uint64_t unk00;  // 00
+    BSIOStreamTraits unk08;  // 08
 };
 
 class Ownerfe3870

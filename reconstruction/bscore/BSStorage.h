@@ -1,4 +1,4 @@
-// Source exposure: mixed (names and declarations from community headers; CrashLogger PDB names; base classes, sizes and the compared functions from the pinned image; the New Vegas sibling source through bscore/ByteOrder.h).
+// Source exposure: mixed (names and declarations from community headers; CrashLogger PDB names; base classes, sizes and the compared functions from the pinned image; the New Vegas sibling source through bscore/ByteOrder.h; the Fallout 4 sibling source, for two resemblances only).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStorage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
@@ -11,6 +11,8 @@
 // WriteBuffer, WriteBuffer::curPtr: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; only the member that is used
 // BSStorage::swapBytes, BSStorage::buffer, BSStorage::bWriteToBuffer: CRASHLOGGER_PDB(59818@2026.10.24)
 // ReadValue, WriteValue, Reserve, a_value, a_size, value, status, to, kFailed, unk00, unk19: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140460000_6_f4.cpp:64 resembles BSStorage::ReadValue (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141410000_6_f4.cpp:94 resembles BSStorage::WriteValue (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations through the included gamebryo/nimain/NiQuatTransform.h; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
+// Source exposure: mixed (community declarations through the included gamebryo/nimain/NiQuatTransform.h and bssystem/BSIOStreamTraits_fe4600.h, whose names also come from the CrashLogger PDB and an FO4 PDB layout; the pinned image listing; the New Vegas sibling source through bscore/ByteOrder.h).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
@@ -21,5 +21,5 @@ void Ownerfe3870::Functionfe3870(std::uint32_t a_index, Streamfe3870* a_stream, 
     if (a_swap) {
         record.Swap();
     }
-    a_stream->unk08.Functionfe4600(&record, sizeof(record));
+    a_stream->unk08.Write(&record, sizeof(record));
 }
