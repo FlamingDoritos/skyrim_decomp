@@ -1,7 +1,7 @@
-// Source exposure: mixed (the pinned image listing and its run-time type information; CommonLibSSE-NG declarations, also through NiObject.h and MemoryManager.h).
+// Source exposure: mixed (a sibling decompilation, for one resemblance only; the pinned image listing and its run-time type information; CommonLibSSE-NG declarations, also through NiObject.h and MemoryManager.h).
 // Code origin: original reconstruction from the pinned image listing; the class templates follow the merged unit of 0x4b4ae0 (skyrim_shared/tempeffects/ConcreteTempEffectFactory_4b4ae0).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140180000_2_f4_mbstarray.cpp:169 resembles BSTempEffect::operator new (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140180000_2_f4_mbstarray.cpp:169 resembles BSTempEffect::operatornew, the class's operator new (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // ITempEffectFactory, ConcreteTempEffectFactory, BSTempEffect: EXE_RTTI
 // lifetime, cell, age, initialized, effectID, TESObjectCELL, NiObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager: declared and labelled in bscore/MemoryManager.h
