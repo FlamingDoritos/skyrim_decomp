@@ -13,7 +13,7 @@ bool Owner3e12b0::Function3e12b0(BSStorage& a_storage)
 {
     bool read = Function2fe9c0(a_storage);
     Packed3e12b0 packed;
-    read = read && a_storage.Read(sizeof(packed), &packed) == 0;
+    read = read && a_storage.Read(sizeof(packed), reinterpret_cast<std::uint8_t*>(&packed)) == BSStorageDefs::ErrorCode::kNone;
     unk10 = packed.Function632cc0();
-    return read && a_storage.ReadValue(unk14) == 0 && a_storage.ReadValue(unk16) == 0;
+    return read && a_storage.ReadValue(unk14) == BSStorageDefs::ErrorCode::kNone && a_storage.ReadValue(unk16) == BSStorageDefs::ErrorCode::kNone;
 }

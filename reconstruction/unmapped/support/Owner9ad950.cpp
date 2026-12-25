@@ -10,7 +10,7 @@
 // Reads its two numbers, shares the object of a global one and tells whether the reading worked.
 bool Owner9ad950::Function9ad950(BSStorage& a_storage)
 {
-    const bool read = a_storage.ReadValue(unk04) == 0 && a_storage.ReadValue(unk08) == 0;
+    const bool read = a_storage.ReadValue(unk04) == BSStorageDefs::ErrorCode::kNone && a_storage.ReadValue(unk08) == BSStorageDefs::ErrorCode::kNone;
     unk10 = g_object21a36e0->unk210;
     return read;
 }

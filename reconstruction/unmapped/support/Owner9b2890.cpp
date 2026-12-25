@@ -10,5 +10,5 @@
 // Reads its number and tells whether that worked.
 bool Owner9b2890::Function9b2890(BSStorage& a_storage)
 {
-    return a_storage.ReadValue(unk0C) == 0;
+    return a_storage.ReadValue(unk0C) == BSStorageDefs::ErrorCode::kNone;
 }

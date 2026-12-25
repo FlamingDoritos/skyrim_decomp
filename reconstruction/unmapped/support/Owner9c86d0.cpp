@@ -11,7 +11,7 @@
 // guess: the number is the count of the entries.
 bool Owner9c86d0::Function9c86d0(BSStorage& a_storage)
 {
-    bool saved = a_storage.WriteValue(unk08.unk10) == 0;
+    bool saved = a_storage.WriteValue(unk08.unk10) == BSStorageDefs::ErrorCode::kNone;
     if (saved) {
         Saver9c86d0 saver{ true, &a_storage };
         unk08.Function9c94f0(saver);

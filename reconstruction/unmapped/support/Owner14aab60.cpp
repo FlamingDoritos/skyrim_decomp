@@ -14,12 +14,12 @@ bool Owner14aab60::Function14aab60(BSStorage& a_storage, std::uint32_t& a_value)
     switch (unk10) {
     case 0: {
         std::uint16_t value = 0;
-        read = a_storage.ReadValue(value) == 0;
+        read = a_storage.ReadValue(value) == BSStorageDefs::ErrorCode::kNone;
         a_value = value;
         break;
     }
     case 1:
-        read = a_storage.ReadValue(a_value) == 0;
+        read = a_storage.ReadValue(a_value) == BSStorageDefs::ErrorCode::kNone;
         break;
     default:
         break;
