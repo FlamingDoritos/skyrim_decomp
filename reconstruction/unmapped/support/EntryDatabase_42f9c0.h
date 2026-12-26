@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // EntryKindA_42f9c0, EntryKindB_42fa60, FoundEntry_42f9c0, EntryTable_42f9c0, EntryDatabase_42f9c0: GUESS(low) STANDIN
-// kNotFound_42f9c0, Kind, Find, a_id, a_entry, a_allowSearch, Request, a_path, a_result, a_priority, a_arguments, FindAndRequest, entry, result, unk00, table: GUESS(low)
+// kNotFound_42f9c0, Kind, Find, a_id, a_entry, a_allowSearch, Request, a_path, a_result, a_priority, a_arguments, Lookup, FindAndRequest, entry, result, unk00, table: GUESS(low)
 // RequestResult, kPending, ResourceID_ed3e80, EntryHandle_bc8c30, RequestArguments_bc8c30, g_waitForRequest2079500: from the included headers, labelled there
 #pragma once
 
@@ -34,19 +34,26 @@ public:
     RequestResult Request(const char* a_path, FoundEntry_42f9c0* a_entry, EntryHandle_bc8c30& a_result,
                           std::uint32_t a_priority, const RequestArguments_bc8c30& a_arguments);  // callees at 0x42fb00 and 0x42fe60
 
+    // Looks an entry up; the entry is null when there is none.
+    bool Lookup(const ResourceID_ed3e80& a_id, FoundEntry_42f9c0*& a_entry, bool a_allowSearch)
+    {
+        a_entry = nullptr;
+        return Find(a_id, a_entry, a_allowSearch);
+    }
+
     // Requests the entry of a path; a hook runs when the resource is still being loaded.
     RequestResult FindAndRequest(const char* a_path, EntryHandle_bc8c30& a_result, bool a_allowSearch,
                                  std::uint32_t a_priority, const RequestArguments_bc8c30& a_arguments)
     {
-        FoundEntry_42f9c0* entry = nullptr;
-        if (Find(ResourceID_ed3e80(a_path), entry, a_allowSearch)) {
-            const RequestResult result = Request(a_path, entry, a_result, a_priority, a_arguments);
+        FoundEntry_42f9c0* entry;
+        RequestResult      result = kNotFound_42f9c0;
+        if (Lookup(ResourceID_ed3e80(a_path), entry, a_allowSearch)) {
+            result = Request(a_path, entry, a_result, a_priority, a_arguments);
             if (result == kPending) {
                 g_waitForRequest2079500();
             }
-            return result;
         }
-        return kNotFound_42f9c0;
+        return result;
     }
 
     std::uint64_t unk00;  // 00

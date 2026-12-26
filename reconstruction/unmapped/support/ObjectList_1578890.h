@@ -1,41 +1,25 @@
 // Source exposure: mixed (this project's unit for 0x52ed50; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
-// CountedObject1578890, ObjectNode1578890, ObjectList1578890: GUESS(low) STANDIN
-// DeleteThis, refCount, ReleaseObject, held, object, _InterlockedDecrement, next, prev, RemoveAll, TakeNext, a_cursor, node, head, tail, count, cursor: GUESS(low)
+// ListedObject1578890, ObjectNode1578890, ObjectList1578890: GUESS(low) STANDIN
+// next, prev, object, RemoveAll, TakeNext, a_cursor, node, head, tail, count, cursor: GUESS(low)
+// NiPointer, NiRefObject: from the included headers, labelled there
 #pragma once
 
+#include "../../gamebryo/nimain/NiPointer.h"
+
 #include <cstdint>
-#include <intrin.h>
+#include <new>
 
-// The counting base of the objects.
-class CountedObject1578890
+class ListedObject1578890 : public NiRefObject
 {
-public:
-    virtual ~CountedObject1578890();  // 00
-    virtual void DeleteThis();        // 01
-
-    long refCount;  // 08
 };
 
 struct ObjectNode1578890
 {
-    // Lets go of the object, when there is one.
-    void ReleaseObject()
-    {
-        CountedObject1578890* const held = object;
-        if (held) {
-            object = nullptr;
-            // atomic: several threads hold an object
-            if (_InterlockedDecrement(&held->refCount) == 0) {
-                held->DeleteThis();
-            }
-        }
-    }
-
-    ObjectNode1578890*    next;    // 00
-    ObjectNode1578890*    prev;    // 08
-    CountedObject1578890* object;  // 10
+    ObjectNode1578890*             next;    // 00
+    ObjectNode1578890*             prev;    // 08
+    NiPointer<ListedObject1578890> object;  // 10
 };
 
 class ObjectList1578890
