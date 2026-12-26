@@ -19,7 +19,7 @@ struct Job12fd520 : Sub_1347af0
     std::atomic<bool> isStarted;  // 10
 };
 
-// A large object with such a part. A partial view.
+// A large object with two such parts. A partial view.
 struct Owner12fd520
 {
     std::uint64_t unk0000[0x16F7];  // 0000

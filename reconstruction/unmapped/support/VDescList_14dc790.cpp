@@ -6,17 +6,13 @@
 // 0x14dc790 VDescList_14dc790::GetEntry
 #include "VDescList_14dc790.h"
 
+// Gives the entry of a_index, or the shared empty one.
 const VariableDescription_14dc790& VDescList_14dc790::GetEntry(std::uint32_t a_index) const
 {
     if (a_index < count) {
         return entries[a_index];
     }
 
-    struct Shared
-    {
-        Shared() {}
-        VariableDescription_14dc790 entry;
-    };
-    static Shared shared;
-    return shared.entry;
+    static InvalidVariable_14dc790 invalidVariable;
+    return invalidVariable.entry;
 }

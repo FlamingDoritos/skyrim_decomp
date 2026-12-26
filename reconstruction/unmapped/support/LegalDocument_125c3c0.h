@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // LegalText_125c3c0, OwnedText_125c3c0, LegalDocument_125c3c0: GUESS(low) STANDIN
-// a_other, text, lengths, Set, a_text, a_capacity, Release, Reset, old, Free, unk00, unk04, title, body, accept, longText, size, strlen, strcpy_s: GUESS(low)
+// a_other, text, length, capacity, Set, a_text, a_capacity, Release, Reset, old, Free, unk00, unk04, title, body, accept, longText, size, strlen, strcpy_s: GUESS(low)
 // MemoryManager, Instance, Allocate, Deallocate, g_legalDocumentDefault: from the included headers, labelled there
 #pragma once
 
@@ -16,16 +16,17 @@
 class LegalText_125c3c0
 {
 public:
-    LegalText_125c3c0(const LegalText_125c3c0& a_other) : text(nullptr), lengths(0)
+    LegalText_125c3c0(const LegalText_125c3c0& a_other) : text(nullptr), length(0), capacity(0)
     {
         Set(a_other.text ? a_other.text : g_legalDocumentDefault, 0);
     }
     ~LegalText_125c3c0();  // callee at 0x10d6a0
 
-    void Set(const char* a_text, std::uint32_t a_capacity);  // callee at 0x10d710
+    bool Set(const char* a_text, std::uint32_t a_capacity);  // callee at 0x10d710
 
     char*         text;     // 00
-    std::uint32_t lengths;  // 08
+    std::uint16_t length;    // 08
+    std::uint16_t capacity;  // 0A
 };
 
 // Owns a plain text.

@@ -20,14 +20,14 @@ public:
     std::uint64_t unk08;  // 08
 };
 
-// The name of the file; two bits of the pointer say which heap it uses.
+// The name of the file. guess: the two lowest bits of the pointer are flags.
 struct FileName_1175420
 {
     // The last owner frees the text.
     ~FileName_1175420()
     {
         Text* const text = reinterpret_cast<Text*>(tagged & ~static_cast<std::uintptr_t>(3));
-        // The count changes with a locked instruction because strings are shared between threads.
+        // the count is shared between threads
         if (_InterlockedExchangeAdd(&text->refCount, -1) == 1) {
             g_scaleformHeap3275ae0->Free(text);
         }

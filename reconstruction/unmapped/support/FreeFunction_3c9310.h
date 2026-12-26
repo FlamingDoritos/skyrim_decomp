@@ -8,7 +8,7 @@
 #include "AttackDataHashMap44b0a0_44b0a0.h"
 
 // The map of the shared objects; the lookup of AttackDataHashMap44b0a0 is inlined here.
-extern BSTHashMap<const void*, NiPointer<NiRefObject>> g_map209c958;
+extern BSTHashMap<const void*, NiPointer<NiRefObject>> g_map209c958;  // data at 0x209c958
 
 // Looks up a_key; on a hit, shares the stored object with a_out and returns true. Without a hit a_out is empty.
 bool FindShared_3c9310(const void* a_key, NiPointer<NiRefObject>& a_out);  // compared: 0x3c9310

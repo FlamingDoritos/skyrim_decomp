@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
-// Adapted bodies: none
+// Adapted bodies: Find follows AttackDataHashMap44b0a0::Find in AttackDataHashMap44b0a0_44b0a0.cpp.
 // 0x3c9310 FindShared_3c9310
 #include "FreeFunction_3c9310.h"
 
@@ -29,6 +29,7 @@ static inline bool Find(const BSTHashMap<const void*, NiPointer<NiRefObject>>& a
     return found;
 }
 
+// Empties a_out, then looks the key up in the shared map.
 bool FindShared_3c9310(const void* a_key, NiPointer<NiRefObject>& a_out)
 {
     NiRefObject* const previous = a_out._ptr;
@@ -37,6 +38,7 @@ bool FindShared_3c9310(const void* a_key, NiPointer<NiRefObject>& a_out)
         previous->DecRefCount();
     }
 
+    // the map takes its keys by reference
     const void* const key = a_key;
     return Find(g_map209c958, key, a_out);
 }

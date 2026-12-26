@@ -1,7 +1,7 @@
 // Source exposure: mixed (this project's unit for 0x14aa440; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
-// VariableDescription_14dc790, VDescList_14dc790: GUESS(low) STANDIN
+// VariableDescription_14dc790, InvalidVariable_14dc790, VDescList_14dc790: GUESS(low) STANDIN
 // name, type, GetEntry, a_index, entries, unk08, count, Shared, entry, shared: GUESS(low)
 // BSFixedString, GetEmptyVarName: from the included headers, labelled there
 #pragma once
@@ -18,6 +18,14 @@ struct VariableDescription_14dc790
 
     BSFixedString name;  // 00
     std::uint64_t type;  // 08; a BSScript::TypeInfo as one number
+};
+
+// The entry that stands for every index past the described variables. The merged InvalidEntry_14dd0d0 is the same type.
+struct InvalidVariable_14dc790
+{
+    InvalidVariable_14dc790() {}
+
+    VariableDescription_14dc790 entry;  // 00
 };
 
 // The described variables of a function.

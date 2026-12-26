@@ -37,9 +37,7 @@ public:
     void Clear()
     {
         if (data) {
-            if (size) {
-                DestroyItems(static_cast<OwnedEntry15d22c0*>(data), size);
-            }
+            DestroyItems(static_cast<OwnedEntry15d22c0*>(data), size);
             Free();
             size = 0;
         }

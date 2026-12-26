@@ -10,7 +10,7 @@
 void LoadStateOwner_d81270::FinishLoading()
 {
     {
-        const SectionLockHolder_d81270 held(tableLock);
+        const Locker1187640 held(&tableLock);
         first.Resize(frameCount);
         second.Resize(frameCount);
         unk1D0 = 0;

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
-// Adapted bodies: none
+// Adapted bodies: HandleReply follows SubObj_13aa770::Handle in FreeFunction_13aa770.h, with the parameters by reference.
 // 0x13abd70 ReplySession_13abd70::HandleReply
 #include "ReplySession_13abd70.h"
 

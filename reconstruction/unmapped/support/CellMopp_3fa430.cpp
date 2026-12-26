@@ -7,7 +7,7 @@
 // CI hash: 0x3fa430 ??0CellMopp_3fa430@@QEAA@XZ
 #include "CellMopp_3fa430.h"
 
-// Starts without shapes and counts the object.
+// Starts empty and counts the object.
 CellMopp_3fa430::CellMopp_3fa430() : unk10(nullptr)
 {
     ++g_cellMoppCount31e0b14;

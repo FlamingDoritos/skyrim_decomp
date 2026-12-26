@@ -7,15 +7,8 @@
 // CI hash: 0xe03940 ??0LineStyle_e03940@@QEAA@AEBV0@@Z
 #include "LineStyle_e03940.h"
 
-// Starts without a fill, then takes over all values.
+// Starts without a fill and assigns the other style.
 LineStyle_e03940::LineStyle_e03940(const LineStyle_e03940& a_other) : fill(nullptr)
 {
-    width = a_other.width;
-    color = a_other.color;
-    flags = a_other.flags;
-    miterLimit = a_other.miterLimit;
-    ClearFill();
-    if (a_other.fill) {
-        fill = new FillStylee03c90(*a_other.fill);
-    }
+    *this = a_other;
 }

@@ -28,7 +28,7 @@ ArchiveInfo1c8450* GetInfoec6680(Archive1c8450* a_archive);  // callee at 0xec66
 // The list of 0x2077e40 with one more function.
 struct ArchiveList1c8450
 {
-    // Puts an entry on the list; a_isNew is not looked at by the caller here.
+    // Puts an entry on the list; a_result is not looked at by the caller here.
     void Add1c5de0(const FixedString1c8450& a_name, ArchiveInfo1c8450* a_info, bool* a_result);  // callee at 0x1c5de0
 };
 

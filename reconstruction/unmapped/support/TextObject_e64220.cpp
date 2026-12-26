@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh.json
 // Adapted bodies: none
-// 0xe64220 TextObject_e64220::`scalar deleting destructor
+// 0xe64220 TextObject_e64220::`scalar deleting destructor'
 // CI hash: 0xe64220 ??_GTextObject_e64220@@UEAAPEAXI@Z
 #include "TextObject_e64220.h"
 

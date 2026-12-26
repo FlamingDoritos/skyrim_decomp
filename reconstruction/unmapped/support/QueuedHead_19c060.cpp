@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // Adapted bodies: none
-// 0x19c060 QueuedHead_19c060::`scalar deleting destructor
+// 0x19c060 QueuedHead_19c060::`scalar deleting destructor'
 // CI hash: 0x19c060 ??_GQueuedHead_19c060@@UEAAPEAXI@Z
 #include "QueuedHead_19c060.h"
 

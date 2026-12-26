@@ -2,13 +2,14 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // NiRefObject_3fa430, Quarter_3fa430, PointerArray_3fa430, BodyArray_3fa430, CellMopp_3fa430: GUESS(low) STANDIN
-// g_objectCount331c620, refCount, _InterlockedIncrement, unk00, a_maxSize, a_growBy, maxSize, size, usedSize, growBy, base, Allocate, a_count, g_cellMoppCount31e0b14, unk10, quarters, bodies: GUESS(low)
+// g_objectCount331c620, refCount, _InterlockedIncrement, unk00, unk08, unk18, unk20, unk28, a_maxSize, a_growBy, maxSize, size, usedSize, growBy, base, Allocate, a_count, g_cellMoppCount31e0b14, unk10, quarters, bodies: GUESS(low)
 #pragma once
 
 #include <cstdint>
 #include <intrin.h>
 
 // Counts the objects of the engine.
+// volatile: the interlocked intrinsic takes a pointer to one, and other threads change it.
 extern volatile long g_objectCount331c620;  // data at 0x331c620
 
 class NiRefObject_3fa430
@@ -30,7 +31,12 @@ struct Quarter_3fa430
     Quarter_3fa430();   // callee at 0x3fb280
     ~Quarter_3fa430();  // callee at 0x3fb420
 
-    std::uint64_t unk00[6];  // 00
+    std::uint64_t unk00;  // 00
+    std::uint64_t unk08;  // 08
+    std::uint64_t unk10;  // 10
+    std::uint64_t unk18;  // 18
+    std::uint64_t unk20;  // 20
+    std::uint64_t unk28;  // 28
 };
 
 // An array of counted pointers.
