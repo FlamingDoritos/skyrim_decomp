@@ -3,10 +3,11 @@
 // SPDX-License-Identifier: CC0-1.0
 // ScriptBase_d16710, NodeReference_d16710, ScriptObject_d16710, ScriptObjectOwner_d16710: GUESS(low) STANDIN
 // unk00, object, a_block, first, second, unk78, static_assert, DeleteObject, a_object: GUESS(low)
-// GCNode, ReleaseNoded15850, FunctionReferenced15850, gGlobalHeap, Free: from the included headers, labelled there
+// GCNode, ReleaseNoded15850, FunctionReferenced15850, g_globalHeap, Free: from the included headers, labelled there
 #pragma once
 
-#include "../../thirdparty/scaleform/ScriptCalld40980_d40980.h"
+#include "../../thirdparty/scaleform/FunctionReferenced15850_d15850.h"
+#include "../../thirdparty/scaleform/GMemoryHeap_e00f30.h"
 
 #include <cstdint>
 
@@ -29,7 +30,7 @@ struct NodeReference_d16710
 struct ScriptObject_d16710 : public ScriptBase_d16710
 {
     // Gives the block back to the heap it came from.
-    static void operator delete(void* a_block) { gGlobalHeap->Free(a_block); }
+    static void operator delete(void* a_block) { g_globalHeap->Free(a_block); }
 
     NodeReference_d16710    first;     // 68
     NodeReference_d16710    second;    // 70
