@@ -26,6 +26,7 @@ struct OptionalFlag130fda0
             a_other.hasValue = false;
         }
     }
+    // The caller destroys the argument, so the type has a destructor, with nothing to do for a truth value.
     ~OptionalFlag130fda0() {}
 
     bool value;     // 00

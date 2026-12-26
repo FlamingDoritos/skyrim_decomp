@@ -1,8 +1,9 @@
 // Source exposure: mixed (this project's unit for 0x131b300; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
+// OwningPointer131b290: declared and labelled in EpicAuthInfo131b290.h
 // CopyableObject140a300, CopyableState140a300, CopyableState1459070: GUESS(low) STANDIN
-// Clone, Delete, unk08, textBegin, textEnd, textCapacity, textLength, inlineText, listBegin, listEnd, listCapacity, listSize, inlineList: GUESS(low)
+// Clone, Delete, a_other, a_object, block, unk08, textBegin, textEnd, textCapacity, textLength, inlineText, listBegin, listEnd, listCapacity, listSize, inlineList: GUESS(low)
 #pragma once
 
 #include "EpicAuthInfo131b290.h"

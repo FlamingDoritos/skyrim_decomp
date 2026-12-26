@@ -77,10 +77,7 @@ public:
             if (a_release) {
                 heap->Deallocate(entries);
                 capacity = 0;
-                freeCount = 0;
                 entries = nullptr;
-                lastFree = 0;
-                return;
             }
         } else {
             capacity = 0;
@@ -92,7 +89,7 @@ public:
     ~EntryMap148cf10();
 
     // What the destructor hands the entries to.
-    // noexcept: the exception data of both destructors covers the end of an entry with a terminate state, but not this call.
+    // noexcept: guess, because the exception data of both destructors has a terminate state over the end of an entry that leaves this call out.
     static void BeforeDestroy(Entry* a_entry, Value* a_value) noexcept;  // callees at 0x148d550, 0x14aead0
 
     std::uint32_t unk00;      // 00

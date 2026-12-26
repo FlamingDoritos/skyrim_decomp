@@ -10,7 +10,7 @@
 #include "FreeFunction_10c1d0.h"
 #include "FreeFunction_10c240.h"
 
-// Appends a text, first growing the buffer when the result does not fit in it.
+// Appends a text and cuts the result to what the buffer holds.
 BSStringT_3bacf0& BSStringT_3bacf0::operator+=(const char* a_string)
 {
     if (a_string) {

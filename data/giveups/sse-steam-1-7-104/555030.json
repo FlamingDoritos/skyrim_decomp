@@ -8,7 +8,7 @@
       "tried": [
         "one function template with a guard for the lock and a counted pointer to the manager"
       ],
-      "still_differs": "The value for the locked subtraction when the pointer is released is put in another register, so the function has another size.",
+      "still_differs": "The choice of registers differs where the counted pointer is released, so the function has another size.",
       "suspected_cause": "Another release function of the counted pointer than the one tried.",
       "best_similarity": 0.93,
       "similarity_basis": "aligned instruction similarity",

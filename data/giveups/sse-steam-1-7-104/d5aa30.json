@@ -8,8 +8,8 @@
       "tried": [
         "one clear function of a hash table template for all six, with a loop over the entries by index"
       ],
-      "still_differs": "The two registers in the address of each table entry stand in the other order.",
-      "suspected_cause": "The original reaches the entry through an inline function of the table that adds in the other order.",
+      "still_differs": "The choice of registers differs where the entries of the table are read.",
+      "suspected_cause": "The original reaches the entry through an inline function of the table.",
       "best_similarity": 0.9,
       "similarity_basis": "aligned instruction similarity",
       "model": "claude-opus-5-6",

@@ -2,8 +2,9 @@
 // Code origin: adapted from the cited sibling body by way of that unit; checked against the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142560000_2_o2.cpp:696
+// ItemList10991f0::Remove: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the body has the form of the cited function, the name is ours
 // ItemCount10991f0, Item10991f0, Item10992b0, ItemList10991f0: GUESS(low) STANDIN
-// Move, a_items, a_target, a_source, a_count, a_bytes, size, kNotFound, Remove, a_item, capacity, inlineItems, heapItems, count, found, index, moved, behind, source: GUESS(low)
+// Move, a_items, a_target, a_source, a_count, a_bytes, size, kNotFound, a_item, capacity, inlineItems, heapItems, count, found, index, moved, behind, source: GUESS(low)
 #pragma once
 
 #include <cstdint>

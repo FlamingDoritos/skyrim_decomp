@@ -2,12 +2,21 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStringT_117f270: GUESS(low) STANDIN
-// GetLength, a_text, a_length, a_string, Min117f270, a_first, a_second, length: GUESS(low)
+// GetLength, EndAt, a_text, a_length, a_string, Min117f270, a_first, a_second, length: GUESS(low)
 // _data, _size, _capacity, Set: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>
 #include <cstring>
+
+// Gives the smaller of two values.
+inline const std::uint32_t& Min117f270(const std::uint32_t& a_first, const std::uint32_t& a_second)
+{
+    if (a_first >= a_second) {
+        return a_second;
+    }
+    return a_first;
+}
 
 // A string of wide characters on the heap.
 class BSStringT_117f270
@@ -25,6 +34,13 @@ public:
 
     // Replaces the text. a_length, when not zero, is the length to keep, or a larger one to make room for.
     bool Set(const wchar_t* a_text, std::uint32_t a_length = 0);  // callee at 0xebfba0
+
+    // Ends the text after a_length characters and notes the length; a longer one than fits in _size is noted as 0xFFFF.
+    void EndAt(std::uint32_t a_length)
+    {
+        _data[a_length] = 0;
+        _size = static_cast<std::uint16_t>(Min117f270(0xFFFF, a_length));
+    }
 
     BSStringT_117f270& operator+=(const wchar_t* a_string);
 

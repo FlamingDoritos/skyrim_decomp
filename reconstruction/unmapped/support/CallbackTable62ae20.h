@@ -2,8 +2,9 @@
 // Code origin: adapted from the cited sibling body by way of that unit; checked against the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1405c0000_8_o2.cpp:702
+// CallbackTable62ae20::Clear: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the body has the form of the cited function, the name is ours
 // Item62ae20, Item14c4f10, Item14c4ff0, TableSlot62ae20, CallbackTable62ae20: GUESS(low) STANDIN
-// unk00, key, data, next, Callback, a_slot, a_data, Clear, a_callback, a_freeStorage, capacity, freeCount, freeIndex, unk10, unk18, slots, slot, left, storage: GUESS(low)
+// unk00, key, data, next, Callback, a_slot, a_data, a_callback, a_freeStorage, capacity, freeCount, freeIndex, unk10, unk18, slots, slot, left, storage: GUESS(low)
 #pragma once
 
 #include "bscore/MemoryManager.h"

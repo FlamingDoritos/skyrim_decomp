@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400d0000_b_o2.cpp:394
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
+// ItemArray202d20::Erase: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the body has the form of the cited function, the name is ours
 // Adapted bodies: the cited sibling function
 // 0x202d20 ItemArray202d20<Element202d20>::Erase
 // CI hash: 0x202d20 ?Erase@?$ItemArray202d20@UElement202d20@@@@QEAA?AU?$ArrayPlace202d20@UElement202d20@@@@U2@@Z

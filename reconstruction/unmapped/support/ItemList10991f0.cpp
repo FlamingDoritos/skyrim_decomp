@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142560000_2_o2.cpp:696
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
+// ItemList10991f0::Remove: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the body has the form of the cited function, the name is ours
 // Adapted bodies: the cited sibling function
 // 0x10991f0 ItemList10991f0<Item10991f0>::Remove
 // CI hash: 0x10991f0 ?Remove@?$ItemList10991f0@UItem10991f0@@@@QEAA_NAEBQEAUItem10991f0@@@Z

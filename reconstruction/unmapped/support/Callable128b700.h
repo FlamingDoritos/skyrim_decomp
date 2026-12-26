@@ -71,7 +71,7 @@ public:
         if (this != &a_other) {
             if (a_other.HasObject() && a_other.IsInPlace()) {
                 owner = static_cast<CallableObject128b700<Signature>*>(a_other.owner.data)->MoveInto(buffer, sizeof(buffer));
-                // The object that was moved from is dropped at once.
+                // guess: the object that was moved from is released by hand; the destructor of the empty owner then calls the function once more, with null.
                 CallableOwner128b700<Signature> moved(std::move(a_other.owner));
                 moved.Reset();
             } else {

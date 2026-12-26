@@ -32,7 +32,7 @@ public:
         return _size;
     }
 
-    // Replaces the text. a_length, when not zero, is the length to keep, or a larger one to make room for.
+    // Replaces the text. a_length, when not zero, is the length that is asked for; the buffer stays as large as it is.
     bool Set(const char* a_text, std::uint32_t a_length = 0);  // callee at 0x19ebc0
 
     // Ends the text after a_length characters and notes the length; a longer one than fits in _size is noted as 0xFFFF.
