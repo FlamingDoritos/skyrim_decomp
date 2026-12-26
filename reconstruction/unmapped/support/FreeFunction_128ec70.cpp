@@ -8,12 +8,12 @@
 #include "FreeFunction_128ec70.h"
 
 #include <algorithm>
-#include <cwchar>
+#include <string.h>
 
 // Returns the number of characters of a text with its terminator.
 static inline std::size_t TextSize(const wchar_t* a_text)
 {
-    return std::wcslen(a_text) + 1;
+    return wcslen(a_text) + 1;
 }
 
 // Compares the characters of both texts up to the end of the shorter one, its terminator included.
