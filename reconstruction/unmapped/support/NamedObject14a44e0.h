@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // BSFixedString, NamedPart14a44e0, NamedObject14a44e0: GUESS(low) STANDIN
-// a_other, data, GetEmptyString_17eed0, GetName, a_owner, a_name, HasName, unk00, kKindMask, kNamedKind, owner, part, unk30, kind, result, empty: GUESS(low)
+// a_other, data, GetEmptyString_17eed0, GetName, a_owner, a_name, HasName, unk00, unk08, unk10, kKindMask, kNamedKind, owner, part, unk30, kind, result, empty: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -26,7 +26,9 @@ public:
     bool GetName(void* a_owner, BSFixedString& a_name);  // callee at 0x14aaa10
     bool HasName(void* a_owner);                         // callee at 0x14aab30
 
-    std::uint64_t unk00[3];  // 00
+    std::uint64_t unk00;  // 00
+    std::uint64_t unk08;  // 08
+    std::uint64_t unk10;  // 10
 };
 
 class NamedObject14a44e0

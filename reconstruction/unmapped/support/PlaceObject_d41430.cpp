@@ -7,8 +7,6 @@
 // CI hash: 0xd41430 ??_GPlaceObject_d41430@@UEAAPEAXI@Z
 #include "PlaceObject_d41430.h"
 
-// Not compared: making a tag here makes the compiler emit its table and with it the deleting destructor.
-PlaceObject_d41430* PlaceObjectOwner_d41430::Create()
-{
-    return new PlaceObject_d41430;
-}
+// Emission helper, not compared (docs/declaration-kit.md): the empty constructor makes the compiler emit the table of the class and
+// with it the deleting destructor.
+PlaceObject_d41430::PlaceObject_d41430() {}

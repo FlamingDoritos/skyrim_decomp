@@ -1,8 +1,8 @@
 // Source exposure: mixed (this project's unit for 0xd40290; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
-// PlaceObject_d41430, PlaceObjectOwner_d41430: GUESS(low) STANDIN
-// kHasHandlers, HasHandlers, GetHandlers, packedData, handlers, Create: GUESS(low)
+// PlaceObject_d41430: GUESS(low) STANDIN
+// kHasHandlers, HasHandlers, GetHandlers, packedData, handlers: GUESS(low)
 // MovieTagd401a0, EventHandlersd401a0: from the included headers, labelled there
 #pragma once
 
@@ -16,6 +16,8 @@ class PlaceObject_d41430 : public MovieTagd401a0
 {
 public:
     static constexpr std::uint8_t kHasHandlers = 0x80;
+
+    PlaceObject_d41430();
 
     // The handlers exist only when the flag says so. The image also has it as a function of its own, at 0xd40290.
     ~PlaceObject_d41430() override
@@ -35,12 +37,6 @@ public:
         return handlers;
     }
 
+    // A raw buffer by design, like the one of the tags in the included header.
     std::uint8_t packedData[1];  // 08; the first byte holds flags
-};
-
-// Whatever keeps these tags.
-struct PlaceObjectOwner_d41430
-{
-    // Makes a tag.
-    static PlaceObject_d41430* Create();
 };
