@@ -1,5 +1,5 @@
 // Source exposure: mixed (a sibling decompilation; the pinned image listing).
-// Code origin: adapted from the cited sibling body by way of that unit; checked against the pinned image listing.
+// Code origin: adapted from the cited sibling body by way of bsshader/Renderer_100e080.cpp; checked against the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141d00000_f_o2.cpp:71 (the loader without the resource; adapted by way of bsshader/Renderer_100e080.cpp, CC0-1.0)
 // TextureLoader100e980: GUESS(low) STANDIN

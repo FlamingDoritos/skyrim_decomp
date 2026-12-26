@@ -23,7 +23,6 @@ namespace
 ArchiveFile* OpenArchiveFile(Archive* a_archive, BSFileEntry* a_entry, std::uint64_t a_bufferSize, const char* a_fileName)
 {
     ArchiveFile* file = nullptr;
-    // NOTE: original also tests the address of the entry
     if (a_entry && a_archive->IsFileEntryValid(a_entry, false)) {
         if (TestBit(a_archive->flags, kCompressedFlagBit) == TestBit(a_entry->size, kCompressionToggleBit)) {
             file = new ArchiveFile(a_fileName, a_archive, a_entry->offset & kOffsetMask, a_entry->size & kSizeMask, a_bufferSize);

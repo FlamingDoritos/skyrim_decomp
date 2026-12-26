@@ -2,8 +2,8 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // PlaceObject_d41430: GUESS(low) STANDIN
-// HasHandlers, GetHandlers, handlers: GUESS(low)
-// kHasHandlers, packedData, MovieTagd401a0, EventHandlersd401a0: from the included headers, labelled there
+// HasHandlers, GetData, GetHandlers, handlers, flags: GUESS(low)
+// kHasHandlers, MovieTagd401a0, EventHandlersd401a0: from the included headers, labelled there
 #pragma once
 
 #include "../../thirdparty/scaleform/PlaceObjectd401a0.h"
@@ -27,16 +27,18 @@ public:
         }
     }
 
-    bool HasHandlers() const { return (packedData[0] & kHasHandlers) != 0; }
+    // The packed data as the file has them: a byte of flags, then what the flags announce.
+    const std::uint8_t* GetData() const { return &flags; }
+
+    bool HasHandlers() const { return (GetData()[0] & kHasHandlers) != 0; }
 
     // The pointer stands right behind the flags, not aligned.
     EventHandlersd401a0* GetHandlers() const
     {
         EventHandlersd401a0* handlers;
-        std::memcpy(&handlers, packedData + 1, sizeof(handlers));
+        std::memcpy(&handlers, GetData() + 1, sizeof(handlers));
         return handlers;
     }
 
-    // A raw buffer by design, like the one of the tags in the included header.
-    std::uint8_t packedData[1];  // 08; the first byte holds flags
+    std::uint8_t flags;  // 08; the rest of the packed data follows the structure
 };

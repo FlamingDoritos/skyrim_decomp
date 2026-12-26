@@ -15,16 +15,19 @@ ObjectTable3cb520::~ObjectTable3cb520()
     ClearEachImpl(Visit_3ccb90, true);
 }
 
+// The same for a table of another kind of object.
 ObjectTable6ba980::~ObjectTable6ba980()
 {
     ClearEachImpl(Visit_6beb40, true);
 }
 
+// The same for a table of another kind of object.
 ObjectTable107a820::~ObjectTable107a820()
 {
     ClearEachImpl(Visit_107ba80, true);
 }
 
+// The same for a table of another kind of object.
 ObjectTable107a900::~ObjectTable107a900()
 {
     ClearEachImpl(Visit_107ba90, true);

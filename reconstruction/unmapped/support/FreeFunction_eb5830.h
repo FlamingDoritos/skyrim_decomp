@@ -2,9 +2,8 @@
 // Code origin: adapted from the cited sibling body by way of bssystem/Archive_eb8720.cpp; checked against the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141b5dad0.cpp:366 Archive::GetFile (adapted by way of bssystem/Archive_eb8720.cpp, CC0-1.0)
-// OpenArchiveFile, a_archiveIndex, a_entry, kCompressedFlagBit, kCompressionToggleBit, kSizeMask, kOffsetMask, kSecondRowBit, file, archive, get: GUESS(low)
+// OpenArchiveFile, a_archiveIndex, a_entry, a_bufferSize, a_fileName, kCompressedFlagBit, kCompressionToggleBit, kSizeMask, kOffsetMask, kSecondRowBit, file, archive, get: GUESS(low)
 // Archive, ArchiveFile, CompressedArchiveFile, BSFileEntry, IsFileEntryValid, TestBit, NiPointer, flags, offset, size: from the included headers, labelled there
-// a_fileName, a_bufferSize: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // g_archivesByType33017f0: from Archive_e4980.h, labelled there
 #pragma once
 

@@ -20,6 +20,7 @@ int CompareNoCase_e37a40(const wchar_t* a_left, const char* a_right, std::size_t
             a = Fold_e46c70(*a_left++);
             b = Fold_e46c70(*a_right++);
         } while (--a_leftLength && a && a == b && *a_right);
+        // NOTE: the original also reads the character behind the null when both texts end together
         if (a == b && (a_leftLength || *a_right)) {
             return static_cast<int>(leftLength - std::strlen(right));
         }
