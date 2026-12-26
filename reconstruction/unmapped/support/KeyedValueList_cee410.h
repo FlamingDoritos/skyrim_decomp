@@ -2,7 +2,8 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // KeyedValue_cee410, KeyedValueList_cee410: GUESS(low) STANDIN
-// value, id, BSTArray, SetValue, a_id, a_value, a_found, i, size, entry, data, BSSpinLock, g_lock3275780, g_values3275768, g_values3275750: GUESS(low)
+// value, id, SetValue, a_id, a_value, a_found, i, entry, g_lock3275780, g_values3275768, g_values3275750: GUESS(low)
+// BSTArray, BSSpinLock, size, data: from the included headers, labelled there
 #pragma once
 
 #include "bscore/BSTArray.h"

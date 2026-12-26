@@ -1,5 +1,5 @@
 // Source exposure: mixed (a sibling decompilation; the pinned image listing).
-// Code origin: adapted from the cited sibling body by way of that unit; checked against the pinned image listing.
+// Code origin: adapted from the cited sibling body by way of bssystem/Archive_eb8720.cpp; checked against the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141b5dad0.cpp:366 Archive::GetFile (adapted by way of bssystem/Archive_eb8720.cpp, CC0-1.0)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
@@ -26,7 +26,6 @@ ArchiveFile* OpenArchiveFile(std::int32_t a_archiveIndex, BSFileEntry* a_entry, 
 {
     ArchiveFile*             file = nullptr;
     const NiPointer<Archive> archive = g_archivesByType33017f0[a_entry->offset >> kSecondRowBit][a_archiveIndex];
-    // NOTE: original also tests the address of the entry
     if (archive && archive->IsFileEntryValid(a_entry, false)) {
         if (TestBit(archive->flags, kCompressedFlagBit) == TestBit(a_entry->size, kCompressionToggleBit)) {
             file = new ArchiveFile(a_fileName, archive.get(), a_entry->offset & kOffsetMask, a_entry->size & kSizeMask, a_bufferSize);

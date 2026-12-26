@@ -1,5 +1,5 @@
 // Source exposure: mixed (a sibling decompilation; the pinned image listing and its run-time type information).
-// Code origin: adapted from the cited sibling body by way of that unit; checked against the pinned image listing.
+// Code origin: adapted from the cited sibling body by way of bssystem/EntryBucketQueue_51f400.h; checked against the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1407c0000_9_o2.cpp:628 (the bucket queue; adapted by way of bssystem/EntryBucketQueue_51f400.h, CC0-1.0)
 // EntryStore19ca40: GUESS(low) STANDIN

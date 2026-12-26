@@ -32,7 +32,7 @@ struct NumberText139deb0 : EmptyText139e8f0<0x20>
     NumberText139deb0& SetFormatted(const char* a_format, ...);  // callee at 0x139deb0
 };
 
-// What a product query asks for. The two ids at the start are added by the merged function at 0x143bd60.
+// What a product query asks for; the members are named after the parameters that carry them. The two ids at the start are added by the merged function at 0x143bd60.
 struct ProductQuery143bb80
 {
     OptionalValue<std::int64_t> productID;      // 00

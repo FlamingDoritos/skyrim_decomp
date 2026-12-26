@@ -28,7 +28,7 @@ using ItemHeap1390bc0 = std::vector<Item1390bc0, bnet::impl::StdAllocator<Item13
 extern template void ItemHeap1390bc0::clear() noexcept;
 extern template void ItemHeap1390bc0::_Destroy(Item1390bc0*, Item1390bc0*);
 
-// A vector that keeps its first items in place.
+// A vector that keeps its first items in place. A partial view: the place of those items comes after the count.
 class ItemVector1390bc0
 {
 public:

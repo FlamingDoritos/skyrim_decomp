@@ -9,8 +9,9 @@
 // Wraps an object with the one handler of its kind.
 Wrapped_df8ca0 Wrap_df8ca0(void* a_object)
 {
-    static Handler_df8ca0   handler;
-    Handler_df8ca0* const   current = &handler;
+    static Handler_df8ca0 handler;
+    // The object is told to the same handler that the result names.
+    Handler_df8ca0* const current = &handler;
     current->Attach(a_object);
     return { current, a_object };
 }

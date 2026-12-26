@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // ScriptBase_d16710, NodeReference_d16710, ScriptObject_d16710, ScriptObjectOwner_d16710: GUESS(low) STANDIN
-// unk00, object, a_block, first, second, unk78, static_assert, DeleteObject, a_object: GUESS(low)
+// unk00, object, a_block, first, second, unk78, function, static_assert, DeleteObject, a_object: GUESS(low)
 // GCNode, ReleaseNoded15850, FunctionReferenced15850, g_globalHeap, Free: from the included headers, labelled there
 #pragma once
 

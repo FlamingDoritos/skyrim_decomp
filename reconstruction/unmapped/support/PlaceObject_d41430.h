@@ -2,8 +2,8 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // PlaceObject_d41430: GUESS(low) STANDIN
-// kHasHandlers, HasHandlers, GetHandlers, packedData, handlers: GUESS(low)
-// MovieTagd401a0, EventHandlersd401a0: from the included headers, labelled there
+// HasHandlers, GetHandlers, handlers: GUESS(low)
+// kHasHandlers, packedData, MovieTagd401a0, EventHandlersd401a0: from the included headers, labelled there
 #pragma once
 
 #include "../../thirdparty/scaleform/PlaceObjectd401a0.h"

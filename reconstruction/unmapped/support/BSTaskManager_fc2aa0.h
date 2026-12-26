@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSTaskManager: EXE_RTTI STANDIN
 // TaskThread_fc2aa0, TaskManagerBase_fc2aa0, TaskQueue_fc2aa0: GUESS(low) STANDIN
-// Stop, unk08, unk00, FreeBlock, a_block, queue, threads, unkA0, threadCount, unkAC, threadData, i: GUESS(low)
+// Stop, unk08, unk00, FreeBlock, a_block, queue, threads, unkA0, threadCount, unkAC, threadData, unkB8, static_assert, i: GUESS(low)
 // MemoryManager, Instance, Deallocate: from the included headers, labelled there
 #pragma once
 
@@ -50,4 +50,6 @@ public:
     std::uint32_t       threadCount;  // A8
     std::uint32_t       unkAC;        // AC
     void*               threadData;   // B0
+    std::uint64_t       unkB8;        // B8
 };
+static_assert(sizeof(BSTaskManager) == 0xC0, "BSTaskManager size");

@@ -24,8 +24,6 @@ class FoundEntry_42f9c0;
 
 constexpr RequestResult kNotFound_42f9c0 = static_cast<RequestResult>(1);
 
-extern void (*g_waitForRequest2079500)();  // data at 0x2079500
-
 template <class Kind>
 class EntryTable_42f9c0
 {

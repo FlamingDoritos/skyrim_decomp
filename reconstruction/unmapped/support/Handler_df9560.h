@@ -17,7 +17,7 @@ public:
 struct Wrapped_df9560
 {
     Handler_df9560* handler;  // 00
-    void*       object;       // 08
+    void*           object;   // 08
 };
 
 Wrapped_df9560 Wrap_df9560(void* a_object);  // compared: 0xdf9560

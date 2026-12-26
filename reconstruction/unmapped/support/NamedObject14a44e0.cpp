@@ -7,13 +7,13 @@
 #include "NamedObject14a44e0.h"
 
 // Gives the name of the object; an object of another kind only tells whether there is one.
-bool NamedObject14a44e0::GetName(BSFixedString& a_name)
+bool NamedObject14a44e0::GetName(PooledText14a44e0& a_name)
 {
     if ((kind & kKindMask) == kNamedKind) {
         return part.GetName(owner, a_name);
     }
     const bool           result = part.HasName(owner);
-    static BSFixedString empty(GetEmptyString_17eed0());
+    static PooledText14a44e0 empty(GetEmptyString_17eed0());
     a_name = empty;
     return result;
 }
