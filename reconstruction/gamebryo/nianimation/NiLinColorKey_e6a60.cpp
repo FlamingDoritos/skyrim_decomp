@@ -7,4 +7,5 @@
 // Adapted bodies: the registration, from its twin 0xe7300 (reconstruction/gamebryo/nianimation/NiTCBRotKey_e7300.h)
 #include "NiLinColorKey_e6a60.h"
 
+// Fills the tables while the program starts.
 NiLinColorKeyautoloader theNiLinColorKeyautoloader;

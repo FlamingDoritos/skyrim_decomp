@@ -9,6 +9,6 @@
 // CI hash: 0x10a5d0 ??__Eg_arrays3699210@@YAXXZ
 #include "ArraySet_e4e50.h"
 
-// Both start empty when the program starts. They are in two source files of the game.
+// Both start empty when the program starts. guess: they belong to two source files of the game, because their initialisers lie far apart.
 ArraySet_e4e50 g_arrays331c3c0;
 ArraySet_e4e50 g_arrays3699210;

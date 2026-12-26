@@ -5,7 +5,7 @@
 // SearchSmallArrayBase, SearchScratch: declared and labelled in the included header
 // SearchStateQueue, SearchClosedTable, SearchInlineArrayAllocator, SearchInlineArray, State, Link, InlineCount: GUESS(low) STANDIN
 // openList, selfLink, nodeCount, openCount, closedCount, sentinel, endOfChain, nodes, capacityAndLocal, heap, local, scratch, visitedNodes: GUESS(low); as in the included header
-// table, unk00, unk04, unk10, unk18, unk20, unk28, unk30, unk70, unk118, unk120, unk128, unk158: GUESS(low); named by offset, purposes unknown
+// table, unk00, unk04, unk08, unk10, unk18, unk20, unk28, unk30, unk70, unk118, unk120, unk128, unk158: GUESS(low); named by offset, purposes unknown
 #pragma once
 
 #include "../../unmapped/support/NavMeshSearchLOS_4eea10.h"
@@ -58,7 +58,9 @@ public:
 
     static std::uint32_t endOfChain;  // data at 0x20b32c0, 0x20b32c4, 0x20b32e4, 0x20d4ba0; one for each kind of table
 
-    std::uint8_t   unk00[0x0C];  // 00
+    std::uint32_t  unk00;        // 00
+    std::uint32_t  unk04;        // 04
+    std::uint32_t  unk08;        // 08
     std::uint32_t  nodeCount;    // 0C
     std::uint32_t  openCount;    // 10
     std::uint32_t  closedCount;  // 14

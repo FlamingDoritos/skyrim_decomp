@@ -12,21 +12,23 @@
 
 #include <new>
 
+// Makes a job whose flag is there.
 template <class Job>
-Job* JobMaker130fda0<Job>::MakeWith(const std::shared_ptr<void>& a_shared, void* const& a_second, const bool& a_flag, void* a_fourth)
+Job* JobMaker130fda0<Job>::MakeWith(const std::shared_ptr<void>& a_shared, void* const& a_second, const bool& a_flag, RequestCallback<Reply139d050>&& a_callback)
 {
     void* const memory = Global3356368::unk(sizeof(Job));
-    return new (memory) Job(a_shared, a_second, OptionalFlag130fda0(a_flag), a_fourth);
+    return new (memory) Job(a_shared, a_second, OptionalFlag130fda0(a_flag), std::move(a_callback));
 }
 
+// Makes a job and hands the flag on as it is.
 template <class Job>
-Job* JobMaker130fda0<Job>::Make(const std::shared_ptr<void>& a_shared, void* const& a_second, OptionalFlag130fda0&& a_flag, void* a_fourth)
+Job* JobMaker130fda0<Job>::Make(const std::shared_ptr<void>& a_shared, void* const& a_second, OptionalFlag130fda0&& a_flag, RequestCallback<Reply139d050>&& a_callback)
 {
     void* const memory = Global3356368::unk(sizeof(Job));
-    return new (memory) Job(a_shared, a_second, std::move(a_flag), a_fourth);
+    return new (memory) Job(a_shared, a_second, std::move(a_flag), std::move(a_callback));
 }
 
-template Job139d100* JobMaker130fda0<Job139d100>::MakeWith(const std::shared_ptr<void>&, void* const&, const bool&, void*);
-template Job139d100* JobMaker130fda0<Job139d100>::Make(const std::shared_ptr<void>&, void* const&, OptionalFlag130fda0&&, void*);
-template Job139d300* JobMaker130fda0<Job139d300>::MakeWith(const std::shared_ptr<void>&, void* const&, const bool&, void*);
-template Job139d300* JobMaker130fda0<Job139d300>::Make(const std::shared_ptr<void>&, void* const&, OptionalFlag130fda0&&, void*);
+template Job139d100* JobMaker130fda0<Job139d100>::MakeWith(const std::shared_ptr<void>&, void* const&, const bool&, RequestCallback<Reply139d050>&&);
+template Job139d100* JobMaker130fda0<Job139d100>::Make(const std::shared_ptr<void>&, void* const&, OptionalFlag130fda0&&, RequestCallback<Reply139d050>&&);
+template Job139d300* JobMaker130fda0<Job139d300>::MakeWith(const std::shared_ptr<void>&, void* const&, const bool&, RequestCallback<Reply139d050>&&);
+template Job139d300* JobMaker130fda0<Job139d300>::Make(const std::shared_ptr<void>&, void* const&, OptionalFlag130fda0&&, RequestCallback<Reply139d050>&&);

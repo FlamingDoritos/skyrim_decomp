@@ -8,7 +8,7 @@
       "tried": [
         "virtual destructor of the object"
       ],
-      "still_differs": "The target tests the object pointer for null first, and lacks one filler instruction after a call.",
+      "still_differs": "The target tests the object pointer for null first, and the code after one call differs.",
       "suspected_cause": "A function that is given the object and destroys it, not the destructor itself.",
       "best_similarity": 0.88,
       "similarity_basis": "aligned instruction similarity",

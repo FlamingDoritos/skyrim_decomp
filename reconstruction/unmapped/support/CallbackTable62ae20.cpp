@@ -28,10 +28,7 @@ void CallbackTable62ae20<T>::Clear(Callback* a_callback, bool a_freeStorage)
         }
         if (a_freeStorage) {
             TableSlot62ae20<T>* const storage = slots;
-            if (g_textMemMgrState != 2U) {
-                InitTextMemManager(&g_textMemMgr, &g_textMemMgrState);
-            }
-            FreeTextMem(&g_textMemMgr, storage, false);
+            MemoryManager::Instance().Deallocate(storage, false);
             capacity = 0;
             slots = nullptr;
         }

@@ -2,6 +2,7 @@
 // Code origin: original; written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // SynchronizedQueue, NiPointer, IOTask: EXE_RTTI
+// AllocateInterface: declared and labelled in SynchronizedQueue_19c630.h
 #pragma once
 
 #include "SynchronizedQueue_19c630.h"

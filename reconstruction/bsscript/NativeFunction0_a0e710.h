@@ -37,6 +37,7 @@ namespace BSScript
                                  Variable& a_resultValue, const StackFrame& a_frame) const override  // 16
         {
             const Stack* stack = a_frame.parent;
+            // The page of the arguments is asked for here as in every binder; without arguments nothing is read from it.
             stack->GetPageForFrame(&a_frame);
             Stub callback = stub;
             bool success = true;

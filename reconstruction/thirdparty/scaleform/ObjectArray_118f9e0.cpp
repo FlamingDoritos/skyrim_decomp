@@ -9,5 +9,6 @@
 // Adapted bodies: see ObjectArray_d65710.h.
 #include "ObjectArray_118f9e0.h"
 
+// Changes the number of references; those that are dropped let go of their objects.
 template void ObjectArray<Object118f9e0, AutoHeapAllocator>::Resize(const void*, UPInt);  // Reserve at 0x118f6a0
 template void ObjectArray<Object118faa0, AutoHeapAllocator>::Resize(const void*, UPInt);  // Reserve at 0x118f7e0

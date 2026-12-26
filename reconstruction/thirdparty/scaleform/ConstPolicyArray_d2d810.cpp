@@ -7,4 +7,5 @@
 // Adapted bodies: ConstPolicyArray::Reserve is adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GArrayDataBase.h:46 to 80 (GArrayDataBase::Reserve, MIT); the body stands in the included header.
 #include "ConstPolicyArray_d2d810.h"
 
+// Gets room for the wanted number of elements.
 template void ConstPolicyArray<Elementd2d810, GlobalHeapAllocator<2>, GArrayConstPolicy<32, 16, false>>::Reserve(const void*, UPInt);

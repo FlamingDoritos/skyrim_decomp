@@ -6,7 +6,7 @@
 // unk00, key, data, next, Callback, a_slot, a_data, Clear, a_callback, a_freeStorage, capacity, freeCount, freeIndex, unk10, unk18, slots, slot, left, storage: GUESS(low)
 #pragma once
 
-#include "unmapped/support/ExtraTextDisplayData_189740.h"
+#include "bscore/MemoryManager.h"
 
 #include <cstdint>
 
@@ -36,9 +36,9 @@ struct Item14c4ff0
 template <class T>
 struct TableSlot62ae20
 {
-    std::uint64_t key;   // 00
-    T             data;  // 08
-    void*         next;  // 10; null while the slot is empty
+    std::uint64_t    key;   // 00
+    T                data;  // 08
+    TableSlot62ae20* next;  // 10; null while the slot is empty
 };
 
 // A table whose items are handed to a function before they are dropped.

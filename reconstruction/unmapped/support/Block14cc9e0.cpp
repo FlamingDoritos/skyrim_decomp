@@ -11,6 +11,7 @@
 
 #include <intrin.h>
 
+// The block goes with its last owner.
 template <class Block>
 void ReleaseBlock14cc9e0(Block* a_block)
 {

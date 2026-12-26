@@ -7,6 +7,7 @@
 // Adapted bodies: reconstruction/skyrim_shared/refs/BSPointerHandle_2676c0.cpp (GetSmartPointer)
 #include "BSPointerHandle_17ebe0.h"
 
+// A handle is stale when its entry has another age, or when the object no longer has that entry.
 template <class T>
 bool ResolveHandle17ebe0(BSPointerHandle<T>& a_handle, NiPointer<T>& a_out)
 {

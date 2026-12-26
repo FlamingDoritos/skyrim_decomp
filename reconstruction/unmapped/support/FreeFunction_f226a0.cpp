@@ -23,13 +23,13 @@ bool Functionf226a0(float a_dt, Objf22820* a_a, Objf22820* a_b, const Paramf2282
     Functionf23910(subB);
     Functionf23fd0(subA, a_pA->val1C);
     Functionf23fd0(subB, a_pB->val1C);
+    // The values are read as in the merged Functionf22820, which makes the same call.
     const std::uint32_t valB = a_pB->val18;
     const std::uint32_t valA = a_pA->val18;
     void* const         ptrB = a_pB->ptr10;
     void* const         ptrA = a_pA->ptr10;
     return Functionf24010(subA, a_dt, subB, ptrA, ptrB, valA, valB);
 }
-
 
 // A second copy of the same function.
 bool Functionf22760(float a_dt, Objf22820* a_a, Objf22820* a_b, const Paramf22820* a_pA, const Paramf22820* a_pB)

@@ -2,12 +2,21 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStringT_3bacf0: GUESS(low) STANDIN
-// GetLength, a_text, a_length, a_string, buffer, Min3bacf0, a_first, a_second, length, end: GUESS(low)
+// GetLength, EndAt, a_text, a_length, a_string, buffer, Min3bacf0, a_first, a_second, length: GUESS(low)
 // _data, _size, _capacity, Set: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>
 #include <cstring>
+
+// Gives the smaller of two values.
+inline const std::uint32_t& Min3bacf0(const std::uint32_t& a_first, const std::uint32_t& a_second)
+{
+    if (a_first >= a_second) {
+        return a_second;
+    }
+    return a_first;
+}
 
 // A string of up to 259 characters, which it keeps in place. The merged BSStringT_19ebc0.h has this string without this operator.
 class BSStringT_3bacf0
@@ -23,8 +32,15 @@ public:
         return _size;
     }
 
-    // Replaces the text, cut to a_length characters when that is not zero.
+    // Replaces the text. a_length, when not zero, is the length to keep, or a larger one to make room for.
     bool Set(const char* a_text, std::uint32_t a_length = 0);  // callee at 0x19ebc0
+
+    // Ends the text after a_length characters and notes the length; a longer one than fits in _size is noted as 0xFFFF.
+    void EndAt(std::uint32_t a_length)
+    {
+        _data[a_length] = 0;
+        _size = static_cast<std::uint16_t>(Min3bacf0(0xFFFF, a_length));
+    }
 
     BSStringT_3bacf0& operator+=(const char* a_string);
 

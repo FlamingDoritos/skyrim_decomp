@@ -26,7 +26,7 @@
 // CI hash: 0xa61880 ?MarshallAndDispatch@?$NativeFunction0@VTESQuest@@I@BSScript@@UEBA_NAEAVVariable@2@AEAVIVirtualMachine@2@I0AEBVStackFrame@2@@Z
 // 0xa64b20 BSScript::NativeFunction0<TESWeather, std::int32_t>::MarshallAndDispatch
 // CI hash: 0xa64b20 ?MarshallAndDispatch@?$NativeFunction0@VTESWeather@@H@BSScript@@UEBA_NAEAVVariable@2@AEAVIVirtualMachine@2@I0AEBVStackFrame@2@@Z
-// Adapted bodies: none.
+// Adapted bodies: MarshallAndDispatch, from the same function of NativeFunction1 in reconstruction/bsscript/NativeFunction1_a18d10.h, without the argument.
 #include "NativeFunction0_a0e710.h"
 
 // Each unpacks its object, calls the native function and stores the number as the script result.

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStringT_117f270: GUESS(low) STANDIN
-// GetLength, a_text, a_length, a_string, Min117f270, a_first, a_second, length, end: GUESS(low)
+// GetLength, a_text, a_length, a_string, Min117f270, a_first, a_second, length: GUESS(low)
 // _data, _size, _capacity, Set: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
@@ -23,7 +23,7 @@ public:
         return _size;
     }
 
-    // Replaces the text, cut to a_length characters when that is not zero.
+    // Replaces the text. a_length, when not zero, is the length to keep, or a larger one to make room for.
     bool Set(const wchar_t* a_text, std::uint32_t a_length = 0);  // callee at 0xebfba0
 
     BSStringT_117f270& operator+=(const wchar_t* a_string);

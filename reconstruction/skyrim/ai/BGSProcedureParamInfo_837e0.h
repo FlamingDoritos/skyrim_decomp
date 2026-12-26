@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; names from the 2013 linker map).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// BGSProcedureParamInfo, BGSPackageDataTypeCheck, QInstanceS: declared and labelled in the included header
+// BGSProcedureParamInfo, QInstanceS, locationName, IPackageDataAIWorldLocationHandle, BGSPackageDataLocation, IAITarget, BGSPackageDataRef: declared and labelled in the included header
 // g_locationParams20b1728, g_markerParams20b1d50, markerName: GUESS(low); the parameters of two procedures, which are not identified
 #pragma once
 

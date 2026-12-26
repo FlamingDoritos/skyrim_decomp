@@ -36,9 +36,8 @@ BSStringT_117f270& BSStringT_117f270::operator+=(const wchar_t* a_string)
             } else if (_data != a_string) {
                 Function10c240(_data + GetLength(), (_capacity - GetLength()) * sizeof(wchar_t), a_string, count * sizeof(wchar_t));
             }
-            const std::uint32_t end = length;
-            _data[end] = 0;
-            _size = static_cast<std::uint16_t>(Min117f270(0xFFFF, end));
+            _data[length] = 0;
+            _size = static_cast<std::uint16_t>(Min117f270(0xFFFF, length));
         } else {
             Set(a_string);
         }

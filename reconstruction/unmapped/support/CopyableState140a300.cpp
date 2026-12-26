@@ -10,13 +10,14 @@
 
 #include <new>
 
+// The copy goes into a new block; Delete gives the block back later.
 OwningPointer131b290<CopyableObject140a300> CopyableState140a300::Clone() const
 {
     void* const block = gGlobalAllocFn(sizeof(CopyableState140a300));
     return OwningPointer131b290<CopyableState140a300>(new (block) CopyableState140a300(*this), &Delete);
 }
 
-
+// The same for the second class.
 OwningPointer131b290<CopyableObject140a300> CopyableState1459070::Clone() const
 {
     void* const block = gGlobalAllocFn(sizeof(CopyableState1459070));

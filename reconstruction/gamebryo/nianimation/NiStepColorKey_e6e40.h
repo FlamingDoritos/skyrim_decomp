@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiStepColorKeyautoloader, NiStepColorKeyautoloaderresult, theNiStepColorKeyautoloader, RegisterLoader: SYMBOLS(tesv-2013-map)
 // CreateFromStream_f922e0, SaveToStream_f923f0, Copy_f92450, CreateArray_f92470, DeleteArray_f92530, Interpolate_f92750, Equal_f92830, Insert_f92580: SYMBOLS(tesv-2013-map); the suffix is the address
-// NiStepColorKey_e6e40, Kinds, COLORKEY, ms_registered_331f081, index: GUESS(low)
+// NiStepColorKey_e6e40: GUESS(low) STANDIN; holds the static functions that the merged NiStepColorKey lacks
+// Kinds, COLORKEY, ms_registered_331f081, index: GUESS(low)
 #pragma once
 
 #include "NiAnimationKeyKinds_e5ce0.h"

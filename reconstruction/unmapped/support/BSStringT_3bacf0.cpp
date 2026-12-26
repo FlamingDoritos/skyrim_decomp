@@ -10,15 +10,6 @@
 #include "FreeFunction_10c1d0.h"
 #include "FreeFunction_10c240.h"
 
-// Gives the smaller of two values.
-static inline const std::uint32_t& Min3bacf0(const std::uint32_t& a_first, const std::uint32_t& a_second)
-{
-    if (a_first >= a_second) {
-        return a_second;
-    }
-    return a_first;
-}
-
 // Appends a text, first growing the buffer when the result does not fit in it.
 BSStringT_3bacf0& BSStringT_3bacf0::operator+=(const char* a_string)
 {
@@ -36,9 +27,7 @@ BSStringT_3bacf0& BSStringT_3bacf0::operator+=(const char* a_string)
             } else if (_data != a_string) {
                 Function10c240(_data + GetLength(), _capacity - GetLength(), a_string, count);
             }
-            const std::uint32_t end = length;
-            _data[end] = 0;
-            _size = static_cast<std::uint16_t>(Min3bacf0(0xFFFF, end));
+            EndAt(length);
         } else {
             Set(a_string);
         }

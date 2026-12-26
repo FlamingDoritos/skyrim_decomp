@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
 // Signature128b700, Signature128e7e0, CallableOwner128b700, CallableObject128b700, Callable128b700, Function128b700: GUESS(low) STANDIN
-// Signature, Release, a_other, release, data, Reset, Slot00, Slot01, Slot02, MoveInto, a_buffer, a_size, owner, buffer, moved: GUESS(low)
+// Signature, Release, a_other, release, data, Reset, Slot00, Slot01, Slot02, MoveInto, HasObject, IsInPlace, a_buffer, a_size, owner, buffer, moved: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -69,8 +69,9 @@ public:
     Callable128b700& operator=(Callable128b700&& a_other) noexcept
     {
         if (this != &a_other) {
-            if (a_other.owner.data != nullptr && a_other.owner.data == a_other.buffer) {
+            if (a_other.HasObject() && a_other.IsInPlace()) {
                 owner = static_cast<CallableObject128b700<Signature>*>(a_other.owner.data)->MoveInto(buffer, sizeof(buffer));
+                // The object that was moved from is dropped at once.
                 CallableOwner128b700<Signature> moved(std::move(a_other.owner));
                 moved.Reset();
             } else {
@@ -79,6 +80,10 @@ public:
         }
         return *this;
     }
+
+    bool HasObject() const { return owner.data != nullptr; }
+    // Whether the object is in the buffer and not on the heap.
+    bool IsInPlace() const { return owner.data == buffer; }
 
     CallableOwner128b700<Signature> owner;         // 00
     std::uint8_t                    buffer[0x60];  // 10

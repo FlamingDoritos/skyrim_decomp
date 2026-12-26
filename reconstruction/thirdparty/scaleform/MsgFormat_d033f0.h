@@ -4,54 +4,58 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142050000_2_o2.cpp:309
 // MsgFormat_d033f0, NextFormatter, Bind, DataSize, MemPool: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the class MsgFormat, with a suffix because the merged one binds formatters of one type
 // StackMemPool: from MsgFormat_e57110.h, labelled there
-// Formatterd033f0, DoubleFormatterd033f0, LongFormattere16400, BoolFormattere37d90: GUESS(low) STANDIN; only their sizes and what they are made from are known
-// FormatValue, Formatter, T, unk00, unk0A: GUESS(low)
+// TextPartd6fef0, NumberFormatd6fef0, TextSourced6fef0, NumberTextd6fef0: from NumberTextd6fef0_d6fef0.h, labelled there
+// DoubleFormatterd033f0, BoolFormattere37d90: GUESS(low) STANDIN; members as their constructors set them, purposes mostly unknown
+// FormatValue, Formatter, T, unk00, unk0A, unk18, unk20, unk28, unk30, unk40, value, buffer, a_pool, a_format, a_value, a_formatter, a_allocated: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
 #include "MsgFormat_e57110.h"
+#include "NumberTextd6fef0_d6fef0.h"
 
 class MsgFormat_d033f0;
 
-// What writes one value into a message.
-class Formatterd033f0
+// Takes the memory of a formatter from the pool of the message.
+inline void* operator new(std::size_t a_size, StackMemPool& a_pool)
+{
+    return a_pool.Alloc(a_size);
+}
+
+// Leaves the memory to the pool.
+inline void operator delete(void*, StackMemPool&)
+{
+}
+
+// Writes a float as a double. It has the bases of the numbers in NumberTextd6fef0_d6fef0.h and a longer buffer.
+class DoubleFormatterd033f0 : public TextPartd6fef0, public NumberFormatd6fef0, public TextSourced6fef0
 {
 public:
-    // Takes the memory from the pool of the message.
-    static void* operator new(std::size_t a_size, StackMemPool& a_pool) { return a_pool.Alloc(a_size); }
-    // Leaves the memory to the pool.
-    static void operator delete(void*, StackMemPool&) {}
-};
+    DoubleFormatterd033f0(MsgFormat_d033f0* a_format, double a_value);  // callee at 0xd6fc90
 
-// Writes a float as a double.
-class DoubleFormatterd033f0 : public Formatterd033f0
-{
-public:
-    DoubleFormatterd033f0(MsgFormat_d033f0& a_format, double a_value);  // callee at 0xd6fc90
+    void Slot00() override;
+    void Slot01() override;
 
-    std::uint64_t unk00[0x35];  // 00
+    std::uint32_t unk30;        // 30
+    double        value;        // 38
+    std::uint64_t unk40;        // 40
+    char          buffer[348];  // 48, filled from the end
 };
 static_assert(sizeof(DoubleFormatterd033f0) == 0x1A8, "DoubleFormatterd033f0 size");
 
-// Writes a short number.
-class LongFormattere16400 : public Formatterd033f0
-{
-public:
-    LongFormattere16400(MsgFormat_d033f0& a_format, int a_value);  // callee at 0xd6fd70
-
-    std::uint64_t unk00[0xC];  // 00
-};
-static_assert(sizeof(LongFormattere16400) == 0x60, "LongFormattere16400 size");
-
 // Writes a truth value.
-class BoolFormattere37d90 : public Formatterd033f0
+class BoolFormattere37d90 : public TextPartd6fef0
 {
 public:
-    BoolFormattere37d90(MsgFormat_d033f0& a_format, bool a_value);  // callee at 0xd6fc60
+    BoolFormattere37d90(MsgFormat_d033f0* a_format, bool a_value);  // callee at 0xd6fc60
 
-    std::uint64_t unk00[0x6];  // 00
+    void Slot00() override;
+
+    bool          value : 1;  // 18
+    bool          unk18 : 1;
+    const char*   unk20;      // 20
+    std::uint64_t unk28;      // 28
 };
 static_assert(sizeof(BoolFormattere37d90) == 0x30, "BoolFormattere37d90 size");
 
@@ -69,6 +73,6 @@ public:
     StackMemPool MemPool;       // 1E0
 
 private:
-    bool NextFormatter();                                       // callee at 0xd72dd0
-    void Bind(Formatterd033f0* a_formatter, bool a_allocated);  // callee at 0xd70d40
+    bool NextFormatter();                                     // callee at 0xd72dd0
+    void Bind(TextPartd6fef0* a_formatter, bool a_allocated);  // callee at 0xd70d40
 };

@@ -1,8 +1,9 @@
 // Source exposure: mixed (CommonLibSSE-NG declarations, through the included header; this project's unit for 0x4030f0; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Name148cf10, Name14ae460, Counted148cf10, Holder148cf10, Counted14ae460, Holder14ae460, EntryMap148cf10: GUESS(low) STANDIN
-// text, Release, object, Key, Value, Entry, key, value, next, ClearEntries, a_release, entry, entries, left, capacity, BeforeDestroy, heap, freeCount, lastFree, a_entry, a_value, unk00, sentinel: GUESS(low)
+// Name148cf10, Name14ae460, Block14af1d0, Holder148cf10, EntryMap148cf10: GUESS(low) STANDIN
+// Block630200, ReleaseBlock14cc9e0: as in Block14cc9e0.h, labelled there
+// text, Block, object, Key, Value, Entry, key, value, next, ClearEntries, Callback, a_callback, a_release, entry, entries, left, capacity, BeforeDestroy, heap, freeCount, lastFree, a_entry, a_value, unk00, sentinel: GUESS(low)
 // ScrapHeap, Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); from the included header
 #pragma once
 
@@ -25,31 +26,23 @@ struct Name14ae460
     const char* text;  // 00
 };
 
-// What the maps hold: one counted reference each.
-struct Counted148cf10
-{
-    void Release();  // callee at 0x630200
-};
+// Block14cc9e0.h has the first block and the release function. It cannot be included here, because both it and
+// ScrapHeapAllocator1d04c0.h declare the memory manager.
+struct Block630200;
+struct Block14af1d0;
 
+// Drops one reference to a block and deletes it with the last one; null is allowed.
+template <class Block>
+void ReleaseBlock14cc9e0(Block* a_block);  // callees at 0x630200, 0x14af1d0
+
+// What the maps hold: one counted reference each.
+template <class Block>
 struct Holder148cf10
 {
     // Gives the reference back.
-    ~Holder148cf10() { object->Release(); }
+    ~Holder148cf10() { ReleaseBlock14cc9e0(object); }
 
-    Counted148cf10* object;  // 00
-};
-
-struct Counted14ae460
-{
-    void Release();  // callee at 0x14af1d0
-};
-
-struct Holder14ae460
-{
-    // Gives the reference back.
-    ~Holder14ae460() { object->Release(); }
-
-    Counted14ae460* object;  // 00
+    Block* object;  // 00
 };
 
 // A map in one block of a scrap heap.
@@ -64,15 +57,17 @@ public:
         Entry* next;   // 10; null while the entry is not in use
     };
 
-    // Destroys the entries in use, then releases the storage when that is wanted.
-    void ClearEntries(bool a_release)
+    using Callback = void(Entry* a_entry, Value* a_value);
+
+    // Hands every entry in use to a_callback and destroys it, then releases the storage when that is wanted.
+    void ClearEntries(Callback* a_callback, bool a_release)
     {
         Entry* entry = entries;
         if (entry) {
             std::uint32_t left = capacity;
             while (left--) {
                 if (entry->next) {
-                    BeforeDestroy(entry, &entry->value);
+                    a_callback(entry, &entry->value);
                     entry->next = nullptr;
                     entry->value.~Value();
                     entry->key.~Key();
@@ -96,8 +91,8 @@ public:
 
     ~EntryMap148cf10();
 
-    // The step before an entry is destroyed.
-    // noexcept: the image has it as an empty function for both maps.
+    // What the destructor hands the entries to.
+    // noexcept: the exception data of both destructors covers the end of an entry with a terminate state, but not this call.
     static void BeforeDestroy(Entry* a_entry, Value* a_value) noexcept;  // callees at 0x148d550, 0x14aead0
 
     std::uint32_t unk00;      // 00

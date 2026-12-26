@@ -15,7 +15,7 @@ struct Element1221f0
 };
 static_assert(sizeof(Element1221f0) == 0x170, "Element1221f0 size");
 
-// The storage of a vector of those elements.
+// The storage of a vector of those elements. It stands for the part of std::vector that gets the memory.
 class VectorStorage1221f0
 {
 public:

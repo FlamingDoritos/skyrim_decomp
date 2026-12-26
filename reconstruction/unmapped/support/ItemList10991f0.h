@@ -11,7 +11,7 @@
 // The size at the end of an array.
 struct ItemCount10991f0
 {
-    // Moves a_count items of a_bytes bytes each and lowers the size.
+    // Moves a_count items of a_bytes bytes each inside a_items; the size is left alone.
     void Move(void* a_items, std::uint32_t a_target, std::uint32_t a_source, std::uint32_t a_count, std::uint32_t a_bytes);  // callee at 0xce0980
 
     std::uint32_t size;  // 00
