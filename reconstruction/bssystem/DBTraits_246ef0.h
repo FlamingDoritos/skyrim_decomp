@@ -5,28 +5,8 @@
 // EntryDB_42eed0, RemoveEntry, ResourceKey_42eed0: declared and labelled in the included header
 #pragma once
 
+#include "EntryDB_246130.h"
 #include "EntryDB_42eed0.h"
-
-// The traits of the four databases.
-namespace LipSynchAnimDB
-{
-    struct DBTraits;
-}
-
-namespace BSModelDB
-{
-    struct DBTraits;
-}
-
-namespace BSTextureDB
-{
-    struct DBTraits;
-}
-
-namespace ScaleformFile
-{
-    struct DBTraits;
-}
 
 namespace BSResource
 {
