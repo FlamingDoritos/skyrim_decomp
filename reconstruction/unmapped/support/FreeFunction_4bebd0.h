@@ -2,9 +2,9 @@
 // Code origin: adapted from that unit, for another array type.
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424b0000_7_f4_mbsscraparray-bstarrayheap-bstarray.cpp:15
-// Partition4bebd0, Swap: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Swap: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ScrapIndexArray4bebd0: GUESS(low) STANDIN
-// heap, data, capacity, unk14, size, a_array, a_functor, a_low, a_high, At, a_index, a_left, a_right, left, right, item, low, high, pivot: GUESS(low)
+// heap, data, capacity, unk14, size, Partition4bebd0, a_array, a_functor, a_low, a_high, At, a_index, a_left, a_right, left, right, item, low, high, pivot: GUESS(low)
 // ArrayQuickSortFunctor: from the included headers, labelled there
 #pragma once
 
