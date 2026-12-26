@@ -27,6 +27,7 @@ BSStringT_117f270& BSStringT_117f270::operator+=(const wchar_t* a_string)
             } else if (_data != a_string) {
                 Function10c240(_data + GetLength(), (_capacity - GetLength()) * sizeof(wchar_t), a_string, count * sizeof(wchar_t));
             }
+            // NOTE: original: a text appended to itself is not copied when neither case above holds, yet the length grows.
             EndAt(length);
         } else {
             Set(a_string);

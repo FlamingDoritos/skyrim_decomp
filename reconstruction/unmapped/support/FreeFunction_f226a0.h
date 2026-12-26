@@ -8,6 +8,6 @@
 
 void Functionf23900(Subf22820* a_sub);  // callee at 0xf23900; guess: sets up what ptr60 refers to
 
-// Compare two objects after setting up what is missing; the merged Functionf22820 falls back to another function instead.
+// guess: compare two objects after setting up what is missing; the merged Functionf22820 falls back to another function instead.
 bool Functionf226a0(float a_dt, Objf22820* a_a, Objf22820* a_b, const Paramf22820* a_pA, const Paramf22820* a_pB);
 bool Functionf22760(float a_dt, Objf22820* a_a, Objf22820* a_b, const Paramf22820* a_pA, const Paramf22820* a_pB);

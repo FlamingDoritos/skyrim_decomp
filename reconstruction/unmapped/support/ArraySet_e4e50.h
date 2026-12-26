@@ -10,12 +10,11 @@
 
 #include <cstdint>
 
-// guess: three arrays that one owner fills while the program runs. What they hold is not known.
+// guess: three arrays that one owner fills while the program runs; the functions at 0x17b1cc0 and 0x17c71c0 empty them at exit. What they hold is not known.
 class ArraySet_e4e50
 {
 public:
     ArraySet_e4e50() : unk48(0), unk4C(0), unk50(false) {}
-    ~ArraySet_e4e50();  // run at exit by 0x17b1cc0 and 0x17c71c0
 
     Arrayf0be0<void*> unk00;  // 00
     Arrayf0be0<void*> unk18;  // 18

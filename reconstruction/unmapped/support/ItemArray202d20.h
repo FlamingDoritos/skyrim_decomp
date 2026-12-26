@@ -40,7 +40,7 @@ struct Element1514630
     std::uint64_t unk00;  // 00
 };
 
-// A place in an array. Its copies are made by hand and it has a destructor, as in the cited sibling; it is passed in memory because of that.
+// A place in an array. It has a copy constructor and a destructor of its own, as in the cited sibling.
 template <class T>
 struct ArrayPlace202d20
 {

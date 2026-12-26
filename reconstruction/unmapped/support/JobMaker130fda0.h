@@ -1,6 +1,7 @@
 // Source exposure: mixed (this project's unit for 0x12da090; the pinned image listing).
 // Code origin: original, from the pinned image listing; the form follows that unit.
 // SPDX-License-Identifier: CC0-1.0
+// Global3356368: declared in Global3356368.h
 // WebRequest, RequestCallback, Reply139d050: declared and labelled in WebRequest_1353b50.h
 // OptionalFlag130fda0, Job139d100, Job139d300, JobMaker130fda0: GUESS(low) STANDIN
 // a_value, hasValue, value, a_other, a_shared, a_second, a_flag, a_callback, Job, MakeWith, Make, memory: GUESS(low)
@@ -26,7 +27,7 @@ struct OptionalFlag130fda0
             a_other.hasValue = false;
         }
     }
-    // The caller destroys the argument, so the type has a destructor, with nothing to do for a truth value.
+    // guess: an optional type for any value, whose destructor has nothing to do for a truth value.
     ~OptionalFlag130fda0() {}
 
     bool value;     // 00

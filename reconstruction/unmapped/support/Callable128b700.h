@@ -31,7 +31,7 @@ public:
 
     ~CallableOwner128b700() { Reset(); }
 
-    // noexcept: as the merged assignment at 0x128e890, which is one of the two callees.
+    // noexcept: as the merged assignment at 0x128e890, which is one of the two callees; for the other one it is a guess.
     CallableOwner128b700& operator=(CallableOwner128b700&& a_other) noexcept;  // callees at 0x128b860, 0x128e890
 
     // Releases the object. The function stays set, so it is called once more, with null, when the owner is destroyed.
@@ -69,6 +69,7 @@ public:
     Callable128b700& operator=(Callable128b700&& a_other) noexcept
     {
         if (this != &a_other) {
+            // NOTE: original: the first test is not needed, since the address of a buffer is never null.
             if (a_other.HasObject() && a_other.IsInPlace()) {
                 owner = static_cast<CallableObject128b700<Signature>*>(a_other.owner.data)->MoveInto(buffer, sizeof(buffer));
                 // guess: the object that was moved from is released by hand; the destructor of the empty owner then calls the function once more, with null.

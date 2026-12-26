@@ -27,6 +27,7 @@ BSStringT_3bacf0& BSStringT_3bacf0::operator+=(const char* a_string)
             } else if (_data != a_string) {
                 Function10c240(_data + GetLength(), _capacity - GetLength(), a_string, count);
             }
+            // NOTE: original: a text appended to itself is not copied when neither case above holds, yet the length grows.
             EndAt(length);
         } else {
             Set(a_string);
