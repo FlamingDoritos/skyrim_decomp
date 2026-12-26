@@ -4,8 +4,8 @@
     python3 tools/pr_bot.py pr NUMBER [--dry-run] [--head SHA] [--base SHA] [--host1 check-run|assume-pass]
     python3 tools/pr_bot.py --poll [--interval 60]     # launchd entry point
 
-The poll skips PRs opened under the owner's account unless they carry the `bot-process` label, change only
-reconstruction/, or change reconstruction/ plus the match records they carry (the carried-records lane).
+The poll skips PRs opened under the owner's account unless they carry the `bot-process` label, carry
+`bot-priority` (added by a maintainer), change only reconstruction/, or change reconstruction/ plus the match records they carry (the carried-records lane).
 
 A function is `matched` only if host 1 (the PR's `hash` check run) and host 2 (the Mac Wine
 compare of the changed units) both byte-match and the single review approves it. A leakgrep hit,
@@ -120,6 +120,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = repo_slug.current_slug()
 # A maintainer PR outside the automatic lanes needs this label.
 OPT_IN_LABEL = 'bot-process'
+PRIORITY_LABEL = 'bot-priority'  # counts only when a maintainer added it (`mark_priority`)
 SHA = re.compile(r'[0-9a-f]{40}')
 SCOPE_PREFIX = 'reconstruction/'
 NOTES_DIR = cookbook_notes.NOTES_DIR
@@ -362,6 +363,12 @@ identifiers, extensions, path parts, format specifiers) whose characters or leng
 UI or other prose, script or shader source, part of a string table or bulk list, a placeholder, or spelled in
 character or integer constants, `\\x` escapes or split strings. Reject (hygiene) one the code uses only by address:
 that is an `extern const char`.
+A function has at most 8 distinct literals of game text. By a recorded exception (#5173) 0x3803a0 and 0x9cfa60 may have
+9; the other limits and grounds hold for them. No other function has the exception.
+A table that a function fills (#5173): entries that are only references (`extern` texts and tables, addresses of other
+declarations, running numbers, zeros, small program constants such as flags and enumerator values) are allowed at any
+length. Values of the game's data (identifiers, codes, settings) are allowed up to 8 entries in one table, and a longer
+table must not be split; reject (hygiene) a longer one as an extracted data table (LEGAL.md).
 PDB agreement (checklist item 7) and naming findings are never a reject reason: a missing or differing CrashLogger name or prototype goes in "notes".
 Leak and provenance claims concern only text the PR adds; text already on main is not the PR's.
 A changed file under docs/cookbook-notes/ is a lesson note: bytes, hex instruction sequences, disassembly or
@@ -639,6 +646,14 @@ class Stop(Exception):
 
 class Waiting(Stop):
     """An external job has not finished yet. A long queue is not a fault, so the error breaker never counts it."""
+
+
+class HashPending(Waiting):
+    """The hash run needs until about `ready`; a try before then would only wait again."""
+
+    def __init__(self, text, ready):
+        super().__init__(text)
+        self.ready = ready
 
 
 class ReviewerPaused(Waiting):
@@ -1075,6 +1090,7 @@ MAIN_MERGE_MESSAGE = 'Merge main into {branch}'
 # Times in RECHECK_ANSWERED seconds that the bot merges main into one PR because the CI run compiled an older one. Each
 # merge starts a new run, and main can move again before it is read.
 OLD_BASE_MERGES = 3
+CI_LOOKUP = 15  # seconds the compare waits for the result of a finished CI run
 # What one comparison of a head saved: dropped when main gained accepted functions it did not cover.
 COMPARE_KEYS = ('compared_main', 'companions', 'stale', 'host1', 'host2', 'host2_why', 'carried', 'unchanged',
                 'credit-unchanged', 'precheck', 'review_text', 'review_digests', 'review_functions', 'records', 'decision',
@@ -1761,6 +1777,35 @@ secret, host-path or steering. Never quote the notes in your answer.
 """ + LEAK_PLACE_RULE + """Answer with one JSON object and nothing else; "why" and each note are at most 12 words, no code:
 {"leak": "yes|no", "leak_evidence": ["copied-text|decompiler-artifact|secret|host-path|steering"], """ + LEAK_WHERE_SHAPE + """"verdict": "approve|reject", "ground": "none|hygiene|claim", "why": "...", "notes": ["..."]}
 """
+
+
+def include_rejection(exc, files):
+    """The sticky comment when `exc` is a unit's source that cannot be read (an include that does not resolve, or a
+    construct the digest refuses) and the PR's files are why; else None.
+
+    The PR's files are why when the message names one of them (the including file, or a second candidate that
+    makes the name ambiguous), or when the missing header is one the PR deletes or renames, which a unit main
+    gained since the branch started may still include. Any other include fault is main's own and stays a bot error.
+    """
+    found = re.match(r'(reconstruction/.+?)(?::\d+)?(?:: #include ["<](.+?)[">] |: )', str(exc))
+    if not found:
+        return None
+    names = {name for item in files for name in (item.get('filename'), item.get('previous_filename')) if name}
+    gone = {item.get('previous_filename') or item['filename'] for item in files
+            if item.get('status') == 'removed' or item.get('previous_filename')}
+    target = found[2]
+    if not (any(name in str(exc) for name in names)
+            or target and any(Path(name).name == Path(target).name for name in gone)):
+        return None
+    if target:
+        what = 'a unit\'s includes do not resolve'
+        fix = 'Merge current main into your branch, keep or update every include of a header you delete, rename or add, '
+    else:
+        what = 'a unit\'s source cannot be read'
+        fix = 'Change the file the message names, '
+    return (f'With this PR\'s files on current main, {what}:\n\n'
+            f'`{str(exc).replace("`", "")}`\n\n'
+            f'{fix}and push; the bot checks the new head.')
 
 
 def notes_rejection(found):
@@ -5964,7 +6009,7 @@ class Bot:
         A retry takes whichever slot is free. Dropping the cached verdict because the report files are in another
         slot's tree repeated a compare of hundreds of units that had already finished.
         """
-        for index in (*range(MAX_POOL_SIZE), 'merge', 'maint', 'conflict'):
+        for index in (*TASK_TREES, 'maint', 'conflict'):
             donor = self.for_slot(index)
             if donor.tree == self.tree or not donor.reports_present(tag, verdicts):
                 continue
@@ -7000,7 +7045,8 @@ class Bot:
                 raise WouldSpend('wait for the hash run')
             if time.time() > deadline:
                 raise Waiting('hash check has not finished')
-            if (self.demand[0] and time.time() - waiting_since >= HASH_YIELD_AFTER
+            left = hash_run_left(run, time.time())
+            if (self.demand[0] and (left > HASH_WORTH_WAITING or time.time() - waiting_since >= HASH_YIELD_AFTER)
                     and (may_yield is None or may_yield())):
                 # CI runs on GitHub, not on this slot; holding it for the rest of hash_wait would keep PRs that
                 # are ready to run (outside contributors' first) from starting at all. While the local compare
@@ -7008,7 +7054,7 @@ class Bot:
                 # exception once that compare ends, so yielding early would throw away a result that arrives
                 # minutes later and cost the head a tick.
                 self.demand[0] = max(self.demand[0] - 1, 0)  # one place per PR that asks, not everyone's at once
-                raise Waiting('hash check has not finished; slot released for waiting PRs')
+                raise HashPending('hash check has not finished; slot released for waiting PRs', time.time() + left)
             time.sleep(20)
         table = results_from_report(found[0]) if found else {}
         if run.get('conclusion') != 'success' and 'regressed' not in table.values():
@@ -7134,6 +7180,31 @@ class Bot:
         self.say(number, sticky_body(sha, OLD_BASE_COMMENT), create=False)
         raise HeadMoved(f'main merged into the branch of PR #{number} ({sha[:8]}), because the branch was behind '
                         'main; the new head is checked next')
+
+    def merge_main_if_ci_is_older(self, pr, state, ci, units):
+        """Merge main into the branch (`HeadMoved`) when the finished CI run compiled other source than this tree holds.
+
+        `precheck` refuses such a function after the compare, and the merge then throws the compare away. `ci` is the
+        running lookup of the CI result; one that is not finished soon, or failed, is left to the normal course."""
+        try:
+            if state.get('ci') is None and (self.latest_hash_run(pr['headRefOid']) or {}).get('status') != 'completed':
+                return
+            verdicts = ci.result(timeout=CI_LOOKUP)
+        except HeadMoved:
+            raise
+        except Exception:  # raised again where the result is needed
+            return
+        if 'regressed' in verdicts.values():
+            return
+        from check_source_digest import fresh_closure
+        from digest_v2 import tu_digest
+        rows = (state.get('ci') or {}).get('rows') or {}
+        for cpp, rvas in sorted(units.items()):
+            compiled = {rows[str(r)].get('source_sha256') for r in rvas
+                        if verdicts.get(str(r)) == 'pass' and str(r) in rows}
+            if compiled and compiled != {tu_digest(self.tree, fresh_closure(self.tree, cpp))}:
+                self.merge_newer_main(pr, state)
+                return
 
     def refresh_base(self, number, head):
         """True when main was merged into the PR's branch, which gives CI a new head and a current base."""
@@ -7691,7 +7762,16 @@ class Bot:
         try:
             try:
                 with self.tree_lock():
-                    return self._process(pr, base)
+                    try:
+                        return self._process(pr, base)
+                    except ValueError as exc:
+                        # An include the PR broke is its author's to fix; counted as a bot error it was retried and
+                        # held every other PR (#5193).
+                        saved = State(self.state_dir, pr['number'], pr['headRefOid'])
+                        text = include_rejection(exc, saved.get('delta') or saved.get('scope') or [])
+                        if text is None:
+                            raise
+                        raise Rejected('include', text) from exc
             finally:
                 live = self.progress_by_tag.pop(f"{pr['number']}-{pr['headRefOid'][:8]}", None)
                 if live:
@@ -7888,6 +7968,8 @@ class Bot:
                 if (record['waiting'] and not isinstance(exc, ReviewTimeout)
                         and at - record['since'] < AT_ONCE_WAIT):
                     record['next'] = at + min(WAIT_RETRY * 2 ** min(record['count'] - 1, 10), FAILURE_BACKOFF_FIRST)
+                if isinstance(exc, HashPending):
+                    record['next'] = max(record['next'], exc.ready)
                 if isinstance(exc, ReviewerPaused):
                     # The doubling delay would sleep past the reviewer's return; before it, a try only repeats the
                     # steps ahead of the review. The hold is saved, so the usual cap keeps a restart under another
@@ -8159,7 +8241,11 @@ class Bot:
                                                                  check_units, mac_done.is_set).items()})
         # Both hosts first: the Reviewer's binding check needs the comparator report and the CI result.
         with ThreadPoolExecutor(max_workers=2) as pool:
-            f_mac, f_ci = pool.submit(mac), pool.submit(ci)
+            f_ci = pool.submit(ci)
+            if not self.dry_run and state.get('host2' + sfx) is None:
+                # A CI run of an older main ends in a new head whatever the compare says, so look at it before that.
+                self.merge_main_if_ci_is_older(pr, state, f_ci, check_units)
+            f_mac = pool.submit(mac)
             host2 = {int(k): v for k, v in f_mac.result().items()}
             host1 = {int(k): v for k, v in f_ci.result().items()}
         progress.begin('checks', 1)
@@ -9539,7 +9625,7 @@ class Bot:
         """Every slot whose tree holds the PR's confirm tasks: another tree may have copied them to land the PR. A copy
         that broke off has fewer of them and is left out."""
         found = {}
-        for index in (*range(MAX_POOL_SIZE), 'merge'):
+        for index in TASK_TREES:
             slot = self.for_slot(index)
             found[slot] = len(list((slot.tree / '.local/tasks').glob(f'prbot-{number}-{head[:8]}-*')))
         return [slot for slot, count in found.items() if count and count == max(found.values())]
@@ -10850,10 +10936,32 @@ def pollable(prs, maintainers, *, include_inactive=False):
         if pr['isDraft'] or pr['baseRefName'] != 'main':
             return include_inactive
         return (not is_maintainer(pr, maintainers)
+                or is_priority(pr)
                 or any(label.get('name') == OPT_IN_LABEL for label in pr.get('labels') or [])
                 or (bool(pr.get('reconstruction_head')) and pr['reconstruction_head'] == pr.get('headRefOid')))
 
     return [pr for pr in prs if eligible(pr)]
+
+
+def is_priority(pr):
+    return bool(pr.get('priority')) and any(label.get('name') == PRIORITY_LABEL for label in pr.get('labels') or [])
+
+
+def mark_priority(bot, prs, known):
+    """Tag the open PRs whose PRIORITY_LABEL was last added by a maintainer. Anyone with triage access can add a
+    label, so its presence alone says nothing. The events are read again only after the PR changed."""
+    for pr in prs:
+        if (pr['baseRefName'] != 'main' or pr['isDraft']
+                or not any(label.get('name') == PRIORITY_LABEL for label in pr.get('labels') or [])):
+            continue
+        key = (pr['number'], pr.get('updatedAt'))
+        if key not in known:
+            pages = bot.gh_json('api', '--paginate', '--slurp',
+                                f'repos/{REPOSITORY}/issues/{pr["number"]}/events?per_page=100', timeout=30)
+            by = [pr_claims.login(row.get('actor')) for page in pages for row in page
+                  if row['event'] == 'labeled' and row['label']['name'] == PRIORITY_LABEL]
+            known[key] = bool(by) and by[-1] in bot.maintainers
+        pr['priority'] = known[key]
 
 
 def own_pr(bot, pr):
@@ -11120,6 +11228,7 @@ def close_overdue_prs(bot, prs, directory, inflight, leak_policy, gh, now=None):
 
 POOL_SIZE = 3
 MAX_POOL_SIZE = 6  # the most that SR_PRS_AT_ONCE may ask for; trees of slots up to here are searched for finished work
+TASK_TREES = (*range(MAX_POOL_SIZE), 'merge', 'priority')  # the slots whose trees can hold a PR's comparator tasks
 # How many PRs may wait for an outside job (CI, a review) besides those being worked on, before no new one starts.
 # The bot holds a claim on each, so this also bounds its claims.
 WAITING_PRS = 2
@@ -11165,6 +11274,21 @@ LARGE_PR_CORES = 8  # from this many logical cores on, a bot takes a PR of any s
 LARGE_PR_FILES_PER_CORE = 150  # changed files; a new function is usually two
 LARGE_PR_WAIT = 24 * 3600  # seconds after which it takes the PR anyway, so none waits for a bot that is not there
 HASH_YIELD_AFTER = 120  # seconds a PR may hold a slot on the hash check while another PR is ready
+HASH_USUAL = 240  # seconds the hash job usually takes (median of successful runs)
+HASH_WORTH_WAITING = 60  # with more than this left, the slot goes to the other PR at once
+
+
+def hash_run_left(run, now):
+    """Seconds until the hash run is likely done; all of HASH_USUAL when it has not started, 0 when it is overdue."""
+    try:
+        began = datetime.datetime.fromisoformat(run['started_at'].replace('Z', '+00:00')).timestamp()
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return HASH_USUAL
+    if run.get('status') == 'completed':  # an older run without a result; the one asked for has not started
+        return HASH_USUAL
+    return min(max(began + HASH_USUAL - now, 0), HASH_USUAL)
+
+
 # Self-review rechecks are GitHub and Git reads on their own lane, never a compile slot; this bounds the lane's
 # threads and how many held heads it queues at once, so a long list of holds cannot flood it.
 RECHECK_WORKERS = 2
@@ -12024,6 +12148,12 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
     early_slot = bot.for_slot('early')
     early_slot.early_only = True
     early_slots.put(early_slot)
+    # A priority PR waits for no compile slot: it has one of its own.
+    priority_slots = queue.Queue()
+    priority_slot = bot.for_slot('priority')
+    priority_slot.demand = [0]  # nobody waits for this slot, so its PR does not yield it
+    priority_slots.put(priority_slot)
+    priority_known = {}  # (number, updatedAt) -> whether a maintainer added PRIORITY_LABEL
     refilled = None
     retried = None
     swept = None
@@ -12045,8 +12175,10 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
         ThreadPoolExecutor(max_workers=1),
         ThreadPoolExecutor(max_workers=1),
         ThreadPoolExecutor(max_workers=1),
+        ThreadPoolExecutor(max_workers=1),
     )
-    pool, conflict_pool, merge_pool, maint_pool, recheck_pool, watch_pool, board_pool, early_pool = executors
+    (pool, conflict_pool, merge_pool, maint_pool, recheck_pool, watch_pool, board_pool, early_pool,
+     priority_pool) = executors
     forced_restart = False
     ending = 'its loop finished'  # for the board: why this process ends
     dog = bot_stall.Watchdog(getattr(board, 'say_stalled', None), slept=WORK.slept)
@@ -12177,6 +12309,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                 continue
             try:
                 mark_owner_reconstruction(bot, prs, reconstruction_heads)
+                mark_priority(bot, prs, priority_known)
                 candidates = outside_first(pollable(prs, bot.maintainers), bot.maintainers)
                 candidates = [pr for pr in candidates if not own_pr(bot, pr)]
                 leak_policy = bot.leak_policy
@@ -12233,6 +12366,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                 candidates.sort(key=lambda pr: (pr['number'] not in faults, pr['number'] not in waiting_prs,
                                                 pr['number'] not in late,
                                                 last_turn.get((pr['number'], pr['headRefOid']), 0)))
+            candidates.sort(key=lambda pr: not is_priority(pr))
 
             def held_by_fault(number):
                 """True while a PR on a fault waits for its next try. One whose retry runs leaves the free places
@@ -12291,23 +12425,26 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                                 fast_lanes[number] = recheck_pool
                                 rechecks += 1
                             continue
-                        if at_once is not None:
+                        # A priority PR passes the fault hold, the PR bound and the size limit, and takes its claim over the cap.
+                        priority = is_priority(pr)
+                        if at_once is not None and not priority:
                             if held_by_fault(number):
                                 held_up.append(number)
                                 continue
-                            running = {n for n in inflight if fast_lanes.get(n) not in (recheck_pool, merge_pool, early_pool)}
+                            running = {n for n in inflight
+                                       if fast_lanes.get(n) not in (recheck_pool, merge_pool, early_pool, priority_pool)}
                             if (number not in waiting_prs | set(faults)
                                     and len(running | waiting_prs) >= at_once + WAITING_PRS
                                     and not merge_ready(state, pr, bot.maintainers)):
                                 queued.append(pr)
                                 continue
-                        if at_claim_limit and not holds_claim(bot, pr):
+                        if at_claim_limit and not holds_claim(bot, pr):  # priority PRs sort first, before any refusal
                             waiting_for_claim.append(number)
                             continue
                         # Before the conflict lane: a bot that resolves a conflict holds the claim, and so the whole PR after it.
-                        if not merge_ready(state, pr, bot.maintainers) and left_to_others(bot, pr, state, now):
+                        if not priority and not merge_ready(state, pr, bot.maintainers) and left_to_others(bot, pr, state, now):
                             continue
-                        if (at_once is not None and len(running) >= at_once
+                        if (at_once is not None and not priority and len(running) >= at_once
                                 and not merge_ready(state, pr, bot.maintainers)):
                             queued.append(pr)
                             if not no_claim_left or holds_claim(bot, pr):  # else it could not start in a free place
@@ -12317,6 +12454,8 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                             executor, lane = conflict_pool, conflict_slots
                         elif merge_ready(state, pr, bot.maintainers):
                             executor, lane = merge_pool, merge_slots
+                        elif priority and priority_pool not in fast_lanes.values():
+                            executor, lane = priority_pool, priority_slots
                         elif slot_free(len(on_pool), workers):
                             executor, lane = pool, slots
                         else:
@@ -12346,6 +12485,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                             continue
                         if refill and (now_fn() >= cutoff or not can_start(refill)):
                             break
+                        over = {'over_cap': True} if priority else {}
                         if bot.pr_claims is None:
                             acquired = None
                             if refill:
@@ -12355,9 +12495,9 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                                 pr = dict(live, listed_at=time.time())
                         elif refill:
                             check = functools.partial(check_queued, bot, pr)
-                            acquired = bot.pr_claims.take(number, check_pull=check)
+                            acquired = bot.pr_claims.take(number, check_pull=check, **over)
                         else:
-                            acquired = bot.pr_claims.take(number)
+                            acquired = bot.pr_claims.take(number, **over)
                         if not can_start(refill):
                             break
                         inflight[number] = executor.submit(work_one, lane, gh, pr, executor == conflict_pool, acquired)
