@@ -19,6 +19,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a typed primitive factory with the shared heap context, initialized base extents, and scalar or aggregate dimensions."
+      ],
+      "still_differs": "The default path moves ahead of the fourth case, and the first case copies its dimensions to the stack before allocation.",
+      "suspected_cause": "The constructor and setter boundaries determine when the compiler needs a zero register and saves each dimension.",
+      "best_similarity": 63.49,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

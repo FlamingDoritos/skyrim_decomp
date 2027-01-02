@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4b5d010b78f5af1105ee10dfc9fed73f7b04de8c7d24d6e2840f7ba617579c9b.json",
+  "versions": [
+    {
+      "sha256": "4b5d010b78f5af1105ee10dfc9fed73f7b04de8c7d24d6e2840f7ba617579c9b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function92d3d0@FavoritesMenu@@QEAAXPEAVGFxValue@@@Z",
+        "?g_player@@3PEAVPlayerCharacter@@EA",
+        "?GetInventoryChanges@PlayerCharacter@@QEAAPEAVInventoryChanges@@XZ",
+        "?GetInventoryItemAt@InventoryChanges@@QEAAPEAVInventoryEntryData@@H@Z",
+        "?FindFavorite@InventoryEntryData@@QEAAPEAVExtraDataList@@XZ",
+        "?LookupFormById@TESForm@@SAPEAV1@I@Z",
+        "?GetCountDelta@InventoryEntryData@@QEBAHXZ",
+        "?GetDisplayName@InventoryEntryData@@QEAAPEBDXZ",
+        "?g_format@@3QBDB",
+        "?Format@@YAHPEAD_KPEBDZZ",
+        "?Translate@@YAXPEAVGFxMovieView@@AEAVGFxValue@@PEBD@Z",
+        "?g_string18eecd4@@3QBDB",
+        "?SetMember@ObjectInterface@GFxValue@@QEAA_NPEAXPEBDAEBV2@_N@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_string1975258@@3QBDB",
+        "?GetWornExtraDataList@InventoryEntryData@@QEBAPEAVExtraDataList@@_N@Z",
+        "?GetPlayerEquipState@@YAHPEAVPlayerCharacter@@PEAVTESForm@@PEAVExtraDataList@@2@Z",
+        "?g_string196f668@@3QBDB",
+        "?GetHotkey@ExtraDataList@@QEAACXZ",
+        "?g_string1970c74@@3QBDB",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?PushBack@ObjectInterface@GFxValue@@QEAA_NPEAXAEBV2@@Z",
+        "??1InventoryEntryData@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1GFxValue@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

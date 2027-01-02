@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2ce5ed432c32c5ecd6eaa62989c1578e22625902528d02456d910836fed05c61.json",
+  "versions": [
+    {
+      "sha256": "2ce5ed432c32c5ecd6eaa62989c1578e22625902528d02456d910836fed05c61",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function55abc0@Obj55abc0@@QEAAXXZ",
+        "?g_path55abc0@@3PEBDEB",
+        "?Load55abc0@@YAHPEBDAEAV?$NiPointer@VNiNode@@@@AEBUArgsType@DBTraits@BSModelDB@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSMultiStreamInstanceTriShape@@QEAA@PEAVBSTriShape@@I@Z",
+        "?g_translation55abc0@@3VNiPoint3@@A",
+        "?g_rotation55abc0@@3VNiMatrix3@@A",
+        "?SetFlags@BSShaderProperty@@QEAAXW4EShaderPropertyFlag8@1@_N@Z",
+        "?Clone@NiAVObject@@QEAAPEAV1@XZ",
+        "??0NiNode@@QEAA@I@Z",
+        "?g_nodeName55abc0@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?SetName@NiAVObject@@QEAAXAEBVBSFixedString@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_shadowSceneNode20d68b0@@3PEAVShadowSceneNode@@EA",
+        "?g_setting055abc0@@3USetting55abc0@@A",
+        "?g_values55abc0@@3PAMA",
+        "?g_setting155abc0@@3USetting55abc0@@A",
+        "?g_setting255abc0@@3USetting55abc0@@A",
+        "?g_setting355abc0@@3USetting55abc0@@A",
+        "??1?$NiPointer@VNiNode@@@@QEAA@XZ",
+        "??1?$NiPointer@VBSTriShape@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

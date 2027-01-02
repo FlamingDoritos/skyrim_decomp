@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x941680",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Split bow and crossbow comparisons, used a shared scratch array for occupied slots and tried a separate item lookup."
+      ],
+      "still_differs": "The weapon branches differ for matching types. The armor loop reloads the scratch buffer during each item lookup.",
+      "suspected_cause": "The array search may cache its data pointer while retaining the current item by reference through the slot array.",
+      "best_similarity": 56.7,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
