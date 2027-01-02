@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/20af994f2f8cd6eeef3331757584cb3cd1ecb0765b2402df8b4ded116cf5d200.json",
+  "versions": [
+    {
+      "sha256": "20af994f2f8cd6eeef3331757584cb3cd1ecb0765b2402df8b4ded116cf5d200",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function12cf5d0@@YAXPEBUClosure12cf5d0@@U?$CallbackParams@UResponseBuffer12cf5d0@@VHttpResponseInfo@bnet@@@bnet@@@Z",
+        "?LookupCode_12b4840@@YAI_K@Z",
+        "?ReportError_12d3900@@YAX_KIPEAVRequester12cf5d0@@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7?$CopyableCallable@UNextClosure12cf5d0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$shared_ptr@UChunkResult12cf5d0@@@std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Cleanup_12d3ab0@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$shared_ptr@UChunkResult12cf5d0@@@std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@V?$shared_ptr@UChunkResult12cf5d0@@@std@@VHttpResponseInfo@bnet@@@bnet@@6B@",
+        "?UploadChunk_12e9c60@@YA?AVAsyncOperationProxy@bnet@@PEBD_KPEBX1AEBV?$Callback@V?$shared_ptr@UChunkResult12cf5d0@@@std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?Detach@PeerLink1284e80@@QEAAXXZ",
+        "??1?$CallbackParams@UResponseBuffer12cf5d0@@VHttpResponseInfo@bnet@@@bnet@@QEAA@XZ",
+        "??1?$Callback@V?$shared_ptr@UChunkResult12cf5d0@@@std@@VHttpResponseInfo@bnet@@@bnet@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -52,8 +52,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 6900,
-      "matched_bytes": 1642744
+      "verified_matches": 6904,
+      "matched_bytes": 1645049
     },
     "brekembe": {
       "handle": "brekembe",
@@ -214,8 +214,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 522,
-      "matched_bytes": 295091
+      "verified_matches": 544,
+      "matched_bytes": 314941
     },
     "godschildgaming": {
       "handle": "godschildgaming",
@@ -466,8 +466,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 180,
-      "matched_bytes": 69566
+      "verified_matches": 265,
+      "matched_bytes": 95464
     },
     "sresende-ux": {
       "handle": "sresende-ux",
@@ -637,8 +637,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 114,
-      "matched_bytes": 34024
+      "verified_matches": 116,
+      "matched_bytes": 36620
     },
     "yn1046": {
       "handle": "yn1046",
@@ -646,8 +646,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 411,
-      "matched_bytes": 106202
+      "verified_matches": 417,
+      "matched_bytes": 111636
     }
   }
 }

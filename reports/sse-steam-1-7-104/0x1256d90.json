@@ -1,0 +1,272 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "e21864f0da0c507af9d278c6b3671ecd728c504022642b32dec05ec65493c775",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSTArray_3aa130.h",
+          "reconstruction/skyrim/controls/BSBethesdaPlatform_1256d90.cpp",
+          "reconstruction/skyrim/controls/BSBethesdaPlatform_1256d90.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "584e5925851e142873f9740c96c75ff70ae5a44e",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "f62d802dafcfd14dec792a662519c1a733842d41",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "f134217cc4a46d04a821fdafc9b108de87bca0191b00c1fff756489e2e5a42f2",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "3784b83820ba1b96ce5cf07e99e5ed247d0fec1a840b7a4fd88e193e17188657",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 53315232194,
+    "rva": "0x1256d90",
+    "schema": 2,
+    "source_sha256": "e9f3df809be283a137f17c60a2ce373234a71ded04cc18489715956abb6cf286",
+    "status": "pass",
+    "symbols": [
+      "?Function1256d90@BSBethesdaPlatform@BSPlatform@@QEAA_KAEAV?$BSTArray@UTextPairKey@BSPlatform@@VBSTArrayHeapAllocator@@@@AEAV?$BSTArray@VBSString@@VBSTArrayHeapAllocator@@@@_NV?$function@$$A6AXXZ@std@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "f134217cc4a46d04a821fdafc9b108de87bca0191b00c1fff756489e2e5a42f2",
+      "normalized_sha256": "3784b83820ba1b96ce5cf07e99e5ed247d0fec1a840b7a4fd88e193e17188657",
+      "rva": 19230096,
+      "size": 1053
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/controls/BSBethesdaPlatform_1256d90.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x1256d90",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "309b3e54079ef9f136aa7c7dcb2b694551b73ce3252904d71c2ddb6232ade0d6",
+          "code_sections": 17,
+          "object_sha256": "e21864f0da0c507af9d278c6b3671ecd728c504022642b32dec05ec65493c775"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 148,
+          "code_bytes_exact": 905,
+          "code_bytes_total": 1053,
+          "eh": {
+            "bytes": 392,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 45,
+            "ref_fields": 45,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 23,
+              "unwind_map_entry": 16
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 64,
+          "funclet_bytes_exact": 148,
+          "funclet_bytes_total": 212,
+          "funclet_end_evidence": {
+            "compared-code": 15,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              24127452,
+              12
+            ],
+            [
+              24127464,
+              12
+            ],
+            [
+              24127476,
+              16
+            ],
+            [
+              24127492,
+              12
+            ],
+            [
+              24127504,
+              16
+            ],
+            [
+              24127520,
+              12
+            ],
+            [
+              24127532,
+              12
+            ],
+            [
+              24127544,
+              16
+            ],
+            [
+              24127560,
+              12
+            ],
+            [
+              24127572,
+              16
+            ],
+            [
+              24127588,
+              12
+            ],
+            [
+              24127600,
+              12
+            ],
+            [
+              24127612,
+              16
+            ],
+            [
+              24127628,
+              12
+            ],
+            [
+              24127640,
+              12
+            ],
+            [
+              24127652,
+              12
+            ]
+          ],
+          "funclet_sections": 16,
+          "relocations_by_type": {
+            "REL32": 53
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 19230096,
+          "size": 1053,
+          "symbol": "?Function1256d90@BSBethesdaPlatform@BSPlatform@@QEAA_KAEAV?$BSTArray@UTextPairKey@BSPlatform@@VBSTArrayHeapAllocator@@@@AEAV?$BSTArray@VBSString@@VBSTArrayHeapAllocator@@@@_NV?$function@$$A6AXXZ@std@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/controls/BSBethesdaPlatform_1256d90.cpp",
+          "source_revision": "e9f3df809be283a137f17c60a2ce373234a71ded04cc18489715956abb6cf286"
+        },
+        "symbol_map_sha256": "413009d5257ae920d808f5c4157bbee7f9a4d9da1213ef54848e47b070434260",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1256d90"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/controls/BSBethesdaPlatform_1256d90.cpp",
+    "digest": "e9f3df809be283a137f17c60a2ce373234a71ded04cc18489715956abb6cf286",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSTArray_3aa130.h",
+      "reconstruction/skyrim/controls/BSBethesdaPlatform_1256d90.cpp",
+      "reconstruction/skyrim/controls/BSBethesdaPlatform_1256d90.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/413009d5257ae920d808f5c4157bbee7f9a4d9da1213ef54848e47b070434260.json",
+    "sha256": "413009d5257ae920d808f5c4157bbee7f9a4d9da1213ef54848e47b070434260"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

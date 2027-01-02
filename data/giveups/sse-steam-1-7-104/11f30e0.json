@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11f30e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared path result queue, a named failure result and a separate locked insertion for the synchronous path."
+      ],
+      "still_differs": "The two queue pushes expand together. Constructing the result after the search also changes how long the solution is retained.",
+      "suspected_cause": "The first result status appears to be set by a default constructor. An explicit temporary initial status would be overwritten.",
+      "best_similarity": 58.17,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

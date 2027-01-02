@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@7f7fffff": {
+      "rva": 25089704,
+      "size": null
+    },
+    "__imp__isnan": {
+      "rva": 24940144,
+      "size": null
+    },
+    "__imp__finite": {
+      "rva": 24940136,
+      "size": null
+    },
+    "?LoadGame@MovementTweenerArbiter@@UEAAXAEAVBSPathingStreamRead@@@Z": {
+      "rva": 19076528,
+      "size": 945
+    },
+    "?Load@TweenerHistory@@QEAAXAEAVBSPathingStreamRead@@@Z": {
+      "rva": 18976176,
+      "size": null
+    },
+    "?ReadTransform@@YA_NAEAVBSPathingStreamRead@@AEAUNiTransform@@@Z": {
+      "rva": 19081776,
+      "size": null
+    },
+    "?IsOk@NiPoint3@@QEBA_NXZ": {
+      "rva": 15580432,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@7f7fffff",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp__isnan",
+        "rva": "0x17c8e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp__finite",
+        "rva": "0x17c8e68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@MovementTweenerArbiter@@UEAAXAEAVBSPathingStreamRead@@@Z",
+        "rva": "0x12315b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Load@TweenerHistory@@QEAAXAEAVBSPathingStreamRead@@@Z",
+        "rva": "0x1218db0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadTransform@@YA_NAEAVBSPathingStreamRead@@AEAUNiTransform@@@Z",
+        "rva": "0x1232a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsOk@NiPoint3@@QEBA_NXZ",
+        "rva": "0xedbd10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

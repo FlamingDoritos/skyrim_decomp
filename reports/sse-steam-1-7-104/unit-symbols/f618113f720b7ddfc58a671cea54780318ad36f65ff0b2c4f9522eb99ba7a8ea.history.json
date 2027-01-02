@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f618113f720b7ddfc58a671cea54780318ad36f65ff0b2c4f9522eb99ba7a8ea.json",
+  "versions": [
+    {
+      "sha256": "f618113f720b7ddfc58a671cea54780318ad36f65ff0b2c4f9522eb99ba7a8ea",
+      "base": null,
+      "added": [
+        "__imp_GetTickCount",
+        "?SaveTimedEntries@@YAXPEBUTimedEntryArray7620c0@@PEAVSaveBuffer7620c0@@@Z",
+        "?SaveVariable@SaveBuffer7620c0@@QEAAXI@Z",
+        "?SaveDataEndian@SaveBuffer7620c0@@QEAAXPEBXIII@Z"
+      ]
+    }
+  ]
+}

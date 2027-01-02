@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x212710",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 300 forms of the box case: orders, references, other point classes",
+        "two copies of the size part by part: equal bytes, set aside as contrived"
+      ],
+      "still_differs": "which float registers hold the three sizes of a box",
+      "suspected_cause": "the makers use the non-const reference of SetRadii in BGSPrimitivePlane_212f90.h",
+      "best_similarity": 94.22,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a typed primitive factory with the shared heap context, initialized base extents, and scalar or aggregate dimensions."
+      ],
+      "still_differs": "The default path moves ahead of the fourth case, and the first case copies its dimensions to the stack before allocation.",
+      "suspected_cause": "The constructor and setter boundaries determine when the compiler needs a zero register and saves each dimension.",
+      "best_similarity": 63.49,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

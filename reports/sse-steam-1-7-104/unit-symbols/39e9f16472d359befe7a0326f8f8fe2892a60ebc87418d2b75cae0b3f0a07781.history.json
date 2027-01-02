@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/39e9f16472d359befe7a0326f8f8fe2892a60ebc87418d2b75cae0b3f0a07781.json",
+  "versions": [
+    {
+      "sha256": "39e9f16472d359befe7a0326f8f8fe2892a60ebc87418d2b75cae0b3f0a07781",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function8835e0@CombatBehaviorSurround_8835e0@@QEAAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "??$GetSmartPointer@VActor@@@BSPointerHandleManagerInterface@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CalcAdvanceRanges@CombatAIFormulas@@SAXPEAVActor@@0PEAM1@Z",
+        "?fCombatSurroundDistanceMin@@3VSetting@@A",
+        "?fCombatSurroundDistanceMax@@3VSetting@@A",
+        "?GetWorldLocation@TESObjectREFR@@QEBA?AUBGSWorldLocation@@XZ",
+        "?CheckLocation563180@@YA_NPEAVCombatController@@AEBUBGSWorldLocation@@M@Z",
+        "?CalculateDistanceSquared@CombatUtilities@@SAMPEBVTESObjectREFR@@0@Z",
+        "?CreatePath@CombatPathUtilities@@SAPEAVCombatPath@@PEAVActor@@PEAVTESObjectREFR@@MI@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatPath@@QEAA@PEAVActor@@@Z",
+        "??_7?$CombatPathT@U?$CombatPathRequestGeneric@USurroundGoal_8835e0@@@@UCombatPathDestinationNone@@@@6B@",
+        "?Function8da190@CombatPath@@QEAAXXZ",
+        "?Function8d95e0@CombatPath@@QEAAXI@Z",
+        "?Start@CombatPath@@QEAAXXZ",
+        "?SetFailed@CombatBehaviorThread@@QEAAX_N@Z",
+        "?Ascend@CombatBehaviorThread@@QEAAXXZ",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$CombatPathRequestGeneric@USurroundGoal_8835e0@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

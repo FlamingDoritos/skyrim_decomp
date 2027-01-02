@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ead5279800c029b893c1014b30caa7138d44e939148d4978fb7d10478ecc7628.json",
+  "versions": [
+    {
+      "sha256": "ead5279800c029b893c1014b30caa7138d44e939148d4978fb7d10478ecc7628",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function898650@CombatBehaviorStalk_898650@@QEAAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "??$GetSmartPointer@VActor@@@BSPointerHandleManagerInterface@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CheckTargetChanged@CombatBehavior@@QEAA_NXZ",
+        "?g_clock324430c@@3MA",
+        "?fCombatFlankingStalkTimeMax@@3VSetting@@A",
+        "?Update@CombatPath@@QEAAXXZ",
+        "?GetFlankingContext89da50@CombatBehaviorStalk_898650@@QEAAPEAVCombatBehaviorContextFlankingMovement@@XZ",
+        "?CheckShouldStop@CombatBehaviorContextFlankingMovement@@QEAA_NM@Z",
+        "?CalculateDistanceSquared@CombatUtilities@@SAMPEBVTESObjectREFR@@0@Z",
+        "?Function563320@@YA_NPEAVCombatController@@M@Z",
+        "?CreatePath@CombatPathUtilities@@SAPEAVCombatPath@@PEAVActor@@PEAVTESObjectREFR@@MI@Z",
+        "??4?$NiPointer@VCombatPath@@@@QEAAAEAV0@PEAVCombatPath@@@Z",
+        "??2@YAPEAX_K@Z",
+        "?fCombatFlankingStalkRange@@3VSetting@@A",
+        "??_7NiRefObject@@6B@",
+        "?ms_totalObjects@NiRefObject@@2JC",
+        "??_7CombatApproachTargetSpeedController@@6B@",
+        "?SetSpeedController@CombatPath@@QEAAXPEAVCombatPathSpeedController@@@Z",
+        "?Start@CombatPath@@QEAAXXZ",
+        "?Ascend@CombatBehaviorThread@@QEAAXXZ",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

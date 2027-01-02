@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9b2b40",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the merged table with its body visible"
+      ],
+      "still_differs": "the destructors of the two shared pointers and one compare after the first lookup",
+      "suspected_cause": "the bodies of 0x9b7930 and 0x9b6c80 were visible too",
+      "best_similarity": 65.63,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

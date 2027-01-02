@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x61de80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Passed the scrap heap into the pending table, reused its allocation size and recomputed the array end during insertion."
+      ],
+      "still_differs": "The final bucket lookup is direct, and the variable and chain traversal use different registers.",
+      "suspected_cause": "The local map exposes its concrete type to the optimizer during the final scan.",
+      "best_similarity": 61.2,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

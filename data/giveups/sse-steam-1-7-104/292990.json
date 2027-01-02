@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x292990",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used shared map and lock helpers, a counted block lookup, a byte-sized guard state and indexed access to the counted ID list."
+      ],
+      "still_differs": "The loaded block reuses the register holding the coordinate. The miss paths reload the key before locking.",
+      "suspected_cause": "The lookup and erase helpers may have separate boundaries that allow the compiler to retain the coordinate across misses.",
+      "best_similarity": 97.38,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

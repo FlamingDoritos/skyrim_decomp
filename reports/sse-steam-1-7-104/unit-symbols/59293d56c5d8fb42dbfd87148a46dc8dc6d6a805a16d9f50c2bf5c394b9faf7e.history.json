@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/59293d56c5d8fb42dbfd87148a46dc8dc6d6a805a16d9f50c2bf5c394b9faf7e.json",
+  "versions": [
+    {
+      "sha256": "59293d56c5d8fb42dbfd87148a46dc8dc6d6a805a16d9f50c2bf5c394b9faf7e",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?VisitGraphs9723f0@BSAnimationGraphManager@@QEAAXP6A?AW4ForEachResult@BSContainer@@PEAV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

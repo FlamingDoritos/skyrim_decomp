@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "b2b015134091c514f6848529b02f06cf61a3b620b1c235fa692dced12e1cbb28",
+        "object_sha256": "8287741018b053a93de85cb176968562d462de6ac1ae72936d09fadb6cc73e9e",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/unmapped/support/Element139c330.h",
@@ -44,7 +44,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e25b8f24fe904bc4f972a97c42fa537d7ff66901",
+    "base_sha": "bef2a3f654e65e1a3651af2e8a7d889bc9e16aad",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -55,7 +55,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "869c922a6f3b583310f1795808fa9f0c46fbfc60",
+    "head_sha": "1ba8a594684cfa67a7ffd5c35d2f55d34a034e55",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -68,10 +68,10 @@
     "recipe_sha256": "0d6aa0c72602e066978398b5b7842a3b8c398c4aa5b8c0ebe18d3692b3c6927f",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53299827529,
+    "run_id": 53315769308,
     "rva": "0x138f9e0",
     "schema": 2,
-    "source_sha256": "ff5ed5df589b9f4e74eaf74ac44d5ec3b9cd9b6aea2e8a7222215ff474660383",
+    "source_sha256": "3c55b9c3e54ce9cc1b6384fcaeb3878be926a6e2005dcbe2dde6fd73c8106182",
     "status": "pass",
     "symbols": [
       "??$_Sort_unchecked@PEAUEntry138f780@@UOrder138f780@@@std@@YAXPEAUEntry138f780@@0_JUOrder138f780@@@Z"
@@ -87,10 +87,13 @@
     "unit": "reconstruction/unmapped/support/FreeFunction_138f9e0.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "openai-codex/gpt-6.3-astra and anthropic/claude-opus-5-6",
+  "drafter_model": "claude-opus-5-6 and gpt-6.3-astra",
   "function_id": "sse-steam-1-7-104-0x138f9e0",
   "match_record_schema": 2,
   "matchers": [
+    {
+      "handle": "smilingpumkin"
+    },
     {
       "handle": "wyrmkeep"
     },
@@ -115,7 +118,7 @@
         "candidate": {
           "code_section_sha256": "7372af6d323d521d35e1faa52e69f6a29fd34e815f4cbe4452514e0658b71ac6",
           "code_sections": 1,
-          "object_sha256": "b2b015134091c514f6848529b02f06cf61a3b620b1c235fa692dced12e1cbb28"
+          "object_sha256": "8287741018b053a93de85cb176968562d462de6ac1ae72936d09fadb6cc73e9e"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -182,9 +185,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/FreeFunction_138f9e0.cpp",
-          "source_revision": "ff5ed5df589b9f4e74eaf74ac44d5ec3b9cd9b6aea2e8a7222215ff474660383"
+          "source_revision": "3c55b9c3e54ce9cc1b6384fcaeb3878be926a6e2005dcbe2dde6fd73c8106182"
         },
-        "symbol_map_sha256": "e45c376f0fc60c520896c99d9e1aefb4df5cedd43b0a5513be70a76b17fdc23f",
+        "symbol_map_sha256": "f97a9b8e8a9b8a0e755f2d998a138aacbee2fdb0389ff2f5ec0dea0ca08265fe",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -195,7 +198,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/FreeFunction_138f9e0.cpp",
-    "digest": "ff5ed5df589b9f4e74eaf74ac44d5ec3b9cd9b6aea2e8a7222215ff474660383",
+    "digest": "3c55b9c3e54ce9cc1b6384fcaeb3878be926a6e2005dcbe2dde6fd73c8106182",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/unmapped/support/Element139c330.h",
@@ -210,10 +213,10 @@
       "reconstruction/unmapped/wrappers/NullCheckedLogForwarders.h"
     ]
   },
-  "submitter": "wyrmkeep",
+  "submitter": "smilingpumkin",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/e45c376f0fc60c520896c99d9e1aefb4df5cedd43b0a5513be70a76b17fdc23f.json",
-    "sha256": "e45c376f0fc60c520896c99d9e1aefb4df5cedd43b0a5513be70a76b17fdc23f"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f97a9b8e8a9b8a0e755f2d998a138aacbee2fdb0389ff2f5ec0dea0ca08265fe.json",
+    "sha256": "f97a9b8e8a9b8a0e755f2d998a138aacbee2fdb0389ff2f5ec0dea0ca08265fe"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

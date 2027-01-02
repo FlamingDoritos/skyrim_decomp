@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetTickCount": {
+      "rva": 24937528,
+      "size": null
+    },
+    "?LoadEntries@TimedEntryList@@QEAAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 7741840,
+      "size": 411
+    },
+    "?LoadPackedSize@BGSLoadGameBuffer@@QEAAIXZ": {
+      "rva": 6520336,
+      "size": null
+    },
+    "?AllocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIII@Z": {
+      "rva": 13510336,
+      "size": null
+    },
+    "?ReallocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIIIIII@Z": {
+      "rva": 13510528,
+      "size": null
+    },
+    "?ConstructItems@?$BSTArray@UTimedEntry7620c0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAAXII@Z": {
+      "rva": 7775968,
+      "size": null
+    },
+    "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z": {
+      "rva": 6520432,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetTickCount",
+        "rva": "0x17c8438",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadEntries@TimedEntryList@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x762190",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadPackedSize@BGSLoadGameBuffer@@QEAAIXZ",
+        "rva": "0x637e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIII@Z",
+        "rva": "0xce26c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReallocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIIIIII@Z",
+        "rva": "0xce2780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConstructItems@?$BSTArray@UTimedEntry7620c0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAAXII@Z",
+        "rva": "0x76a6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "rva": "0x637e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

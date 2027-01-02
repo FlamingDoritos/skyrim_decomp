@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xec2890",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a static helper and a member for the search of the ending"
+      ],
+      "still_differs": "the search is expanded twice in the original and called in ours",
+      "suspected_cause": "inline budget of the original file",
+      "best_similarity": 32.2,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

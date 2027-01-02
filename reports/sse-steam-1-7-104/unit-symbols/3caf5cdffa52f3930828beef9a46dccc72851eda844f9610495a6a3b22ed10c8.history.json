@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3caf5cdffa52f3930828beef9a46dccc72851eda844f9610495a6a3b22ed10c8.json",
+  "versions": [
+    {
+      "sha256": "3caf5cdffa52f3930828beef9a46dccc72851eda844f9610495a6a3b22ed10c8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function14c43f0@Internal@BSScript@@YA?AW4ForEachResult@BSContainer@@AEAV?$BSTScatterTable@IV?$BSTSmartPointer@VStack@BSScript@@@@@@PEAUWriteStacksFunctor@12@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z",
+        "?WriteStack149f110@@YA_NAEBVStack@BSScript@@AEAVBSStorage@@AEBVIVMSaveLoadInterface@2@AEAVIVirtualMachine@2@AEAVIStackCallbackSaveInterface@2@@Z",
+        "?kText_1b2a020@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "?WriteNoneStack149f530@@YA_NAEAVBSStorage@@AEBVIVMSaveLoadInterface@BSScript@@AEAVIStackCallbackSaveInterface@3@@Z",
+        "?kText_1b2a048@@3QBDB",
+        "?kText_1b2a070@@3QBDB",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

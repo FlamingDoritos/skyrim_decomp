@@ -26,7 +26,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "66b971f75fd4f5ce466215b7a420d3dc3bee8f59fdb32452340c235558257430",
+        "object_sha256": "92de5c17d3bc147928ff2071b610410e74dac41bd4b510212d8be497930820b4",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/thirdparty/scaleform/GRectF.h",
@@ -42,7 +42,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a5eb0d9f8aa578411f366fd9e98a7b9ed8997e17",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -53,7 +53,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "f29c853d44e2e233d13fe4b917992b57592475c7",
+    "head_sha": "87aa7e36456fa229c5cce6103fbc887b8cd51f2e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -66,10 +66,10 @@
     "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53196497712,
+    "run_id": 53323267799,
     "rva": "0xe78a20",
     "schema": 2,
-    "source_sha256": "e292e02dee75d4171f851a7c719ffac9a28b4e79690a44d1e955ff74f0779319",
+    "source_sha256": "842734b0bcc74cecd7cb6f54742b802631fe6748536f513e31d05ab39cf15dfe",
     "status": "pass",
     "symbols": [
       "?Functione78a20@Obje78a20@@QEAA_NAEBVGPointF@@_NPEAUHitCharacter@@@Z"
@@ -105,7 +105,7 @@
         "candidate": {
           "code_section_sha256": "1446a32c2cd815abf63555d0977e1bd669f133dcd4c764a7e4d2f57c1d2dec96",
           "code_sections": 1,
-          "object_sha256": "66b971f75fd4f5ce466215b7a420d3dc3bee8f59fdb32452340c235558257430"
+          "object_sha256": "92de5c17d3bc147928ff2071b610410e74dac41bd4b510212d8be497930820b4"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -168,7 +168,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/Obje78a20.cpp",
-          "source_revision": "e292e02dee75d4171f851a7c719ffac9a28b4e79690a44d1e955ff74f0779319"
+          "source_revision": "842734b0bcc74cecd7cb6f54742b802631fe6748536f513e31d05ab39cf15dfe"
         },
         "symbol_map_sha256": "8d0e5c9d90055b42ad1ae801a4bf9b0ab31bfa4683b44b63521c4cf8c808d326",
         "target": {
@@ -181,7 +181,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/Obje78a20.cpp",
-    "digest": "e292e02dee75d4171f851a7c719ffac9a28b4e79690a44d1e955ff74f0779319",
+    "digest": "842734b0bcc74cecd7cb6f54742b802631fe6748536f513e31d05ab39cf15dfe",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/thirdparty/scaleform/GRectF.h",

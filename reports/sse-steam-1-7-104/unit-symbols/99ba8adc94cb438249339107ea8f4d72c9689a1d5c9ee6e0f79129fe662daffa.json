@@ -1,0 +1,420 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcpy_s": {
+      "rva": 24941040,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z": {
+      "rva": 10908288,
+      "size": 1086
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?$TSS0@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA": {
+      "rva": 52799360,
+      "size": null
+    },
+    "?$TSS1@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA": {
+      "rva": 52799376,
+      "size": null
+    },
+    "?$TSS2@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA": {
+      "rva": 52799392,
+      "size": null
+    },
+    "?$TSS3@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA": {
+      "rva": 52799408,
+      "size": null
+    },
+    "?Function92cef0@@YACAEBVBSFixedString@@@Z": {
+      "rva": 9621232,
+      "size": null
+    },
+    "?g_menuControls31dfd78@@3PEAVMenuControls@@EA": {
+      "rva": 52297080,
+      "size": null
+    },
+    "?g_controlMap31a5690@@3PEAVControlMap@@EA": {
+      "rva": 52057744,
+      "size": null
+    },
+    "?useDefault@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B": {
+      "rva": 52799352,
+      "size": null
+    },
+    "?Function92d0d0@@YA_NCPEAVBGSEquipSlot@@@Z": {
+      "rva": 9621712,
+      "size": null
+    },
+    "?useLeft@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B": {
+      "rva": 52799368,
+      "size": null
+    },
+    "?GetLeftHandEquip@BGSDefaultObjectManager@@SAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734064,
+      "size": null
+    },
+    "?useRight@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B": {
+      "rva": 52799384,
+      "size": null
+    },
+    "?GetRightHandEquip@BGSDefaultObjectManager@@SAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734080,
+      "size": null
+    },
+    "?useDual@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B": {
+      "rva": 52799400,
+      "size": null
+    },
+    "?g_actorEquipManager31a42f8@@3PEAVActorEquipManager@@EA": {
+      "rva": 52052728,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Function6dce50@ActorEquipManager@@QEAAXPEAVPlayerCharacter@@PEAVBGSEquipSlot@@_N@Z": {
+      "rva": 7196240,
+      "size": null
+    },
+    "strchr": {
+      "rva": 22714336,
+      "size": null
+    },
+    "??0BSFixedString@@QEAA@PEBD@Z": {
+      "rva": 15404944,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "?SendKinectState@SendUIMessage@@SAXAEBVBSFixedString@@_N@Z": {
+      "rva": 10020784,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "?g_useDualHotkey19b2fb8@@3QBDB": {
+      "rva": 26947512,
+      "size": null
+    },
+    "??__FuseDual@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ": {
+      "rva": 24839280,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "?g_useDefaultHotkey19b2f78@@3QBDB": {
+      "rva": 26947448,
+      "size": null
+    },
+    "??__FuseDefault@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ": {
+      "rva": 24839264,
+      "size": null
+    },
+    "?g_useLeftHotkey19b2f90@@3QBDB": {
+      "rva": 26947472,
+      "size": null
+    },
+    "??__FuseLeft@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ": {
+      "rva": 24839392,
+      "size": null
+    },
+    "?g_useRightHotkey19b2fa0@@3QBDB": {
+      "rva": 26947488,
+      "size": null
+    },
+    "??__FuseRight@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ": {
+      "rva": 24839440,
+      "size": null
+    },
+    "_Init_thread_abort": {
+      "rva": 22707324,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcpy_s",
+        "rva": "0x17c91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z",
+        "rva": "0xa67280",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "rva": "0x325a780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS1@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "rva": "0x325a790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS2@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "rva": "0x325a7a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS3@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "rva": "0x325a7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function92cef0@@YACAEBVBSFixedString@@@Z",
+        "rva": "0x92cef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_menuControls31dfd78@@3PEAVMenuControls@@EA",
+        "rva": "0x31dfd78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "rva": "0x31a5690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?useDefault@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "rva": "0x325a778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function92d0d0@@YA_NCPEAVBGSEquipSlot@@@Z",
+        "rva": "0x92d0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?useLeft@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "rva": "0x325a788",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLeftHandEquip@BGSDefaultObjectManager@@SAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?useRight@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "rva": "0x325a798",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRightHandEquip@BGSDefaultObjectManager@@SAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?useDual@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "rva": "0x325a7a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_actorEquipManager31a42f8@@3PEAVActorEquipManager@@EA",
+        "rva": "0x31a42f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6dce50@ActorEquipManager@@QEAAXPEAVPlayerCharacter@@PEAVBGSEquipSlot@@_N@Z",
+        "rva": "0x6dce50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "strchr",
+        "rva": "0x15a97e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFixedString@@QEAA@PEBD@Z",
+        "rva": "0xeb0f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendKinectState@SendUIMessage@@SAXAEBVBSFixedString@@_N@Z",
+        "rva": "0x98e7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_useDualHotkey19b2fb8@@3QBDB",
+        "rva": "0x19b2fb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FuseDual@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "rva": "0x17b0470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_useDefaultHotkey19b2f78@@3QBDB",
+        "rva": "0x19b2f78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FuseDefault@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "rva": "0x17b0460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_useLeftHotkey19b2f90@@3QBDB",
+        "rva": "0x19b2f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FuseLeft@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "rva": "0x17b04e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_useRightHotkey19b2fa0@@3QBDB",
+        "rva": "0x19b2fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FuseRight@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "rva": "0x17b0510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_abort",
+        "rva": "0x15a7c7c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1c8f99f1fc896b70f65336d9e8c681e191a83108c2538d172a2d9a61d4cac85c.json",
+  "versions": [
+    {
+      "sha256": "1c8f99f1fc896b70f65336d9e8c681e191a83108c2538d172a2d9a61d4cac85c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function30fd00@TESWorldSpace@@QEAAXXZ",
+        "??1?$NiPointer@VBSMultiBoundNode@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

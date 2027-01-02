@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcd0640",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 20 forms of the lists and functors"
+      ],
+      "still_differs": "the original has one more place on the stack, and two registers are exchanged",
+      "suspected_cause": "one more temporary of the array",
+      "best_similarity": 73.24,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

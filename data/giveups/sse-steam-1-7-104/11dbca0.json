@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11dbca0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared path nodes and tangents with a separate parameter bound, chord distance and explicit point initializers."
+      ],
+      "still_differs": "The spline evaluation uses different temporaries for the clamped step and the running distance between successive nodes.",
+      "suspected_cause": "The step may be computed by a helper that applies the upper limit separately depending on the result of the distance query.",
+      "best_similarity": 44.5,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

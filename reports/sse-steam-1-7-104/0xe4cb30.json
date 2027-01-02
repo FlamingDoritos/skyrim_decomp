@@ -26,7 +26,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "0d32c610b0cadd79513e1ef781b221431485fe8c5a13fdc32a053f79c30d9043",
+        "object_sha256": "3539cb278431bd4e8010cba30e62ff104e273c866fc2e10e7f651d492dc7ef5e",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsscaleform/HighlighterPosIterator_e77690.h",
@@ -43,7 +43,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "502af8643c34fee7b44af0b79be09510b2a64e06",
+    "base_sha": "584e5925851e142873f9740c96c75ff70ae5a44e",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -54,7 +54,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "6867e4405e44decfd76e97ff099bf7ac52e8e7f3",
+    "head_sha": "f62d802dafcfd14dec792a662519c1a733842d41",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -67,10 +67,10 @@
     "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53287951341,
+    "run_id": 53315232194,
     "rva": "0xe4cb30",
     "schema": 2,
-    "source_sha256": "8b4fdd6c20a3afac7323f40dcae3a415186083386b652386115df5204994f819",
+    "source_sha256": "b19fc44d578d0ac1ac1242ae4e0964a93809ce6914c1d1b33cdfe18140431408",
     "status": "pass",
     "symbols": [
       "?Functione4cb30@Obje4cb30@@QEAA_KMM@Z"
@@ -106,7 +106,7 @@
         "candidate": {
           "code_section_sha256": "6553bdfaa2a335d6a138bee3da1cf46b29035453afc79cb310a7c8e9b7b8be74",
           "code_sections": 1,
-          "object_sha256": "0d32c610b0cadd79513e1ef781b221431485fe8c5a13fdc32a053f79c30d9043"
+          "object_sha256": "3539cb278431bd4e8010cba30e62ff104e273c866fc2e10e7f651d492dc7ef5e"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -169,7 +169,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/Obje4cb30.cpp",
-          "source_revision": "8b4fdd6c20a3afac7323f40dcae3a415186083386b652386115df5204994f819"
+          "source_revision": "b19fc44d578d0ac1ac1242ae4e0964a93809ce6914c1d1b33cdfe18140431408"
         },
         "symbol_map_sha256": "13b812d1ccf808d9fbe50f98d71a7306589da3aa9326600af8e159b44ca62c17",
         "target": {
@@ -182,7 +182,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/Obje4cb30.cpp",
-    "digest": "8b4fdd6c20a3afac7323f40dcae3a415186083386b652386115df5204994f819",
+    "digest": "b19fc44d578d0ac1ac1242ae4e0964a93809ce6914c1d1b33cdfe18140431408",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsscaleform/HighlighterPosIterator_e77690.h",

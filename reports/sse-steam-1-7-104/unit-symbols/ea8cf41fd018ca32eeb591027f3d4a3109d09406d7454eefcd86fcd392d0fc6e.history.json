@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ea8cf41fd018ca32eeb591027f3d4a3109d09406d7454eefcd86fcd392d0fc6e.json",
+  "versions": [
+    {
+      "sha256": "ea8cf41fd018ca32eeb591027f3d4a3109d09406d7454eefcd86fcd392d0fc6e",
+      "base": null,
+      "added": [
+        "__imp_GetTickCount",
+        "?LoadEntries@TimedEntryList@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadPackedSize@BGSLoadGameBuffer@@QEAAIXZ",
+        "?AllocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIII@Z",
+        "?ReallocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIIIIII@Z",
+        "?ConstructItems@?$BSTArray@UTimedEntry7620c0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAAXII@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z"
+      ]
+    }
+  ]
+}

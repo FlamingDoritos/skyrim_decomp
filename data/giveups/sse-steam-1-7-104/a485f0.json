@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa485f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 30 forms of the output, the speaker and the order of the branches"
+      ],
+      "still_differs": "the topic and the sound output have each other s register",
+      "suspected_cause": "another inline helper for the default object",
+      "best_similarity": 77.85,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cd783541b3fcb0baa38de88a6acbc2b2af558d00213383558ab145cbc032a84c.json",
+  "versions": [
+    {
+      "sha256": "cd783541b3fcb0baa38de88a6acbc2b2af558d00213383558ab145cbc032a84c",
+      "base": null,
+      "added": [
+        "__imp_??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ",
+        "__imp_??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z",
+        "__imp_??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ",
+        "__xmm@000000000000000f0000000000000000",
+        "__imp_?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+        "__imp_?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+        "__imp_?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+        "__imp_?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+        "__imp_?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__imp_??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+        "__imp_??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+        "__CxxFrameHandler3",
+        "?WriteDocument@Owner_a6d360@@QEAA_NAEBVValue@Json@@AEAVBSSystemFile@@@Z",
+        "??0StreamWriterBuilder@Json@@QEAA@XZ",
+        "?g_commentStyle17e3be0@@3QBDB",
+        "??0Value@Json@@QEAA@PEBD@Z",
+        "??_C@_0N@KEKHFENH@commentStyle@",
+        "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z",
+        "??AStreamWriterBuilder@Json@@QEAAAEAVValue@1@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "??4Value@Json@@QEAAAEAV01@V01@@Z",
+        "?g_indentation190bdfc@@3QBDB",
+        "??_C@_0M@BBOMBMCK@indentation@",
+        "?newStreamWriter@StreamWriterBuilder@Json@@UEBAPEAVStreamWriter@2@XZ",
+        "??_8?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@7B@",
+        "??_7?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@6B@",
+        "??_7?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@6B@",
+        "?DoWrite@BSSystemFile@@QEAAIPEBX_KAEA_K@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@UEAA@XZ",
+        "??1StreamWriterBuilder@Json@@UEAA@XZ",
+        "??1Value@Json@@QEAA@XZ",
+        "??1?$unique_ptr@VStreamWriter@Json@@U?$default_delete@VStreamWriter@Json@@@std@@@std@@QEAA@XZ",
+        "??_D?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAXXZ",
+        "??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3736a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "one print with a combined condition, a flag or a predicate",
+        "helpers for printing and for the type name, loop forms"
+      ],
+      "still_differs": "the original shares the end of the two prints, ours keeps both",
+      "suspected_cause": "the two prints are one call with a chosen text",
+      "best_similarity": 83.8,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

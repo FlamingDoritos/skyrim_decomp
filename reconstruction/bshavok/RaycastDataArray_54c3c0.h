@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // CachedRaycastData_54c3c0: GUESS(low) STANDIN; the class is CachedRaycastData in the image's type descriptors
 // CachedRaycastData_54c3c0::unk08, CachedRaycastData_54c3c0::unk10, CachedRaycastData_54c3c0::unk18, CachedRaycastData_54c3c0::unk20, CachedRaycastData_54c3c0::unk28, CachedRaycastData_54c3c0::unk2C, CachedRaycastData_54c3c0::unk2D, CachedRaycastData_54c3c0::unk2E, CachedRaycastData_54c3c0::unk2F, CachedRaycastData_54c3c0::unk30, CachedRaycastData_54c3c0::unk31: GUESS(low)
+// CachedRaycastData_54c3c0::GetFlags, a_unk2F, a_unk30, a_unk31: GUESS(low)
 // RaycastDataArray_54c3c0, RaycastDataArray_54c3c0::Construct, RaycastDataArray_54c3c0::data, a_first, a_count, a_ptr, item, i: GUESS(low)
 #pragma once
 
@@ -35,6 +36,14 @@ public:
     static void* operator new(std::size_t, void* a_ptr) { return a_ptr; }
     static void  operator delete(void*, void*) {}
     using hkaRaycastInterface::operator delete;
+
+    // Copies three of the flags out.
+    void GetFlags(std::uint8_t& a_unk2F, std::uint8_t& a_unk30, std::uint8_t& a_unk31) const
+    {
+        a_unk2F = unk2F;
+        a_unk30 = unk30;
+        a_unk31 = unk31;
+    }
 
     std::uint32_t unk08;  // 08
     void*         unk10;  // 10

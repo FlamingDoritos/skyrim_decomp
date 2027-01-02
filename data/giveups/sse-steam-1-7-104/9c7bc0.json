@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9c7bc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the three shared registration tables, spin lock guards and a table wrapper responsible for locking during clear."
+      ],
+      "still_differs": "The table walks agree apart from when they read the registration. The second and third locks stay out of line.",
+      "suspected_cause": "The two later tables may own a common locking policy that is expanded along with their clear methods.",
+      "best_similarity": 45.96,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

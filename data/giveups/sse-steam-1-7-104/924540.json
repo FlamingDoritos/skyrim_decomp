@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x924540",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used shared array, scatter table and view helpers with memberwise item copying and a separate category-search constructor."
+      ],
+      "still_differs": "The size check before sorting, saved local slot and category-match branch order still differ.",
+      "suspected_cause": "An inlined sort wrapper and a different return path for successful tag lookups may account for the differences.",
+      "best_similarity": 81.57,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "append and sort as members, iterators, accessors",
+        "other forms of the lookup"
+      ],
+      "still_differs": "the test of the category in the loop over the keywords stands before the block that stores it",
+      "suspected_cause": "another form of the search loop",
+      "best_similarity": 87.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

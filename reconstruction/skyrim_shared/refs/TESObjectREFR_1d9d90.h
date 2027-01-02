@@ -48,6 +48,7 @@
 // CountedObject2f65b0, CountedObject2f65b0::DeleteThis, CountedObject2f65b0::DecRefCount, CountedObject2f65b0::refCount, Member2f65b0, LOADED_REF_DATA::Function2dd640, LOADED_REF_DATA::unk2C, Member2f65b0::unk00, DoorTeleportData::unk04, BGSLocation::unk20, TESObjectREFR::unk30, TESObjectREFR::unk90: GUESS(low)
 // a_actor, a_affectRequesterOnly, a_angleX, a_angleZ, a_arg, a_arg1, a_arg2, a_arg3, a_arg4, a_arg5, a_backgroundLoading, a_biped, a_bit, a_branch, a_cause, a_cell, a_collidable, a_count, a_data, a_delta, a_deltaTime, a_door, a_dropLoc, a_endSceneAction, a_event, a_extra, a_extraList, a_fallback, a_fireNode, a_firstPerson, a_flag, a_flags, a_forceDynamic, a_forceEquip, a_forceGreet, a_forceRec, a_form, a_fromRefr, a_handle, a_item, a_keyword, a_leveledOnly, a_location, a_magicLight, a_moveToRef, a_name, a_node, a_nodeForAnim, a_nodeToTest, a_notEssential, a_obj3D, a_object, a_objectHealth, a_out, a_outPos, a_outRot, a_outWorldOrCell, a_pos, a_position, a_queue3DTasks, a_reason, a_record, a_ref, a_response, a_root, a_rotate, a_scene, a_set, a_size, a_source, a_target, a_template, a_topic, a_trap, a_type, a_unk, a_unk2, a_unused, a_useLightRadius, a_velocity, a_velocityTime, a_warp, a_waterHeight, a_worldSpace, Slot26, Slot27, Slot28, Slot29, Slot2A, Slot2B, Slot2C, Slot2D, Slot2E, Slot2F, Slot30, Slot31, Slot32, Slot33, T, base, cell, context, count, door, doorEvent, equipIndex, found, linked, loaded, lock, locker, marker, moved, node, old, owner, record, ref, refr, root, target, teleport, world, zone: GUESS(low) STANDIN; placeholder names
 // FORMTYPE: GUESS(low)
+// ExtraDataList::GetOpenCloseActivateRef, ExtraDataList::Function169170, TESObjectREFR::GetHandle, PlayerCharacter::ResetUnk8E4, unkA0, unk8E4, unk8E8, unkBE9_0, unkBE9_5: GUESS(low); added for skyrim_shared/refs/FreeFunction_1d99b0.cpp
 #pragma once
 
 #include <cstddef>
@@ -368,6 +369,8 @@ public:
     BSSimpleList<ObjectRefHandle*>* GetLinkedHandles() const;                             // callee at 0x168b00
     void                            GetLinkedRef165bb0(NiPointer<TESObjectREFR>& a_out);  // callee at 0x165bb0
     BSSimpleList<ObjectRefHandle>*  Function165e20();                                     // callee at 0x165e20
+    ObjectRefHandle                 GetOpenCloseActivateRef() const;                      // callee at 0x169130
+    void                            Function169170(const ObjectRefHandle& a_handle);      // callee at 0x169170
 
     BaseExtraList   _extraData;  // 00
     BSReadWriteLock _lock;       // 18
@@ -606,6 +609,7 @@ public:
     bool              IsAnOwner(const Actor* a_actor, bool a_useFaction, bool a_requiresOwner) const;  // callee at 0x300cf0
     REFR_LOCK*        GetLock() const;                     // callee at 0x301360
     void              Function301540();                    // callee at 0x301540
+    ObjectRefHandle   GetHandle();                         // callee at 0x2f60c0
 
     // The world space of the cell the reference is in or was saved with; null in an interior.
     TESWorldSpace* GetCellWorldSpace() const
@@ -654,4 +658,16 @@ class PlayerCharacter : public Actor
 {
 public:
     static PlayerCharacter* singleton;
+    // Clears the flag and the number that the open sequence of a reference resets.
+    void ResetUnk8E4()
+    {
+        unkBE9_5 = 0;
+        unk8E4 = 0.0f;
+    }
+
+    std::uint8_t unkA0[0x844];  // 0A0, not used here
+    float        unk8E4;        // 8E4
+    std::uint8_t unk8E8[0x301];  // 8E8, not used here
+    std::uint8_t unkBE9_0 : 5;  // BE9
+    std::uint8_t unkBE9_5 : 1;  // BE9
 };

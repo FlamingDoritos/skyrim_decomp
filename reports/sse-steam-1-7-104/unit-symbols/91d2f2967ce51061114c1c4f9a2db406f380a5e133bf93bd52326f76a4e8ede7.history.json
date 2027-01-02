@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/91d2f2967ce51061114c1c4f9a2db406f380a5e133bf93bd52326f76a4e8ede7.json",
+  "versions": [
+    {
+      "sha256": "91d2f2967ce51061114c1c4f9a2db406f380a5e133bf93bd52326f76a4e8ede7",
+      "base": null,
+      "added": [
+        "__real@3eaaaa9f",
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?BuildNodePath@NavMeshSearchHide@@QEAA_NAEBUBSFastNavmeshTriLocation@@AEAV?$BSScrapArray@UBSFastNavmeshTriLocation@@@@AEAV?$BSScrapArray@UBSFastNavmeshEdgeHandle@@@@@Z",
+        "?g_origin@@3UNiPoint3@@B",
+        "?ComputeCenter@BSPathingAvoidNodeArray@@QEBAMAEBUNiPoint3@@AEAU2@@Z",
+        "?GetOrCreateAStarNode@NavMeshSearchHide@@QEAA?AW4CREATE_ASTARNODE_RESULT@@_KMAEBU?$CopyConstructNodeHelper@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@@@AEAPEAU?$AStarNode@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@@@@Z",
+        "?AddNode@?$AStarQueue@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@@@QEAAXPEAU?$AStarNode@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@@@@Z",
+        "??0BSNavmeshSearchFilters@@QEAA@AEBVBSPathingRequest@@AEBV?$BSScrapArray@PEBVBSNavmeshInfo@@@@AEBV?$BSScrapArray@UBSFastNavmeshEdgeHandle@@@@@Z",
+        "??_7BSNavmeshSearchHideFilter@@6B@",
+        "?GetSingleton@BSWin32TaskletManager_11c8e70@@SAPEAV1@XZ",
+        "?Step@?$AStarSearch@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@$02@@QEAA_NXZ",
+        "?GetPathToNode@?$AStarSearch@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@$02@@QEAAXPEBU?$AStarNode@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@@@AEAV?$BSScrapArray@UBSFastNavmeshTriLocation@@@@AEAV?$BSScrapArray@UBSFastNavmeshEdgeHandle@@@@@Z",
+        "??1BSNavmeshSearchFilters@@UEAA@XZ",
+        "??1BSNavmeshSearchHideFilter@@UEAA@XZ"
+      ]
+    }
+  ]
+}

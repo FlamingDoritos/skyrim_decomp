@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11f06c0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried a shared mesh-index table, a pointer walk to clear cells and separate paths for diagonal entries and path search."
+      ],
+      "still_differs": "The table clear matches but the row passed to Insert is copied at a different point. This changes allocation through both loops.",
+      "suspected_cause": "A separate insertion wrapper may preserve the original row counter while passing its value by reference.",
+      "best_similarity": 73.63,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

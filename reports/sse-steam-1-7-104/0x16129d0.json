@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "81536890e5f460cb2734b4bff36e24883e1aedb8406252c2e6686fb781cf2c8a",
+        "object_sha256": "4c5a1b2864ca1834c7b9f8a81c226c5e35174f1464f9e2836eaef135fcba0724",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/MemoryManager.h",
@@ -51,7 +51,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a45b824704cbdd9bbc3507025025551ee6dd512e",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -62,7 +62,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "d56a514bddbd850c00c2688dd765b74c12a61e70",
+    "head_sha": "87aa7e36456fa229c5cce6103fbc887b8cd51f2e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -75,10 +75,10 @@
     "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53274923358,
+    "run_id": 53323267799,
     "rva": "0x16129d0",
     "schema": 2,
-    "source_sha256": "bba469d344006f41cb40e897cdc2a06f7624ec5ee30d003eddaef41680e6ee50",
+    "source_sha256": "b6cd901a6dcf187b40fd7fe0307c7922e2fd5bb8488a8f9d67c4c4ffd466836d",
     "status": "pass",
     "symbols": [
       "?Remove@InfiniteList@@QEAAX_K0@Z"
@@ -114,7 +114,7 @@
         "candidate": {
           "code_section_sha256": "cacf0e2b1f79be46a4d1c7047d173bcf93ea8919a8e9529ab05245a4db227af9",
           "code_sections": 1,
-          "object_sha256": "81536890e5f460cb2734b4bff36e24883e1aedb8406252c2e6686fb781cf2c8a"
+          "object_sha256": "4c5a1b2864ca1834c7b9f8a81c226c5e35174f1464f9e2836eaef135fcba0724"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -177,7 +177,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/interface/InfiniteList.cpp",
-          "source_revision": "bba469d344006f41cb40e897cdc2a06f7624ec5ee30d003eddaef41680e6ee50"
+          "source_revision": "b6cd901a6dcf187b40fd7fe0307c7922e2fd5bb8488a8f9d67c4c4ffd466836d"
         },
         "symbol_map_sha256": "75819f1db3a7cdc26e23af68a2d00107335f3388a2c8d2afae3d3158c9671d63",
         "target": {
@@ -190,7 +190,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/interface/InfiniteList.cpp",
-    "digest": "bba469d344006f41cb40e897cdc2a06f7624ec5ee30d003eddaef41680e6ee50",
+    "digest": "b6cd901a6dcf187b40fd7fe0307c7922e2fd5bb8488a8f9d67c4c4ffd466836d",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/MemoryManager.h",

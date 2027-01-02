@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4357a0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Used the shared cloning process and resource handle, held the shape slot by reference and initialized update fields explicitly."
+      ],
+      "still_differs": "The node update and morph request occupy different stack positions, and the exception state map differs.",
+      "suspected_cause": "The allocation cleanup and resource transfer may overlap different temporary lifetimes.",
+      "best_similarity": 83.95,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

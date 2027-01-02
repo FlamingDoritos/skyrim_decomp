@@ -47,6 +47,13 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403b0000_a_f4.cpp:78 resembles NiPointer::~NiPointer (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140020000_3_o2.cpp:861 resembles NiPointer::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1401c0040.cpp:458 resembles BSPointerHandleSmartPointer::BSPointerHandleSmartPointer (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// TESObjectREFR::GetParentCell, Actor::editorLocCoord, TESWorldSpace: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSPathingRequest: EXE_RTTI
+// TESObjectREFR::GetWorldSpace: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); as in the merged skyrim/ai/AIProcess_6ed650.h
+// TESObjectREFR::GetLinkedRef: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::BuildRequest, Actor::SetPathfindingGoal, BSPathingAvoidNodeArray: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_6ed650.h
+// BGSKeyword: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::Function6767e0, Actor::Function6767c0, Actor::GetEditorLocCoord, ActorProcess::unk118, a_keyword, a_request, a_goal, a_cell, a_worldSpace, a_avoidNodes: GUESS(low)
 #pragma once
 
 #include "../../gamebryo/nimain/NiPoint3_2dfa60.h"
@@ -240,6 +247,12 @@ class TESBoundObject;
 class TESObjectCELL;
 class TESObjectREFR;
 class TESQuest;
+class TESWorldSpace;
+class BGSKeyword;
+class BSPathingRequest;
+template <class T>
+class BSTSmartPointer;
+class BSPathingAvoidNodeArray;
 struct MiddleHighProcessData;
 struct MiddleLowProcessData;
 
@@ -485,6 +498,9 @@ public:
     virtual void Slot0A1();
 
     float GetDistanceBetweenSquared(const TESObjectREFR* a_other, bool a_ignoreDisabled, bool a_ignoreWorldspace) const;  // callee at 0x2f41e0
+    TESWorldSpace* GetWorldSpace() const;                    // callee at 0x2f3e00
+    TESObjectREFR* GetLinkedRef(BGSKeyword* a_keyword);      // callee at 0x302050
+    TESObjectCELL* GetParentCell() const { return parentCell; }
 
     void*          unk30;       // 30
     void*          unk38;       // 38
@@ -594,6 +610,12 @@ public:
     virtual void Slot0DD();
     virtual void InitiateGetUpPackage();  // DE
 
+    TESObjectCELL* Function6767e0();  // callee at 0x6767e0
+    TESWorldSpace* Function6767c0();  // callee at 0x6767c0
+    void BuildRequest(const BSTSmartPointer<BSPathingRequest>& a_request, const NiPoint3& a_goal, TESObjectCELL* a_cell, TESWorldSpace* a_worldSpace,
+        float a_radius, BSPathingAvoidNodeArray* a_avoidNodes);                // callee at 0x6a6330
+    bool SetPathfindingGoal(const BSTSmartPointer<BSPathingRequest>& a_request);  // callee at 0x6a56b0
+
     bool            IsInSittingSleepingState(bool a_includeTransitions);                     // callee at 0x679460
     void            Function687080(bool a_arg);                                              // callee at 0x687080
     ActorHandle     GetHandle687400();                                                       // callee at 0x687400
@@ -601,6 +623,12 @@ public:
     DetectionState* RequestDetectionState(Actor* a_target, DETECTION_PRIORITY a_priority);   // callee at 0x6a2300
     bool            IsPathingComplete() const;                                               // callee at 0x6a6940
     bool            DidPathingFail() const;                                                  // callee at 0x6a69e0
+
+    // Where the editor placed the actor.
+    NiPoint3 GetEditorLocCoord() const { return editorLocCoord; }
+
+    unsigned char unk90[0x98];  // 90
+    NiPoint3      editorLocCoord;  // 128
 };
 
 // What a package is about.
@@ -825,8 +853,9 @@ public:
     ActorPackage                   currentPackage;  // 018
     unsigned char                   unk048[0xCC];    // 048
     BSPointerHandle<TESObjectREFR> target;          // 114
+    BSPointerHandle<TESObjectREFR> unk118;          // 118
 };
-static_assert(sizeof(ActorProcess) == 0x118, "ActorProcess size, as far as it is declared here");
+static_assert(sizeof(ActorProcess) == 0x120, "ActorProcess size, as far as it is declared here");
 
 extern unsigned int g_milliseconds3275610;  // data at 0x3275610
 extern float         g_clock324430c;         // data at 0x324430c, the AI clock

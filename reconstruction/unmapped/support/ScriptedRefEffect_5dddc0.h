@@ -1,12 +1,17 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; sibling decompilation code; the pinned image listing; the source of the included header).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // ScriptedRefEffect, ScriptedRefEffect::Allocate, Effect: CRASHLOGGER_PDB(59818@2026.10.24)
 // ScriptedRefMemCtx, ScriptedRefMemMgr, ScriptedRefActiveEffectBase, ScriptedRefEffectMid, g_scriptedRefMemTag, g_scriptedRefMemMgr, g_scriptedRefMemState, InitScriptedRefMemMgr, AllocScriptedRefMem, GetEffectSetting, prev, effectSetting90, field98, unk08: GUESS(low)
+// ScriptedRefEffect::CheckTarget, a_args: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140c70000_f_f4.cpp:367 (ScriptedRefEffect::CheckTarget; names only)
+// ActiveEffectFactory, CheckTargetArgs: from skyrim/magic/ActiveEffectFactory_5d0880.h, labelled there
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
+
+#include "../../skyrim/magic/ActiveEffectFactory_5d0880.h"
 
 extern __declspec(thread) std::uint32_t g_scriptedRefMemTag;
 
@@ -86,5 +91,6 @@ public:
     ~ScriptedRefEffect() override;
 
     static ScriptedRefEffect* Allocate(void* a_caster, void* a_magicItem, Effect* a_effect);  // compared: 0x5dddc0
+    static bool CheckTarget(ActiveEffectFactory::CheckTargetArgs& a_args);  // compared: 0x5ddae0
 };
 static_assert(sizeof(ScriptedRefEffect) == 0xA0, "ScriptedRefEffect size");

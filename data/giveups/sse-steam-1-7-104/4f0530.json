@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4f0530",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the common triangle center method at the start and three local vertex copies for the goal, with a separate thread ID lookup."
+      ],
+      "still_differs": "The search and cleanup agree at equal length. Both triangle centers use different coordinate temporaries and the first sum is reversed.",
+      "suspected_cause": "The center helper may return by value at the start and take a destination for the goal, changing when the vertices are read.",
+      "best_similarity": 72.04,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

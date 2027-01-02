@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9a6bb0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "read against the listing"
+      ],
+      "still_differs": "not drafted: it needs the four-letter code of a record as a constant",
+      "suspected_cause": "a shared name for the code",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared movie values and a mutable string with a long length sentinel and checked character replacement."
+      ],
+      "still_differs": "The two string length queries are both out of line and the description loop has different bounds checks.",
+      "suspected_cause": "A shared mutable string with a short length accessor could expose the ordinary length before checking for the sentinel.",
+      "best_similarity": 68.14,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

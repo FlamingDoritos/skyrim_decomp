@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "7680716180e1d8b83551e35940ea922bc94054651460987eebb605309a7f3019",
+        "object_sha256": "0068cc9cb68d40ea4130cb6861b84d78624ce63a7479d43add618b24a046d034",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim/interface/CreationInfo.h",
@@ -38,7 +38,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a45b824704cbdd9bbc3507025025551ee6dd512e",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -49,7 +49,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "d56a514bddbd850c00c2688dd765b74c12a61e70",
+    "head_sha": "87aa7e36456fa229c5cce6103fbc887b8cd51f2e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -62,10 +62,10 @@
     "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53274923358,
+    "run_id": 53323267799,
     "rva": "0x15e2140",
     "schema": 2,
-    "source_sha256": "8ff7f02eb39943285902061e0c8d7e6634e622825963d6a028da59acb2b91eeb",
+    "source_sha256": "7cf4b7f61df302b3c1a62294e225cb417d55af8af2540858cf46343846bdb492",
     "status": "pass",
     "symbols": [
       "?OnContentDone@@YAXW4MARKETPLACE_EVENT_TYPE@MarketplaceEvent@@AEAV?$vector@TMarketplaceEventDetail@MarketplaceEvent@@V?$allocator@TMarketplaceEventDetail@MarketplaceEvent@@@std@@@std@@W4MARKETPLACE_REQUEST_RESULT@2@@Z"
@@ -101,7 +101,7 @@
         "candidate": {
           "code_section_sha256": "9d2da3bd7b244fcac20738ac323c265cb1afaa51da08073703579e341b9b82db",
           "code_sections": 1,
-          "object_sha256": "7680716180e1d8b83551e35940ea922bc94054651460987eebb605309a7f3019"
+          "object_sha256": "0068cc9cb68d40ea4130cb6861b84d78624ce63a7479d43add618b24a046d034"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -164,7 +164,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/interface/FreeFunction_15e2140.cpp",
-          "source_revision": "8ff7f02eb39943285902061e0c8d7e6634e622825963d6a028da59acb2b91eeb"
+          "source_revision": "7cf4b7f61df302b3c1a62294e225cb417d55af8af2540858cf46343846bdb492"
         },
         "symbol_map_sha256": "9b9a594ff1a84f39303c00c1a0e67271a340b1efc5670621900e4f3cfce70cb9",
         "target": {
@@ -177,7 +177,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/interface/FreeFunction_15e2140.cpp",
-    "digest": "8ff7f02eb39943285902061e0c8d7e6634e622825963d6a028da59acb2b91eeb",
+    "digest": "7cf4b7f61df302b3c1a62294e225cb417d55af8af2540858cf46343846bdb492",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim/interface/CreationInfo.h",

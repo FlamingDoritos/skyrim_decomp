@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a32fc3d366a148e343f0b36603860ebcdbc2aa5821c179665a2e5d1df8c10013.json",
+  "versions": [
+    {
+      "sha256": "a32fc3d366a148e343f0b36603860ebcdbc2aa5821c179665a2e5d1df8c10013",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1966e0@ModelLoader@@QEAAXPEAVTESObjectCELL@@@Z",
+        "?Function196cc0@ModelLoader@@QEAAXPEAX@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "?g_tls_0x5d0@@3_NA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?Function19dfa0@ModelLoaderMap08@@QEAAXPEAX@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "?Function1998c0@ModelLoaderQueue@@QEAA?AW4ForEachResult@BSContainer@@AEBUPriorityUpdater@@@Z"
+      ]
+    }
+  ]
+}
