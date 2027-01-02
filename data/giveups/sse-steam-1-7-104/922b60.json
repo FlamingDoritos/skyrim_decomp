@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x922b60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried shared small-array storage, separate known-effect and unrestricted paths and a common ingredient lookup."
+      ],
+      "still_differs": "The effect eligibility test is inlined on the second path but the lookup no longer repeats the inventory bounds test.",
+      "suspected_cause": "Resolving the ingredient entry separately from the effect itself may limit the propagation of the earlier bounds check.",
+      "best_similarity": 55.19,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

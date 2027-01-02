@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x432ca0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared face manager, selected a variant before interning its name, and read the skin before deciding whether to clear it."
+      ],
+      "still_differs": "The morph path check lacks a branch before inspecting the path and the later section loop has different alignment.",
+      "suspected_cause": "An optional path helper may survive inlining, but the selected path is an embedded member here.",
+      "best_similarity": 84.33,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

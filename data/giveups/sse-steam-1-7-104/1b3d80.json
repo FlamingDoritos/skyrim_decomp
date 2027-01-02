@@ -19,6 +19,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared slab allocator and scratch arrays, placing motion snapshots at the append site and in the visitor."
+      ],
+      "still_differs": "Velocity copies spill to locals instead of staying live through the resize. The heap cleanup call also resolves directly.",
+      "suspected_cause": "The allocator and snapshot copy boundaries expose different aliasing and virtual dispatch information.",
+      "best_similarity": 44.97,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

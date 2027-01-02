@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11ed5d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used an adjacency helper like the recorded vertex collector, the shared scratch array and direct or indexed searches."
+      ],
+      "still_differs": "The final vertex removal walks a cached data pointer. Looking up the array for each comparison adds a second running offset.",
+      "suspected_cause": "The removal search may be an array member using its own index type while the neighbor search works on a local array.",
+      "best_similarity": 90.01,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8689e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared vector layout, a ray collector with layer filtering and reference positions relative to the head or bounds."
+      ],
+      "still_differs": "The compiler stores the scaled coordinates separately and puts the ray and collector in different stack slots.",
+      "suspected_cause": "The vector conversion appears to require a packed assignment helper and the collector likely has a different base destructor.",
+      "best_similarity": 12.65,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
