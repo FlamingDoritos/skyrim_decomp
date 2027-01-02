@@ -5,6 +5,8 @@
 // 0xcca730 BSAudioManager_cca730::Shutdown
 // 0xccd660 BSAudioManager_cca730::BSAudioManager_cca730
 // CI hash: 0xccd660 ??0BSAudioManager_cca730@@QEAA@XZ
+// 0xccd950 BSAudioManager_cca730::~BSAudioManager_cca730
+// CI hash: 0xccd950 ??1BSAudioManager_cca730@@QEAA@XZ
 // Adapted bodies: none.
 #include "BSAudioManager_cca730.h"
 
