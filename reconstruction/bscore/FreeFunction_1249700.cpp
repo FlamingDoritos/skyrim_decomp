@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; through the included headers: community declarations, CrashLogger PDB names, sibling names and bodies).
+// Source exposure: mixed (the pinned image listing; through the included headers: community declarations, CrashLogger PDB names, sibling names and bodies, fo4-private among the siblings).
 // Code origin: original reconstruction from the pinned image listing, except the bodies named under Adapted bodies
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations through the included header; full text: licenses/CommonLibSSE-GPL-3.0.txt)
