@@ -228,6 +228,7 @@ public:
 
     BSAudioManager_cca730();  // compared: 0xccd660
 
+    // Frees the message pool, both message queues and both message stacks; the tables and the cache free themselves.
     ~BSAudioManager_cca730()  // compared: 0xccd950
     {
         delete g_messagePool_3273928;
