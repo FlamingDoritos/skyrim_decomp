@@ -7,6 +7,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140c30000_5_f4.cpp:253 resembles BSString::BSString (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400c0000_f_o2.cpp:570 resembles BSString::c_str (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // 0x1256d90 BSPlatform::BSBethesdaPlatform::Function1256d90
+// CI hash: 0x1256d90 ?Function1256d90@BSBethesdaPlatform@BSPlatform@@QEAA_KAEAV?$BSTArray@UTextPairKey@BSPlatform@@VBSTArrayHeapAllocator@@@@AEAV?$BSTArray@VBSString@@VBSTArrayHeapAllocator@@@@_NV?$function@$$A6AXXZ@std@@@Z
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 #include "BSBethesdaPlatform_1256d90.h"
 

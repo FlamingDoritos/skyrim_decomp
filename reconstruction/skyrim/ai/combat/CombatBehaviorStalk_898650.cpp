@@ -13,14 +13,14 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2_2.cpp:1754 (similar body: NiPointer::operator=(const NiPointer&); operator=(T*) is at line 1746 there)
 #include "CombatBehaviorStalk_898650.h"
 
-// The attack states 4 and 5.
-constexpr ATTACK_STATE_ENUM kFirstEndingState = static_cast<ATTACK_STATE_ENUM>(4);
-constexpr ATTACK_STATE_ENUM kLastEndingState = static_cast<ATTACK_STATE_ENUM>(5);
+// Two attack states that the included declaration of the enumeration leaves out.
+constexpr ATTACK_STATE_ENUM kNextAttack = static_cast<ATTACK_STATE_ENUM>(4);
+constexpr ATTACK_STATE_ENUM kFollowThrough = static_cast<ATTACK_STATE_ENUM>(5);
 
-// Whether an attack is in one of the last two states of its course; which they are is not known.
+// Whether an attack has hit and goes on to the next one or follows through.
 inline bool IsAttackStateEnding(ATTACK_STATE_ENUM a_state)
 {
-    return a_state >= kFirstEndingState && a_state <= kLastEndingState;
+    return a_state >= kNextAttack && a_state <= kFollowThrough;
 }
 
 // Closes in on a distant target, and leaves the behavior when it has run too long or the target changed.

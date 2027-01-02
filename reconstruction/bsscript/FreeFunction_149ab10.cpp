@@ -30,7 +30,7 @@ void WriteTrace149ab10(const BSScript::Stack* a_stack, const char* a_message, BS
                 char              message[kTraceMessageRoom149ab10];
                 const std::size_t length = room < kTraceMessageRoom149ab10 - 1 ? room : kTraceMessageRoom149ab10 - 1;
                 strncpy_s(message, length + 1, a_message, length);
-                // NOTE: original: strncpy_s has ended the text there already.
+                // The same step as in the accepted 0x149b120 (unmapped/support/FreeFunction_149b120.cpp), which writes the other script errors.
                 message[length] = 0;
                 FormatString(a_buffer, a_size, g_traceFormat1b23eb0, severity.value, message);
             } else {
