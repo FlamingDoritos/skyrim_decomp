@@ -6,7 +6,7 @@
 // GPtr, get, _ptr, Locker, lock, GArrayData, data, size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GLock, cs: CRASHLOGGER_PDB(59818@2026.10.24)
 // _RTL_CRITICAL_SECTION, debugInfo, lockCount, recursionCount, owningThread, lockSemaphore, spinCount, GAllocDebugInfo: GUESS(low)
-// AllocAligned, AllocAutoHeapAligned, statId, g_globalHeap, Adopt, capacity: GUESS(low)
+// AllocAligned, AllocAutoHeapAligned, statId, g_globalHeap, Adopt, a_new, capacity: GUESS(low)
 // EnterCriticalSection, LeaveCriticalSection: OBSERVED
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142120000_b_f4.cpp:338 resembles Locker::Locker and Locker::~Locker (found by a similarity scan after drafting; that file was not opened while drafting; nothing was adapted from it; its header marks the text there as library text, so no licence is claimed for it)
 // Adapted bodies: GRefCountNTSImpl::AddRef follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GRefCountNTSImpl.cpp:5 (MIT)
@@ -124,6 +124,9 @@ public:
         result._ptr = a_ptr;
         return result;
     }
+
+    // Takes over the reference that a new object starts with. Only the address is used, so an empty pointer stays empty.
+    explicit GPtr(T& a_new) : _ptr(&a_new) {}
 
     explicit GPtr(T* a_ptr)
     {

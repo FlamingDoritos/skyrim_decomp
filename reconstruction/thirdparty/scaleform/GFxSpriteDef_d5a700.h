@@ -1,4 +1,4 @@
-// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names and layouts; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names and layouts; a Fallout 4 sibling body, read after the code was written; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing, except the adapted body below; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxResource, GFxCharacterDef, GFxTimelineDef, GFxTimelineIODef: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -8,7 +8,8 @@
 // GFxSpriteDef, GFxSpriteDef::GFxSpriteDef: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxResource::GFxResource: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GAtomicInt, GStringHash, GFxResourceKey, GFxResourceReport, GASExecuteTag: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GAtomicInt::GAtomicInt, GAtomicInt::Increment, GStringHash::GStringHash, GFxResourceID::kInvalid, GFxResourceID::value, GStringHash::table, GArrayLH::size, GArrayLH::capacity: GUESS(low)
+// GAtomicInt::GAtomicInt, GAtomicInt::Increment, GAtomicInt::ExchangeAdd, GAtomicInt::Decrement, a_amount, before, raw, number, GStringHash::GStringHash, GFxResourceID::kInvalid, GFxResourceID::value, GStringHash::table, GArrayLH::size, GArrayLH::capacity: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_142072370.cpp:51 resembles GAtomicInt::ExchangeAdd, where the number passes through a union of both types too (read after the code was written; CC0-1.0)
 // Adapted bodies: GFxResource::GFxResource follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GFxResource.cpp (MIT)
 #pragma once
 
@@ -30,6 +31,22 @@ public:
 
     // Adds one as a single atomic step.
     void Increment() { _InterlockedExchangeAdd(reinterpret_cast<volatile long*>(&value), 1); }
+
+    // Adds to the number as a single atomic step and returns what it was before.
+    T ExchangeAdd(T a_amount)
+    {
+        union
+        {
+            long raw;
+            T    number;
+        } before;
+        // The locked add works on a long; its result keeps the bits and gets the type of the number, as in the sibling body named above.
+        before.raw = _InterlockedExchangeAdd(reinterpret_cast<volatile long*>(&value), a_amount);
+        return before.number;
+    }
+
+    // Takes one away as a single atomic step and returns what is left.
+    T Decrement() { return ExchangeAdd(-1) - 1; }
 
     // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) declares GAtomicValueBase::value volatile; the count is shared across loading threads
     volatile T value;  // 00

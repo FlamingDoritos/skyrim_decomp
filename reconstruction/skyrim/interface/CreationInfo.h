@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // MarketplaceEvent, MarketplaceEvent::MARKETPLACE_EVENT_TYPE, MarketplaceEvent::MARKETPLACE_REQUEST_RESULT, MarketplaceEvent::MarketplaceEventDetail: EXE_RTTI; the names only, out of the names of bound functions
 // CollectionInfo_5902a0: from MarketplaceContentCollection_5902a0.h, labelled there
-// CreationInfo, HasId, GetUnkD5, a_id, unk20, contentId, unk90, unkB0, unkB8, price, unkCC, salePrice, unkD4, Price, onSale, unkE9, unkD5, unkD6, liked, unkD9, unkDA, unkDE, unkDF, unkE1, unkE2, unkE5, unkE6, unk100, unk108, unk110, unk128, unk140, kNotSet, content, contents, kEvent_2, kEvent_5, kEvent_36, kEvent_37, collection, collections, kEvent_3A, kEvent_3B, kEvent_CollectionDeleted, kResult_Success, id, names, name: GUESS(low)
+// CreationInfo, HasId, GetUnkD5, a_id, unk20, contentId, unk90, unkB0, unkB8, price, unkCC, salePrice, unkD4, Price, onSale, unkE9, unkD5, unkD6, liked, unkD9, unkDA, unkDE, unkDF, unkE1, unkE2, unkE5, unkE6, unk100, unk108, unk110, unk128, unk140, kNotSet, content, contents, kEvent_2, kEvent_5, kEvent_36, kEvent_37, collection, collections, kEvent_3A, kEvent_3B, kEvent_CollectionDeleted, kResult_Success, id, names, name, kEvent_25, kEvent_27, kEvent_2C: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -81,6 +81,9 @@ namespace MarketplaceEvent
     {
         kEvent_2 = 0x02,
         kEvent_5 = 0x05,
+        kEvent_25 = 0x25,
+        kEvent_27 = 0x27,
+        kEvent_2C = 0x2C,
         kEvent_36 = 0x36,
         kEvent_37 = 0x37,
         kEvent_3A = 0x3A,
