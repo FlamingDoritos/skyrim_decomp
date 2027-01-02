@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cdf7992d661726b8b965e9630b47a8ca5212c7c0d0ce090d05090a747bb2024d.json",
+  "versions": [
+    {
+      "sha256": "cdf7992d661726b8b965e9630b47a8ca5212c7c0d0ce090d05090a747bb2024d",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__imp__splitpath_s",
+        "__imp__makepath_s",
+        "__CxxFrameHandler3",
+        "?Function60fc90@@YAHPEBDAEBUModFileVisitor60fc90@@_N@Z",
+        "??0Directory60fc90@@QEAA@PEBD@Z",
+        "?Next@Directory60fc90@@QEAAIAEA_N@Z",
+        "?g_current60fc90@@3QBDB",
+        "?g_parent60fc90@@3QBDB",
+        "?g_pathFormat60fc90@@3QBDB",
+        "sprintf_s",
+        "??1Directory60fc90@@QEAA@XZ",
+        "?g_extEsm60fc90@@3QBDB",
+        "?g_extEsp60fc90@@3QBDB",
+        "?g_extEsl60fc90@@3QBDB",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESFile@@QEAA@PEBD0IIPEAX@Z",
+        "?Function1cc730@TESFile@@QEAAXXZ",
+        "?SetChecked@TESFile@@QEAAX_N@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

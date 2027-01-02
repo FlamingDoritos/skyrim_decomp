@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4d5680",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Separated the door operations and tried constructing one operation from the obstacle and the resolved mesh or assigning them separately."
+      ],
+      "still_differs": "The switch and cleanup paths differ. Initializing the result before queuing the operation also adds an extra write.",
+      "suspected_cause": "The original task seems to fill in the result only when the worker processes it. Copying an unset integer is unsafe.",
+      "best_similarity": 6.0,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

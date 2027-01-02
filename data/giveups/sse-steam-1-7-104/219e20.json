@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x219e20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared biped slots with a pointer walk and initialized both model argument flags in the same constructor."
+      ],
+      "still_differs": "Only the weight slider selection differs. The compiler combines the sex and the armor addon in the opposite order.",
+      "suspected_cause": "The selector may be a member of TESObjectARMA taking the actor sex as an argument.",
+      "best_similarity": 98.94,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
