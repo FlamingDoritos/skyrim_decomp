@@ -24,7 +24,7 @@ extern template std::string& std::string::assign(const char*, std::size_t);  // 
 template <>
 std::basic_stringbuf<char>::~basic_stringbuf();  // callee at 0x13ab60, declared only
 
-// noinline: the game calls these accessors of the standard library through its import table.
+// noinline: the game calls these five accessors of the standard library (eback, gptr, egptr, pbase, pptr) through its import table.
 template <> __declspec(dllimport) char* std::basic_streambuf<char>::eback() const;
 template <> __declspec(dllimport) char* std::basic_streambuf<char>::gptr() const;
 template <> __declspec(dllimport) char* std::basic_streambuf<char>::egptr() const;

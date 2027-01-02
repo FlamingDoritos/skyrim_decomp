@@ -2,7 +2,7 @@
 // Code origin: reconstruction from the pinned image listing; the column reading follows the merged unit FreeFunction_1232a30.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Names as labelled in the header.
-// Sibling source: fo4-private@1b765c70 src/BSSystem/BSTCreateFactory.h:8
+// Sibling source: fo4-private@1b765c70 src/BSSystem/BSTCreateFactory.h:8 (the declarations of the factory in the included headers; not opened here)
 // Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // 0x12315b0 MovementTweenerArbiter::LoadGame
 // CI hash: 0x12315b0 ?LoadGame@MovementTweenerArbiter@@UEAAXAEAVBSPathingStreamRead@@@Z
@@ -33,6 +33,16 @@ inline void ReadColumns(BSPathingStreamRead& a_stream, NiTransform& a_transform)
     a_stream.Read(a_transform.scale);
 }
 
+// Whether a number is neither the largest float, which stands for no value, nor infinite or not a number. The accepted NiPoint3::IsOk and
+// NiTransformData_f70500 ask the same three questions.
+inline bool IsOk(const float& a_value)
+{
+    if (a_value == FLT_MAX || _isnan(a_value) || !_finite(a_value)) {
+        return false;
+    }
+    return true;
+}
+
 // Reads the agents' transforms (they are only skipped when the number of agents differs), the history, then the arbiter's own transforms, position and last value.
 void MovementTweenerArbiter::LoadGame(BSPathingStreamRead& a_stream)
 {
@@ -54,7 +64,7 @@ void MovementTweenerArbiter::LoadGame(BSPathingStreamRead& a_stream)
     if (!tweener.unk34.translate.IsOk()) {
         ClearPoint(tweener.unk34.translate);
     }
-    if (tweener.unk34.scale == FLT_MAX || _isnan(tweener.unk34.scale) || !_finite(tweener.unk34.scale)) {
+    if (!IsOk(tweener.unk34.scale)) {
         tweener.unk34.scale = 1.0f;
     }
     ReadTransform(a_stream, tweener.settings);

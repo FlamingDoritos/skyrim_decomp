@@ -4,9 +4,9 @@
 // Adapted bodies: ForEach and the functor it runs, from the first sibling file below (momusdigital/f4_decomp@ac7151ed, CC0-1.0); BSTScatterTable iterator, begin and end and BSTSmartPointer::get and operator bool through bsscript/BSTHashMap_14b0e40.h (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); AutoMemContext through bscore/AutoMemContext.h (momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142740000_8_f4.cpp:1060
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019
-// BSTScatterTable, BSTSmartPointer, AutoMemContext, FormatString, kScriptGeneralContext, WriteStacksFunctor, BSContainer, ForEachResult, Stack, BSStorage, Function14c43f0, WriteEntry: from the included headers, labelled there
+// BSTScatterTable, BSTSmartPointer, AutoMemContext, FormatString, kScriptGeneralContext, WriteStacksFunctor, BSContainer, ForEachResult, Stack, BSStorage, Function14c43f0: from the included headers, labelled there
 // WriteNoneStack149f530: GUESS(low); the name of the merged unmapped/support/FreeFunction_149f530.h
-// WriteStack149f110, a_stack, a_storage, a_context, a_vm, a_handler, a_table, a_functor, kText_1b2a020, kText_1b2a048, kText_1b2a070: GUESS(low)
+// WriteEntry, WriteStack149f110, a_stackID, a_stack, a_storage, a_context, a_vm, a_handler, a_table, a_functor, kText_1b2a020, kText_1b2a048, kText_1b2a070: GUESS(low)
 #pragma once
 
 #include "VirtualMachine_14c1160.h"

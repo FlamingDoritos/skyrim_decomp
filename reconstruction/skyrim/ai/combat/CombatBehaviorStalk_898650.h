@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations in the included CombatBehaviorThread.h; full text: licenses/CommonLibSSE-GPL-3.0.txt)
+// IsAttackStateEnding, kFirstEndingState, kLastEndingState, a_state: GUESS(low)
 // CombatBehaviorStalk_898650, Function898650, Function563320, GetFlankingContext89da50: GUESS(low) STANDIN
 // CombatApproachTargetSpeedController: EXE_RTTI STANDIN; as in CombatApproachTargetSpeedController_8edf60.h, labelled there
 // CombatBehaviorContextFlankingMovement::CheckShouldStop: as in CombatPath.h, labelled there
