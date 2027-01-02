@@ -1,7 +1,7 @@
 // Source exposure: mixed (pinned image listing; community declarations; CrashLogger PDB names and layouts; F3 and F4 sibling resemblances noted below; merged units).
 // Code origin: original reconstruction from the pinned image listing; isolated partial type declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Actor, TESObjectREFR, OBJ_REFR, PlayerCharacter, MagicTarget, NiPoint3, NiPointer, ActorValueOwner, TESBoundAnimObject, TESNPC, TESActorBaseData, ACTOR_BASE_DATA, FACTION_RANK, TESFaction, BSReadWriteLock, BSExtraData, BaseExtraList, ExtraDataList, ExtraFactionChanges, BSTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, only what this function uses is declared
+// Actor, TESObjectREFR, OBJ_REFR, PlayerCharacter, MagicTarget, NiPoint3, NiPointer, ActorValueOwner, TESBoundAnimObject, TESNPC, TESActorBaseData, ACTOR_BASE_DATA, FACTION_RANK, TESFaction, BSReadWriteLock, BSExtraData, BaseExtraList, ExtraDataList, ExtraFactionChanges, BSTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, only what the functions that include this header use is declared
 // CRIME_TYPE, CRIME_TYPE::kPickpocket, CRIME_TYPE::kAttack, ActorValue, ActorValue::kSpeech: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESFaction::ReportsCrimesAgainstMembers, Actor::IsInFaction, ActorValueOwner::GetActorValue, TESActorBaseData::IsUnique: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); IsInFaction is virtual slot 0xF9 of Actor, GetActorValue slot 0x01 of ActorValueOwner
 // NiPoint3::x, NiPoint3::y, NiPoint3::z, OBJ_REFR::objectReference, OBJ_REFR::angle, OBJ_REFR::location, TESObjectREFR::data, TESObjectREFR::parentCell, TESObjectREFR::loadedData, TESObjectREFR::extraList, TESObjectREFR::refScale, TESObjectREFR::modelState, TESObjectREFR::preDestroyed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -13,6 +13,9 @@
 // AiFormulas, AiFormulas::ApplySpeechCraftFavorModifier: CRASHLOGGER_PDB(59818@2026.10.24)
 // ExtraDataList::GetFactionChanges: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // TESActorBaseData::kUniqueBit, TESFaction::kDoNotReportCrimesAgainstMembersBit: GUESS(low); the bit numbers of the CommonLibSSE-NG flags kUnique and kDoNotReportCrimesAgainstMembers
+// TESActorBaseData::IsInFaction: GUESS(low); as in the merged TESActorBaseData_1ddf00.h
+// a_faction, a_npc: GUESS(low)
+// TESNPC::GetUniqueActor: CRASHLOGGER_PDB(59818@2026.10.24)
 // ExtraDataList::GetFavorCost: GUESS(low); the callee at 0x171e60, whose result is added to the price of the crime
 // TESFaction::IgnoresCrimeType: GUESS(low); the callee at 0x3b4bf0 selects one of the faction's ignore-crime flags by crime type
 // PlayerCharacter::IsOfferEnough758680: GUESS(low); as in the merged unit skyrim_shared/actors/PlayerCharacter_758680.h
@@ -130,6 +133,8 @@ public:
 
     bool IsUnique() const { return TestBit(actorData.actorBaseFlags, kUniqueBit); }
 
+    bool IsInFaction(const TESFaction* a_faction) const;  // callee at 0x1ddf00
+
     ACTOR_BASE_DATA        actorData;         // 08
     TESLevItem*            deathItem;         // 20
     BGSVoiceType*          voiceType;         // 28
@@ -143,6 +148,9 @@ static_assert(sizeof(TESActorBaseData) == 0x58, "actor base data part size");
 class TESNPC : public TESBoundAnimObject, public TESActorBaseData
 {
 public:
+    // The only reference that is made from a unique base, or null.
+    static Actor* GetUniqueActor(const TESNPC* a_npc);  // callee at 0x3bf0f0
+
     std::uint8_t unk088[0x1A8];  // 088
     TESFaction*  crimeFaction;   // 230
 };

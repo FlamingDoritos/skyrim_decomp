@@ -3,6 +3,8 @@
 // Code origin: original reconstruction from the pinned image listing.
 // ControlMap, ControlMap::RefreshLinkedMappings: CRASHLOGGER_PDB(59818@2026.10.24)
 // ControlMapIterator, ~ControlMapIterator, current, operator->, operator*, operator!=, operator++, ControlMapArray, data, capacity, unknown0C, count, unknown14, firstEntry, pastEnd, begin, end, ControlMapName, value, operator=, ~ControlMapName, ControlMapMapping, name, key, index, remappable, linked, groups, ControlMapLink, destination, context, device, sourceContext, source, ControlMapContext, mappings, ControlMapOrder, ControlMapCompareKeys, ControlMapSort, prefix, contexts, links, remaining, ControlMapFindMapping, ControlMapSortMappings, unbound: GUESS(low)
+// ControlMap::GetContext, eventName, buttonName: GUESS(low)
+// ControlMap::FindButtonName: GUESS(low); the merged FreeFunction_991e30.h declares it as Functioncefd90
 #pragma once
 
 #include <cstdint>
@@ -88,6 +90,22 @@ struct ControlMapContext
     ControlMapArray<ControlMapMapping> mappings[3];
 };
 
+// Copies the binding of an event on a device out of a context. False without a context or a binding.
+static inline bool ControlMapFindMapping(ControlMapContext* context, int device,
+    const ControlMapName& name, ControlMapMapping& result)
+{
+    if (context) {
+        auto& entries = context->mappings[device];
+        for (auto it = entries.begin(); it != entries.end(); ++it) {
+            if (it->name.value == name.value) {
+                result = *it;
+                return true;
+            }
+        }
+    }
+    return false;
+}
+
 using ControlMapOrder = bool (*)(const ControlMapMapping&, const ControlMapMapping&);
 bool ControlMapCompareKeys(const ControlMapMapping& left, const ControlMapMapping& right);
 void ControlMapSort(ControlMapArray<ControlMapMapping>& entries, ControlMapOrder& order,
@@ -97,6 +115,12 @@ class ControlMap
 {
 public:
     void RefreshLinkedMappings();
+
+    // Gives the name of the button that an event is bound to on a device; the first context with a key for the event counts.
+    bool FindButtonName(const ControlMapName& eventName, int device, ControlMapName& buttonName) const;  // compared: 0xcefd90
+
+    // The context with a number, which is an int as in ControlMapLink.
+    ControlMapContext* GetContext(int index) const { return contexts[index]; }
 
 private:
     unsigned char prefix[0x60];

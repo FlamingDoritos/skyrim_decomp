@@ -5,21 +5,6 @@
 // Adapted bodies: none.
 #include "ControlMap_cefed0.h"
 
-static inline bool ControlMapFindMapping(ControlMapContext* context, int device,
-    const ControlMapName& name, ControlMapMapping& result)
-{
-    if (context) {
-        auto& entries = context->mappings[device];
-        for (auto it = entries.begin(); it != entries.end(); ++it) {
-            if (it->name.value == name.value) {
-                result = *it;
-                return true;
-            }
-        }
-    }
-    return false;
-}
-
 static inline void ControlMapSortMappings(ControlMapArray<ControlMapMapping>& entries, ControlMapOrder& order)
 {
     if (entries.count > 1)

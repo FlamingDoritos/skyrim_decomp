@@ -6,7 +6,7 @@
 // TESImageSpaceModifier::GetFormEditorID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual slot 0x32 of TESForm (RE/T/TESForm.h)
 // TESImageSpaceModifier::Remove: CRASHLOGGER_PDB(59818@2026.10.24); the merged function at 0x2a3dd0
 // TESForm, TESDataHandler, TESDataHandler::singleton, TESDataHandler::formArrays, BSTArray, BSTArrayIterator, BSTArray::Begin, End, kKeepVisiting: from bsscript/Script_3463b0.h, labelled there; BSFixedString, operator==: from bscore/BSFixedString_eb1280.h, labelled there
-// TESImageSpaceModifier::Function2a3f20, TESImageSpaceModifier::Slot01 to TESImageSpaceModifier::Slot31: GUESS(low); the Slot names are the virtual slots 0x01 to 0x31 of TESForm, not used here; skyrim_shared/forms/TESForm.h names them
+// TESImageSpaceModifier::Function2a3f20, TESImageSpaceModifier::Function2a3af0, TESImageSpaceModifier::Slot01 to TESImageSpaceModifier::Slot31: GUESS(low); the Slot names are the virtual slots 0x01 to 0x31 of TESForm, not used here; skyrim_shared/forms/TESForm.h names them
 // kImageSpaceModifierFormType: GUESS(low); the value of FormType::ImageAdapter (RE/F/FormTypes.h)
 // EditorIDFinder, EditorIDFinder::editorID, EditorIDFinder::found, VisitImageSpaceModifiers, kStopVisiting: GUESS(low); the visitor shape follows the merged Script::ClearAllProfilerTimers, whose visitor also ends the walk early
 // a_editorID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the parameter name of TESForm::LookupByEditorID there (RE/T/TESForm.h)
@@ -75,6 +75,7 @@ public:
     void Remove();  // the inlined twin of 0x2a3dd0
 
     static void Function2a3f20(const BSFixedString& a_editorID);  // compared: 0x2a3f20
+    static void Function2a3af0(const BSFixedString& a_editorID);  // compared: 0x2a3af0
 };
 
 constexpr std::size_t kImageSpaceModifierFormType = 0x5A;
