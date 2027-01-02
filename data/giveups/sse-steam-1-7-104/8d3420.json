@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8d3420",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the merged counted pointers",
+        "a copy constructor of the pointer that stores once"
+      ],
+      "still_differs": "the search pointer is stored twice when it is copied into the path, and the order of one store",
+      "suspected_cause": "a pointer class whose copy sets the member and then attaches, as gamebryo/nimain/SceneObjectRef.h has it",
+      "best_similarity": 74.57,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

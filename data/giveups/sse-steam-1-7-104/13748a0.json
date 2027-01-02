@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13748a0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "two text classes of the service",
+        "forms of the move, a helper by value and by reference"
+      ],
+      "still_differs": "the code agrees; one state of the exception data starts later in the original",
+      "suspected_cause": "another inline move constructor of the text",
+      "best_similarity": 41.85,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
