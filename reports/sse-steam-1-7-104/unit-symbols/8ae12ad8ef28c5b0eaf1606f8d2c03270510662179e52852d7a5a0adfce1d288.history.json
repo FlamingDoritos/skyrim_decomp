@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8ae12ad8ef28c5b0eaf1606f8d2c03270510662179e52852d7a5a0adfce1d288.json",
+  "versions": [
+    {
+      "sha256": "8ae12ad8ef28c5b0eaf1606f8d2c03270510662179e52852d7a5a0adfce1d288",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1d99b0@@YAXPEAVTESObjectREFR@@PEAVNiControllerSequence@@@Z",
+        "??_C@_04DNCDCIAE@Open@",
+        "??_C@_05LGELBCGM@Close@",
+        "?g_disableDoorCollisionUpdate1d9d90@@3_NA",
+        "?IsTaskPoolRequired@@YA_NXZ",
+        "?g_taskQueueInterface@@3PEAVTaskQueueInterface@@EA",
+        "?Function6683f0@TaskQueueInterface@@QEAAXPEAVNiAVObject@@0I@Z",
+        "?GetbhkWorld@TESObjectCELL@@QEBAPEAVbhkWorld@@XZ",
+        "?GetOpenCloseActivateRef@ExtraDataList@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?g_invalidHandle219e55c@@3IB",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetOpenCloseForm@@YAPEAVBGSOpenCloseForm@@PEAVTESBoundObject@@@Z",
+        "?Function169170@ExtraDataList@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?singleton@PlayerCharacter@@2PEAV1@EA",
+        "?GetHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetScriptEventSourceHolder@@YAPEAVScriptEventSourceHolder@@XZ",
+        "?SendOpenCloseEvent@ScriptEventSourceHolder@@QEAAXAEBV?$NiPointer@VTESObjectREFR@@@@0_N@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

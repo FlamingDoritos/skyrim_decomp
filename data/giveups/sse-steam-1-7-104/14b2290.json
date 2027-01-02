@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14b2290",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 45 forms: lookup inline, as a member, by value, other scopes and orders"
+      ],
+      "still_differs": "the object and the found type have each other s register; everything else agrees",
+      "suspected_cause": "another weight of the members in the original class",
+      "best_similarity": 91.99,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

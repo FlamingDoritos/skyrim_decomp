@@ -18,6 +18,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "element by reference and by index",
+        "reset, a guard class",
+        "forms of the append to the queue"
+      ],
+      "still_differs": "the address of the element in the queue is formed differently and the index of the loop stays in a register",
+      "suspected_cause": "the queue class of the original",
+      "best_similarity": 45.06,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

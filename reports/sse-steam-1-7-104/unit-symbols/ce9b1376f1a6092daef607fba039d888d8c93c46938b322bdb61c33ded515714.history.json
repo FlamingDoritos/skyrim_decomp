@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ce9b1376f1a6092daef607fba039d888d8c93c46938b322bdb61c33ded515714.json",
+  "versions": [
+    {
+      "sha256": "ce9b1376f1a6092daef607fba039d888d8c93c46938b322bdb61c33ded515714",
+      "base": null,
+      "added": [
+        "__real@c0490fdb",
+        "__real@40c90fdb",
+        "__real@40490fdb",
+        "__real@42652ee0",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@bf800000",
+        "__imp_rand",
+        "__real@3f4ccccd",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateAtTarget@BGSProcedureUseIdleMarkerExecState@@QEAAXAEAUBGSProcessContext@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetCurrentHeadTrackType@AIProcess@@QEBAHXZ",
+        "?GetHeadNode@AIProcess@@QEBAPEAVNiAVObject@@XZ",
+        "?ToEulerAnglesZXY@NiMatrix3@@QEBA_NAEAM00@Z",
+        "?GetUnclampedZAngle@NiPoint3@@QEBAMXZ",
+        "?fIdleMarkerAngleTolerance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?Function6f12b0@AIProcess@@QEAA_NXZ",
+        "?SetNodeSucceeded@BGSProcessContext@@QEAAXXZ",
+        "?Function6ff3e0@AIProcess@@QEAAPEAVTESIdleForm@@XZ",
+        "?StopCurrentIdle@AIProcess@@QEAAXPEAVActor@@_N@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VIdleArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?CollectUsableIdles@BGSIdleCollection@@QEAAHPEAVTESObjectREFR@@0PEAVIdleArray@@@Z",
+        "?GetPickType@BGSIdleCollection@@QEAA?AW4PickType@1@XZ",
+        "?Function6f5500@AIProcess@@QEAAXM@Z",
+        "?SetupSpecialIdle@AIProcess@@QEAA_NPEAVActor@@IPEAVTESIdleForm@@_N2PEAVTESObjectREFR@@@Z",
+        "?Deallocate@IdleArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1IdleArray@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VIdleArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

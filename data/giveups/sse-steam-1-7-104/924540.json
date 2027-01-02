@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "append and sort as members, iterators, accessors",
+        "other forms of the lookup"
+      ],
+      "still_differs": "the test of the category in the loop over the keywords stands before the block that stores it",
+      "suspected_cause": "another form of the search loop",
+      "best_similarity": 87.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/99ba8adc94cb438249339107ea8f4d72c9689a1d5c9ee6e0f79129fe662daffa.json",
+  "versions": [
+    {
+      "sha256": "99ba8adc94cb438249339107ea8f4d72c9689a1d5c9ee6e0f79129fe662daffa",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__CxxFrameHandler3",
+        "?Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "?$TSS1@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "?$TSS2@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "?$TSS3@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4HA",
+        "?Function92cef0@@YACAEBVBSFixedString@@@Z",
+        "?g_menuControls31dfd78@@3PEAVMenuControls@@EA",
+        "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "?useDefault@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "?Function92d0d0@@YA_NCPEAVBGSEquipSlot@@@Z",
+        "?useLeft@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "?GetLeftHandEquip@BGSDefaultObjectManager@@SAPEAVBGSEquipSlot@@XZ",
+        "?useRight@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "?GetRightHandEquip@BGSDefaultObjectManager@@SAPEAVBGSEquipSlot@@XZ",
+        "?useDual@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@4VBSFixedString@@B",
+        "?g_actorEquipManager31a42f8@@3PEAVActorEquipManager@@EA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Function6dce50@ActorEquipManager@@QEAAXPEAVPlayerCharacter@@PEAVBGSEquipSlot@@_N@Z",
+        "strchr",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?SendKinectState@SendUIMessage@@SAXAEBVBSFixedString@@_N@Z",
+        "_Init_thread_header",
+        "?g_useDualHotkey19b2fb8@@3QBDB",
+        "??__FuseDual@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "?g_useDefaultHotkey19b2f78@@3QBDB",
+        "??__FuseDefault@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "?g_useLeftHotkey19b2f90@@3QBDB",
+        "??__FuseLeft@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "?g_useRightHotkey19b2fa0@@3QBDB",
+        "??__FuseRight@?4??Function_a67280@SkyrimSpeechRecognition@@QEAAXAEBUSpeechRecognitionResult@@@Z@YAXXZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/988a9b8cc21a9ffb9b0730ff34da35f79b5a6b6e6548d94b8d6aa17a1b47b98d.json",
+  "versions": [
+    {
+      "sha256": "988a9b8cc21a9ffb9b0730ff34da35f79b5a6b6e6548d94b8d6aa17a1b47b98d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LoadModelTextures@@YAXPEAPEAUModelTexture@@PEAGPEAPEAUModelAddon@@PEAEPEAVTESFile@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?ReadModelTextures1ebac0@@YAXAEAV?$BSScrapArray@UModelTexture@@@@AEAV?$BSScrapArray@UModelAddon@@@@PEAVTESFile@@@Z",
+        "??_UModelTexture@@SAPEAX_K@Z",
+        "??1ModelTexture@@QEAA@XZ",
+        "??0ModelTexture@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??_V@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@UModelTexture@@@@QEAA@XZ",
+        "??1?$BSScrapArray@UModelAddon@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}
