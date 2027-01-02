@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14ad650",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the body in the loop",
+        "a helper for writing by value and by reference",
+        "other uses of the smart pointer"
+      ],
+      "still_differs": "one write of a number stays out of line in ours",
+      "suspected_cause": "inline budget of the writer",
+      "best_similarity": 34.43,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

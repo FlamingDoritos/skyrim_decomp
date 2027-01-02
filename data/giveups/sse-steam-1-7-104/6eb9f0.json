@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6eb9f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "switch and if forms",
+        "orders of the declarations, early return",
+        "forms of the constructors"
+      ],
+      "still_differs": "two objects share a place on the stack differently and two registers are exchanged",
+      "suspected_cause": "scopes of the location",
+      "best_similarity": 55.54,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

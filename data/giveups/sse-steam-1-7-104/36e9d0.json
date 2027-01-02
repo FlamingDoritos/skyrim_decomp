@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x36e9d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "orders of the flags",
+        "lookup as a helper, with early return and as a conditional",
+        "helpers for the toggles"
+      ],
+      "still_differs": "the original saves its registers before the world is looked up, ours after the test of the terrain",
+      "suspected_cause": "the function is split in two inline parts",
+      "best_similarity": 70.04,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

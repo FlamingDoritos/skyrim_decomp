@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8ab900",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "capacity as a number and as bits",
+        "a local for the position",
+        "a smart pointer global and a local copy of the pointer"
+      ],
+      "still_differs": "the original stores the temporary pointer twice, a form that is refused, and other registers are used",
+      "suspected_cause": "a merged pointer class whose copy does this by itself",
+      "best_similarity": 75.02,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
