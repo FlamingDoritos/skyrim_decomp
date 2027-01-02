@@ -1,17 +1,18 @@
 # 0xccd950 BSAudioManager_cca730::~BSAudioManager_cca730
 
-<!-- tags: construct/destructor, wall/register-schedule, method/binding -->
+<!-- tags: construct/destructor, method/binding -->
 
 - Function: 0xccd950 BSAudioManager_cca730::~BSAudioManager_cca730
 - Label: GUESS(low)
 - Outcome: fixed
-- Cause: register-allocation
+- Cause: other
 - Best score: 333/333
 - Attempts: one earlier give-up record
 
 ## What differed
 
-The earlier record had two registers exchanged in the destructor, at 93.99% of the bytes.
+The earlier record had two registers exchanged in the destructor, at 93.99% of the bytes. It does not name the recipe it used, so the
+cause is unknown; a different recipe is the likely one.
 
 ## Spellings tried that did not help
 

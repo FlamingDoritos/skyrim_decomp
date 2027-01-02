@@ -228,7 +228,7 @@ public:
 
     BSAudioManager_cca730();  // compared: 0xccd660
 
-    ~BSAudioManager_cca730()
+    ~BSAudioManager_cca730()  // compared: 0xccd950
     {
         delete g_messagePool_3273928;
         for (std::uint32_t i = 0; i < 2; ++i) {
