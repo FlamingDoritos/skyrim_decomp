@@ -4,6 +4,8 @@
 // MovementTweenerArbiter, MovementArbiter, IMovementSetTweener, IMovementQueryTweener: EXE_RTTI STANDIN; the bases and their offsets are those of the type information, the interfaces declare only their destructor and leave out their own base
 // IMovementTweenerAgent, MovementTweenerAgentOutputData: EXE_RTTI; named by the type descriptor of the tracker
 // IMovementState, movementState: CRASHLOGGER_PDB(59818@2026.10.24)
+// LoadGame: CRASHLOGGER_PDB(59818@2026.10.24); the parameter type is a guess
+// TweenerHistory::Load: GUESS(low)
 // GetPipelineStage, GetArbiterType, GetArbiterSaveType, RegisterWithController, GetDebugRenderingInterface, Activate, Init, UpdateSmallDelta, UpdateLargeDelta, Kill, Deactivate, UnregisterWithController, SaveGame: CRASHLOGGER_PDB(59818@2026.10.24); the order of the virtual slots is CrashLogger's, the parameter and return types are guesses
 // TweenerTransform, TweenerAgentRecord, TweenerAgentRecord::Save, TweenerTransforms, TweenerHistory, TweenerHistory::Save, NullTweenerTracker, tracker: GUESS(low) STANDIN; invented names for parts of the arbiter
 // transform, unk34, unk38, position, settings, unkA8, tweener, history, unk15C, agents, unk178, unk180, MakeIdentity, ClearPoint, SetPosition, WritePoint, unk00, unk04, unk7C, a_point, a_position, a_stream, a_size, a_controller, a_delta, i: GUESS(low)
@@ -52,6 +54,7 @@ public:
     virtual void Deactivate(void* a_controller);               // 0B
     virtual void UnregisterWithController();                   // 0C
     virtual void SaveGame(BSPathingStreamWrite& a_stream);     // 0D
+    virtual void LoadGame(BSPathingStreamRead& a_stream);      // 0E
 
     IMovementState* movementState;  // 10
 };
@@ -137,6 +140,7 @@ struct TweenerHistory
     TweenerHistory();                                   // callee at 0x1218830
     ~TweenerHistory();                                  // declared only
     void Save(BSPathingStreamWrite& a_stream) const;    // callee at 0x1218cf0
+    void Load(BSPathingStreamRead& a_stream);           // callee at 0x1218db0
 
     std::uint32_t unk00;      // 00
     NiPoint3      unk04[10];  // 04
@@ -163,6 +167,7 @@ public:
     }
 
     void SaveGame(BSPathingStreamWrite& a_stream) override;  // 0D, compared: 0x12313e0
+    void LoadGame(BSPathingStreamRead& a_stream) override;   // 0E, compared: 0x12315b0
 
     TweenerTransforms            tweener;  // 028
     TweenerHistory               history;  // 0D4

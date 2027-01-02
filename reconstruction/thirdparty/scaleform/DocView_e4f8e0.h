@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Scaleform::Render::Text::DocView, Scaleform::Render::Text::StyledText: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); partial views with the members used here
 // StyledText::InsertString: CRASHLOGGER_PDB(59818@2026.10.24)
+// StyledText::FindParagraph, ParagraphPosition_e4f0b0, a_pos, a_outOffset: GUESS(low); the callee is ParagraphSearch_e41280::FindParagraph in the merged unmapped/support/ParagraphSearch_e41280.h
 // DocView::ReplaceText, StyledText::Functione44000, a_text, a_start, a_end, a_length, a_count, a_arg4: GUESS(low)
 // DocView::Edit, EditCommand, kInsertCharacter, kReplaceSelection, InsertCharacterData, ReplaceSelectionData, position, character, start, end, a_command, a_data, listener, unk18, unk28, selectionStart, selectionEnd: GUESS(low)
 // DocumentListener, OnTextChanged, a_editor, Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07: GUESS(low) STANDIN
@@ -15,6 +16,9 @@
 
 #include <cstddef>
 #include <cstdint>
+
+// A place in the list of paragraphs of a text.
+struct ParagraphPosition_e4f0b0;
 
 namespace Scaleform
 {
@@ -36,6 +40,7 @@ class StyledText : public GRefCountNTSImpl
 {
 public:
     std::size_t   GetLength() const;                                        // callee at 0xe40800
+    ::ParagraphPosition_e4f0b0 FindParagraph(std::size_t a_pos, std::size_t* a_outOffset) const;  // callee at 0xe41280
     void          Functione44000(std::uint64_t a_start, std::uint64_t a_count);  // callee at 0xe44000
     std::uint64_t InsertString(const wchar_t* a_text, std::uint64_t a_start, std::uint64_t a_length, std::uint32_t a_arg4);  // callee at 0xe429a0
 };

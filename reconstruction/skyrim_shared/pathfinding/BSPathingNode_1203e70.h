@@ -4,6 +4,8 @@
 // BSPathingNode, BSPathingLocation, BSPathingStreamRead, NiPoint3, MovementMessage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSPathingNode::Read, location, actionAtNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // ReadAction, tangent, pad44, unk00, x, y, z, ptr: GUESS(low)
+// NiPoint3::IsOk: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSPathingStreamRead::ReadUInt32, BSPathingStreamRead::Slot02, BSPathingStreamRead::Slot03: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -16,6 +18,8 @@ struct NiPoint3
     float x;  // 00
     float y;  // 04
     float z;  // 08
+
+    bool IsOk() const;  // callee at 0xedbd10
 };
 static_assert(sizeof(NiPoint3) == 0x0C, "NiPoint3 size");
 
@@ -24,6 +28,9 @@ class BSPathingStreamRead
 public:
     virtual ~BSPathingStreamRead();  // 00
     virtual bool Read(float& a_value);  // 01
+    virtual void Slot02();              // 02
+    virtual void Slot03();              // 03
+    virtual bool ReadUInt32(std::uint32_t& a_value);  // 04
 
     void Read(NiPoint3& a_point)
     {

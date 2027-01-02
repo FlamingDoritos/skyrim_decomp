@@ -2,6 +2,7 @@
 // Code origin: reconstruction using the project's line, iterator and document declarations, with adaptations listed below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Obje4cb30, Functione4cb30, Functione4b740, Functione332c0, Functione32ce0, Begin_e087c0, GlyphLine, StartIndex, Buffer, visibleX, visibleY, viewX, viewY, flags: GUESS(low) STANDIN
+// hScrollOffset: GUESS(low)
 // HasLine, a_pos, Advance, UpdateLayout, Functione32e40, a_index, a_glyph, width, offset, start, pos, a_x, a_y: GUESS(low)
 // DocView, styledText: from DocView_e4f8e0.h, labelled there.
 // LineBuffer, Line, LineArraye32b10, Iterator: from LineBuffer_e32b10.h through LineBuffer_e32ce0.h, labelled there.
@@ -44,7 +45,9 @@ struct Obje4cb30 : Scaleform::Render::Text::DocView
         std::uint8_t unk18[0x14];
         float visibleX;
         float visibleY;
-        std::uint8_t unk34[0xDC];
+        std::uint8_t unk34[0x8];
+        std::uint32_t hScrollOffset;  // 3C
+        std::uint8_t unk40[0xD0];
     };
 
     // Reject a detached iterator, a position past the last line or a negative line number.
