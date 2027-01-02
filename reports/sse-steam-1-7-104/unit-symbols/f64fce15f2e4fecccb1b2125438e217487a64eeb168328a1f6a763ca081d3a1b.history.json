@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f64fce15f2e4fecccb1b2125438e217487a64eeb168328a1f6a763ca081d3a1b.json",
+  "versions": [
+    {
+      "sha256": "f64fce15f2e4fecccb1b2125438e217487a64eeb168328a1f6a763ca081d3a1b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckTarget@ScriptedRefEffect@@SA_NAEAUCheckTargetArgs@ActiveEffectFactory@@@Z",
+        "?GetHandle@Actor@@QEAA?AV?$BSPointerHandle@VActor@@@@XZ",
+        "?hNull@BSUntypedPointerHandle@@2V1@B",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_system3211948@@3PEAVSystem3211948@@EA",
+        "??$ForEach@VFindExplosionFunctor@@@?$BSTArray@V?$BSPointerHandle@VExplosion@@@@VBSTArrayHeapAllocator@@@@QEBAXAEAVFindExplosionFunctor@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1FindExplosionFunctor@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

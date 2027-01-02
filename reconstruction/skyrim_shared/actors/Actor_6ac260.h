@@ -35,6 +35,7 @@
 // Actor::IsGettingOnOffMount, Actor::UpdateMountDismountState, a_mounting, Actor::CanStartDismount, MoveOptions1063e80::MoveOptions1063e80, Actor::NotifyDismountBlocked, PackageTarget::SetReference, kGettingOnOffMountShift, kPackageFlag1, kPackageContext, kJumpStateName_191c5e8, g_actor31df300, g_player3230778: GUESS(low)
 // unk*, Unk_*: GUESS(low)
 // AutoMemContext: from bscore/AutoMemContext.h; BSTSmartPointer: from bscore/BSTSmartPointer_739a40.h; bhkWorldObject, hkpWorldObject, CFilter: from bshavok/bhkWorld_bd3a00.h; BSTEventSink: from bscore/BSTEventSink.h; TESForm: from skyrim_shared/forms/TESForm_2e1810.h; BSPointerHandle, BSHandleRefObject, NiPointer: from skyrim_shared/refs/BSPointerHandle_5e4540.h; BSFixedStringCI: from unmapped/support/FreeFunction_549640.h; labelled there
+// TESObjectREFR::GetMagicTarget, MagicTarget, ActorHandle, Actor::GetHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the function at 0x687400 has this name in other merged headers
 #pragma once
 
 #include <cstddef>
@@ -49,10 +50,12 @@
 #include "unmapped/support/FreeFunction_549640.h"
 
 class Actor;
+class MagicTarget;
 class TESBoundObject;
 class TESObjectCELL;
 class TESQuest;
 
+using ActorHandle = BSPointerHandle<Actor>;
 using ObjectRefHandle = BSPointerHandle<TESObjectREFR>;
 using ObjectRefHandlePtr = BSPointerHandleSmartPointer<BSPointerHandleManagerInterface<TESObjectREFR>>;
 
@@ -305,7 +308,9 @@ public:
     virtual void Unk_47(); virtual void Unk_48(); virtual void Unk_49(); virtual void Unk_4A(); virtual void Unk_4B(); virtual void Unk_4C();
     virtual void Unk_4D(); virtual void Unk_4E(); virtual void Unk_4F(); virtual void Unk_50(); virtual void Unk_51(); virtual void Unk_52();
     virtual void Unk_53(); virtual void Unk_54(); virtual void Unk_55(); virtual void Unk_56(); virtual void Unk_57(); virtual void Unk_58();
-    virtual void Unk_59(); virtual void Unk_5A(); virtual void Unk_5B(); virtual void Unk_5C(); virtual void Unk_5D(); virtual void Unk_5E();
+    virtual void Unk_59(); virtual void Unk_5A(); virtual void Unk_5B(); virtual void Unk_5C();
+    virtual MagicTarget* GetMagicTarget();  // 5D
+    virtual void Unk_5E();
     virtual void Unk_5F(); virtual void Unk_60(); virtual void Unk_61(); virtual void Unk_62(); virtual void Unk_63(); virtual void Unk_64();
     virtual void Unk_65(); virtual void Unk_66(); virtual void Unk_67(); virtual void Unk_68(); virtual void Unk_69(); virtual void Unk_6A();
     virtual void Unk_6B(); virtual void Unk_6C(); virtual void Unk_6D(); virtual void Unk_6E(); virtual void Unk_6F();
@@ -373,6 +378,7 @@ public:
     bool        IsOnMount() const;                  // callee at 0x285a30
     bool        GetMount(NiPointer<Actor>& a_mount);  // callee at 0x6d32c0
     bool        GetMountedBy(NiPointer<Actor>& a_rider);  // callee at 0x6d33d0
+    ActorHandle GetHandle();                        // callee at 0x687400
     void        CalculateMountPointClear();               // compared: 0x686260
     bool        IsInMidair();                       // callee at 0x6747f0; whether the mount is in the air
     ActorMover* GetActorMover();                    // callee at 0x6a5540

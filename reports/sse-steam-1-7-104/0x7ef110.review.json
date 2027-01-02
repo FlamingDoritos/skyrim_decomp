@@ -10,12 +10,12 @@
   "review_date": "2027-01-02",
   "review_kind": "full",
   "review_record_schema": 3,
-  "review_sha256": "9767ffe49a72a56a3b64aef22f3a72a54e2cf88aa5484cbba9b8ebcce5258fac",
-  "review_task_id": "pr-bot-8544-afb38676",
+  "review_sha256": "abedc6b0e4bf0425d61d95267954fbe1b0097019b857064c5901494ce51adfd8",
+  "review_task_id": "pr-bot-8571-fa5703fb",
   "reviewer_model": "gpt-6.1-terra",
   "rva": 8319248,
   "size": 371,
-  "source_digest": "6527315abdffae19a123f325e43d2fea01102d3c1e4e8539f2a5bc57f5c6b917",
+  "source_digest": "ae71b8ef745e2f3487accb0a05d18065c8470eaaa39f414887790073532bbf0f",
   "source_digest_method": "tu-sha256-v2",
   "verdict": "approve"
 }

@@ -22,6 +22,13 @@ class NiPointer
 public:
     // Holds nothing at first.
     NiPointer() : _ptr(nullptr) {}
+    // Takes a reference to an object, if there is one.
+    explicit NiPointer(T* a_object) : _ptr(a_object)
+    {
+        if (a_object) {
+            a_object->IncRefCount();
+        }
+    }
     // Shares the object another pointer holds.
     NiPointer(const NiPointer& a_rhs);  // declared only; a copy has to be counted
     // Drops the reference.
