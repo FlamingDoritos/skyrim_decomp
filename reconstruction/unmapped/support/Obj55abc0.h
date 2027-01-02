@@ -50,7 +50,7 @@ public:
     virtual void Slot33();
     virtual void Slot34();
 
-    // Allocate from the process heap.
+    // Request the allocation from the memory manager.
     static void* operator new(std::size_t size)
     {
         return MemoryManager::Instance().Allocate(size, 0, false);
