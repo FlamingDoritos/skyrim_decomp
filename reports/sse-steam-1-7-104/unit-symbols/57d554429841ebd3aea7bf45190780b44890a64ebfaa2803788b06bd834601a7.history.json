@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/57d554429841ebd3aea7bf45190780b44890a64ebfaa2803788b06bd834601a7.json",
+  "versions": [
+    {
+      "sha256": "57d554429841ebd3aea7bf45190780b44890a64ebfaa2803788b06bd834601a7",
+      "base": null,
+      "added": [
+        "??_GGFxLoadProcess@@UEAAPEAXI@Z",
+        "??_7GFxLoadProcess@@6BGFxLoaderTask@@@",
+        "??_7GFxLoadProcess@@6B?$GFxLogBase@VGFxLoadProcess@@@@@",
+        "?AddRef@GRefCountImpl@@QEAAHXZ",
+        "?ShutDown@GFxStream@@QEAAIXZ",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "?Wait@StateLockd82720@@QEAAKXZ",
+        "?NotifyAll@StateChangedd82720@@QEAAXXZ",
+        "?Unlock@Mutex@Scaleform@@QEAAXXZ",
+        "?g_scaleformHeap3275ae0@@3PEAVScaleformHeape43af0@@EA",
+        "??1GFxExporterInfo@@QEAA@XZ",
+        "??1GFxStream@@UEAA@XZ",
+        "??_7?$GFxLogBase@VGFxLoadProcess@@@@6B@",
+        "??1GFxLoaderTask@@UEAA@XZ",
+        "?__global_delete@@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

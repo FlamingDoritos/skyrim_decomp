@@ -25,9 +25,10 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "4df0ff6b80d4a838b69c8b9fc63b61407150057eafea0aa7031a3b6a06a10e03",
+        "object_sha256": "e6c6eb09d210ff029e3a5b5e3e67125692b92ade50ec90720f5d9920a2049852",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/thirdparty/scaleform/GFxSpriteDef_d5a700.h",
           "reconstruction/thirdparty/scaleform/GImageInfoBase_e6c710.cpp",
           "reconstruction/thirdparty/scaleform/GImageInfoBase_e6c710.h",
           "reconstruction/thirdparty/scaleform/GImageInfo_e6c1a0.h",
@@ -38,7 +39,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a45b824704cbdd9bbc3507025025551ee6dd512e",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -49,7 +50,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "e01ea0148011eb2cff3b748ef1bacf86e2bba487",
+    "head_sha": "87aa7e36456fa229c5cce6103fbc887b8cd51f2e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -62,10 +63,10 @@
     "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53293614443,
+    "run_id": 53323267799,
     "rva": "0xe6c710",
     "schema": 2,
-    "source_sha256": "5c874986693467c4765f945cfbb0f048752a8d74c84d207a8175021df0ad42c9",
+    "source_sha256": "f77ff3fb80c48e49333c7775c4a6dd5444f46c30dfab2f42707171815d46c6d4",
     "status": "pass",
     "symbols": [
       "?CreateSubImage@ImagePart_e6c710@@UEAAPEAVGImageInfoBase@@AEBV?$GRect@H@@PEAVGMemoryHeap@@@Z"
@@ -101,7 +102,7 @@
         "candidate": {
           "code_section_sha256": "661536521ef7a5eefcddbb72cc94e7909bf53ea1a418349cc54ed929288d2c07",
           "code_sections": 1,
-          "object_sha256": "4df0ff6b80d4a838b69c8b9fc63b61407150057eafea0aa7031a3b6a06a10e03"
+          "object_sha256": "e6c6eb09d210ff029e3a5b5e3e67125692b92ade50ec90720f5d9920a2049852"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -163,7 +164,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/thirdparty/scaleform/GImageInfoBase_e6c710.cpp",
-          "source_revision": "5c874986693467c4765f945cfbb0f048752a8d74c84d207a8175021df0ad42c9"
+          "source_revision": "f77ff3fb80c48e49333c7775c4a6dd5444f46c30dfab2f42707171815d46c6d4"
         },
         "symbol_map_sha256": "9e056ab9c909e6fdf21e552d18d51509c5716da74c87357d46bb7e88da989ad6",
         "target": {
@@ -176,9 +177,10 @@
   ],
   "source": {
     "compiled": "reconstruction/thirdparty/scaleform/GImageInfoBase_e6c710.cpp",
-    "digest": "5c874986693467c4765f945cfbb0f048752a8d74c84d207a8175021df0ad42c9",
+    "digest": "f77ff3fb80c48e49333c7775c4a6dd5444f46c30dfab2f42707171815d46c6d4",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/thirdparty/scaleform/GFxSpriteDef_d5a700.h",
       "reconstruction/thirdparty/scaleform/GImageInfoBase_e6c710.cpp",
       "reconstruction/thirdparty/scaleform/GImageInfoBase_e6c710.h",
       "reconstruction/thirdparty/scaleform/GImageInfo_e6c1a0.h",

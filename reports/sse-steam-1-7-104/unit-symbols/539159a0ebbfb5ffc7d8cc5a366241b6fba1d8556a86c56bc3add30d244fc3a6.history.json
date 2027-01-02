@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/539159a0ebbfb5ffc7d8cc5a366241b6fba1d8556a86c56bc3add30d244fc3a6.json",
+  "versions": [
+    {
+      "sha256": "539159a0ebbfb5ffc7d8cc5a366241b6fba1d8556a86c56bc3add30d244fc3a6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1998c0@ModelLoaderQueue@@QEAA?AW4ForEachResult@BSContainer@@AEBUPriorityUpdater@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function2e6600@TESObjectREFR@@QEBA_NXZ",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?GetCellPriority@TES@@QEAA?AW4IO_TASK_PRIORITY@@PEBVTESObjectCELL@@PEBVNiPoint3@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

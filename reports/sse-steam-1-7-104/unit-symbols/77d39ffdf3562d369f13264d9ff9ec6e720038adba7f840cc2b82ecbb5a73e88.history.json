@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/77d39ffdf3562d369f13264d9ff9ec6e720038adba7f840cc2b82ecbb5a73e88.json",
+  "versions": [
+    {
+      "sha256": "77d39ffdf3562d369f13264d9ff9ec6e720038adba7f840cc2b82ecbb5a73e88",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?RegisterObjectType@VirtualMachine@Internal@BSScript@@UEAA_NIPEBD@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?GetCRC32@@YAXAEAI_K@Z",
+        "?GetCRC32@@YAXAEAII@Z",
+        "?SetAtImpl@?$BSTScatterTable@VBSFixedString@@I@@QEAA_NAEBVBSFixedString@@AEBIAEAU?$NoOpPreviousValueFunctor@I@@@Z",
+        "?SetAtImpl@?$BSTScatterTable@IVBSFixedString@@@@QEAA_NAEBIAEBVBSFixedString@@AEAU?$NoOpPreviousValueFunctor@VBSFixedString@@@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1NonNullString@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

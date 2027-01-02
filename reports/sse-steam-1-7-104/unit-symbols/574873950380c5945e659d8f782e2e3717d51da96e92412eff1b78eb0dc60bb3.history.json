@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/574873950380c5945e659d8f782e2e3717d51da96e92412eff1b78eb0dc60bb3.json",
+  "versions": [
+    {
+      "sha256": "574873950380c5945e659d8f782e2e3717d51da96e92412eff1b78eb0dc60bb3",
+      "base": null,
+      "added": [
+        "?OnContents15cf150@CreationsRequest@@SAXW4MARKETPLACE_EVENT_TYPE@MarketplaceEvent@@AEAV?$vector@TMarketplaceEventDetail@MarketplaceEvent@@V?$allocator@TMarketplaceEventDetail@MarketplaceEvent@@@std@@@std@@W4MARKETPLACE_REQUEST_RESULT@3@@Z",
+        "?all@CreationsRequest@@2V?$BSTArray@PEAVCreationsRequest@@VBSTArrayHeapAllocator@@@@A",
+        "?Restart@CreationsRequest@@QEAAXXZ",
+        "?TakeContents@CreationsRequest@@QEAAXPEAV?$vector@PEAVCreationInfo@@V?$allocator@PEAVCreationInfo@@@std@@@std@@_K_N@Z"
+      ]
+    }
+  ]
+}

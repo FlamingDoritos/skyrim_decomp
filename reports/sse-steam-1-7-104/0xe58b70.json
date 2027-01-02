@@ -26,7 +26,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "3fec4934677e387b40f170268de605f32f3faf6e1cb3a204ac853bd1d48cc410",
+        "object_sha256": "e010401d33e18a475e8d9e1e397f048dbf92ef90bdf410f64a6545e67d7ab0c2",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/thirdparty/scaleform/GRefCountImplCore.h",
@@ -40,7 +40,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "c1c04ef4d0f53a58f8f3e1d06f071e6e10a97788",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -51,7 +51,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "6a9d31a392666bef60e4742a6022a25ae7aa025c",
+    "head_sha": "87aa7e36456fa229c5cce6103fbc887b8cd51f2e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -64,10 +64,10 @@
     "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53208300048,
+    "run_id": 53323267799,
     "rva": "0xe58b70",
     "schema": 2,
-    "source_sha256": "36599fd68cbf5b40020a159c3595ba5a80ffc39d409896ee95bed232e5c91d80",
+    "source_sha256": "f681af0aed17b633a52d0e4795954840ae59997743df9c33701b3eede12bf303",
     "status": "pass",
     "symbols": [
       "?Functione58b70@Obje58b70@@QEAAAEAU1@I@Z"
@@ -103,7 +103,7 @@
         "candidate": {
           "code_section_sha256": "c7e44d47f4ce0c9565acb412f968cb4f25125d9191d3ad63c1278f097449a669",
           "code_sections": 1,
-          "object_sha256": "3fec4934677e387b40f170268de605f32f3faf6e1cb3a204ac853bd1d48cc410"
+          "object_sha256": "e010401d33e18a475e8d9e1e397f048dbf92ef90bdf410f64a6545e67d7ab0c2"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -166,7 +166,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/Obje58b70.cpp",
-          "source_revision": "36599fd68cbf5b40020a159c3595ba5a80ffc39d409896ee95bed232e5c91d80"
+          "source_revision": "f681af0aed17b633a52d0e4795954840ae59997743df9c33701b3eede12bf303"
         },
         "symbol_map_sha256": "5749094967e5991d015a3fb6f5f218618ebf97fe0a9a8d04c17dff78cd46e448",
         "target": {
@@ -179,7 +179,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/Obje58b70.cpp",
-    "digest": "36599fd68cbf5b40020a159c3595ba5a80ffc39d409896ee95bed232e5c91d80",
+    "digest": "f681af0aed17b633a52d0e4795954840ae59997743df9c33701b3eede12bf303",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/thirdparty/scaleform/GRefCountImplCore.h",
