@@ -1,6 +1,7 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names and layout; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names and layout; the pinned image listing; a body of the sibling momusdigital/f4_decomp, found by the origin check and not opened).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f20000_9_f4.cpp:21 resembles BSPathingStreamRead::Read (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // BSPathingNode, BSPathingLocation, BSPathingStreamRead, NiPoint3, MovementMessage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSPathingNode::Read, location, actionAtNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // ReadAction, tangent, pad44, unk00, x, y, z, ptr: GUESS(low)
