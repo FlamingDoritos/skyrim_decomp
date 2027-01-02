@@ -4,7 +4,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-gs.json
 // 0x138f9e0 std::_Sort_unchecked
 // CI hash: 0x138f9e0 ??$_Sort_unchecked@PEAUEntry138f780@@UOrder138f780@@@std@@YAXPEAUEntry138f780@@0_JUOrder138f780@@@Z
-// 0x138eea0 std::_Partition_by_median_guess_unchecked<>
+// 0x138eea0 std::_Partition_by_median_guess_unchecked
 // CI hash: 0x138eea0 ??$_Partition_by_median_guess_unchecked@PEAUEntry138f780@@UOrder138f780@@@std@@YA?AU?$pair@PEAUEntry138f780@@PEAU1@@0@PEAUEntry138f780@@0UOrder138f780@@@Z
 // Adapted bodies: none.
 #include "FreeFunction_138f9e0.h"
