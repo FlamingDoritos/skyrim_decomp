@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/413009d5257ae920d808f5c4157bbee7f9a4d9da1213ef54848e47b070434260.json",
+  "versions": [
+    {
+      "sha256": "413009d5257ae920d808f5c4157bbee7f9a4d9da1213ef54848e47b070434260",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function1256d90@BSBethesdaPlatform@BSPlatform@@QEAA_KAEAV?$BSTArray@UTextPairKey@BSPlatform@@VBSTArrayHeapAllocator@@@@AEAV?$BSTArray@VBSString@@VBSTArrayHeapAllocator@@@@_NV?$function@$$A6AXXZ@std@@@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?Function125b030@@YA_NAEBUTextPairKey@BSPlatform@@@Z",
+        "??1TextPairKey@BSPlatform@@QEAA@XZ",
+        "?Function125b070@@YAPEBDAEBUTextPairKey@BSPlatform@@@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Function125b1d0@@YA_NUTextPairKey@BSPlatform@@@Z",
+        "?Send@ContentRequest1256d90@@QEBA_KV?$function@$$A6AXXZ@std@@@Z",
+        "??1NameArray1256d90@@QEAA@XZ",
+        "??1?$function@$$A6AXXZ@std@@QEAA@XZ",
+        "??1ContentRequest1256d90@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "??1?$_Func_class@X$$V@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

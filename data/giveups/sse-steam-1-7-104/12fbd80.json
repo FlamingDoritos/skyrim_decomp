@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x12fbd80",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "one first draft"
+      ],
+      "still_differs": "the function ends with reads of globals that nothing uses",
+      "suspected_cause": "assertions that were compiled out",
+      "best_similarity": 39.95,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

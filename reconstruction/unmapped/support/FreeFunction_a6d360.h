@@ -7,6 +7,12 @@
 #include <cstddef>
 #include <cstdint>
 
+namespace Json
+{
+    class Value;
+}
+class BSSystemFile;
+
 struct String_a6d360
 {
     String_a6d360(const String_a6d360& a_rhs) :
@@ -59,6 +65,8 @@ static_assert(offsetof(ItemArray_a6d360, size) == 0x10, "ItemArray_a6d360::size 
 struct Owner_a6d360
 {
     void OnModified();  // 0xa6eb30
+    // Writes a document to an open file, without comments.
+    bool WriteDocument(const Json::Value& a_root, BSSystemFile& a_file);  // 0xa6e7c0
 
     std::uint64_t  fields00[0x23];
     ItemArray_a6d360 items118;

@@ -1,0 +1,214 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "fd2f166c80ab1fea9eac53c88f7fd6175cd25c9c22cd36399cd2b3f62cda79a6",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSIntrusiveRefCounted.h",
+          "reconstruction/bscore/BSTArray_73c7e0.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bssystem/BSTDerivedCreator.h",
+          "reconstruction/skyrim/ai/movement/MovementAgentNullTracker.h",
+          "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12306f0.h",
+          "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12315b0.cpp",
+          "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12315b0.h",
+          "reconstruction/skyrim_shared/pathfinding/BSPathingNode_1203e70.h",
+          "reconstruction/skyrim_shared/pathfinding/BSPathingStreamSimpleBufferWrite_11eb910.h",
+          "reconstruction/unmapped/support/FreeFunction_1232b80.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "584e5925851e142873f9740c96c75ff70ae5a44e",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "f62d802dafcfd14dec792a662519c1a733842d41",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "40e06d2cb79752e5e7f07d8f300aeea15b3f411fd0d405bc1aec29291b23ab9c",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "928d7162d3e1f666ed7cd9d2e6c338c8fa920f4419856b6e5b1a73d15bba2af5",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 53315232194,
+    "rva": "0x12315b0",
+    "schema": 2,
+    "source_sha256": "e28f6b6fa6db77b30ea9484fbc41190ab9f375737b4a04244d6f3a9f312b23d9",
+    "status": "pass",
+    "symbols": [
+      "?LoadGame@MovementTweenerArbiter@@UEAAXAEAVBSPathingStreamRead@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "40e06d2cb79752e5e7f07d8f300aeea15b3f411fd0d405bc1aec29291b23ab9c",
+      "normalized_sha256": "928d7162d3e1f666ed7cd9d2e6c338c8fa920f4419856b6e5b1a73d15bba2af5",
+      "rva": 19076528,
+      "size": 945
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12315b0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x12315b0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "c860cb6e2cc45adfd8e6cc7f2ff0941b2a804c6dbcda1d360147a3f6ca0e099e",
+          "code_sections": 1,
+          "object_sha256": "fd2f166c80ab1fea9eac53c88f7fd6175cd25c9c22cd36399cd2b3f62cda79a6"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 32,
+          "code_bytes_exact": 913,
+          "code_bytes_total": 945,
+          "eh": {
+            "bytes": 124,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 18,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 8
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 52,
+          "unwind_chained_entries": 6,
+          "unwind_entries": 7
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 19076528,
+          "size": 945,
+          "symbol": "?LoadGame@MovementTweenerArbiter@@UEAAXAEAVBSPathingStreamRead@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12315b0.cpp",
+          "source_revision": "e28f6b6fa6db77b30ea9484fbc41190ab9f375737b4a04244d6f3a9f312b23d9"
+        },
+        "symbol_map_sha256": "bee3f863d2627cd4c739df1ab481384de5e632abd9d194ae31e8e5398c499c76",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x12315b0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12315b0.cpp",
+    "digest": "e28f6b6fa6db77b30ea9484fbc41190ab9f375737b4a04244d6f3a9f312b23d9",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSIntrusiveRefCounted.h",
+      "reconstruction/bscore/BSTArray_73c7e0.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bssystem/BSTDerivedCreator.h",
+      "reconstruction/skyrim/ai/movement/MovementAgentNullTracker.h",
+      "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12306f0.h",
+      "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12315b0.cpp",
+      "reconstruction/skyrim/ai/movement/MovementTweenerArbiter_12315b0.h",
+      "reconstruction/skyrim_shared/pathfinding/BSPathingNode_1203e70.h",
+      "reconstruction/skyrim_shared/pathfinding/BSPathingStreamSimpleBufferWrite_11eb910.h",
+      "reconstruction/unmapped/support/FreeFunction_1232b80.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/bee3f863d2627cd4c739df1ab481384de5e632abd9d194ae31e8e5398c499c76.json",
+    "sha256": "bee3f863d2627cd4c739df1ab481384de5e632abd9d194ae31e8e5398c499c76"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

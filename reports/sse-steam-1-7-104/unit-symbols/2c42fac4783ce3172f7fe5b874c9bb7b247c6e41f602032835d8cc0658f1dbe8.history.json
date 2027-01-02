@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2c42fac4783ce3172f7fe5b874c9bb7b247c6e41f602032835d8cc0658f1dbe8.json",
+  "versions": [
+    {
+      "sha256": "2c42fac4783ce3172f7fe5b874c9bb7b247c6e41f602032835d8cc0658f1dbe8",
+      "base": null,
+      "added": [
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function5aba40@@YAXXZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_installedContentSingleton@@3PEAVInstalledContent@@EA",
+        "?Function608210@InstalledContent@@QEAAIAEAV?$ContentList58b1d0@UEntry608210@@@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?Function125b1d0@@YA_NUTextPairKey@BSPlatform@@@Z",
+        "?FindContent5869a0@@YAPEAVMarketplaceFile@@AEBUTextPairKey@BSPlatform@@@Z",
+        "?CheckFlagE5@MarketplaceFile@@QEAA_NXZ",
+        "?Function6092d0@InstalledContent@@QEAAIUTextPairKey@BSPlatform@@_N@Z",
+        "?Function15c1d80@@YA_NXZ",
+        "?Function5890b0@@YAXPEAX_N1@Z",
+        "?g_notifier_5aab80@@3PEAUNotifier_5aab80@@EA",
+        "?Notify@Notifier_5aab80@@QEAAXXZ",
+        "??1TextPairKey@BSPlatform@@QEAA@XZ",
+        "?Function15bb460@@YAXIPEAXI@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?FreeBlock@@YAXPEAVBSTArrayHeapAllocator@@@Z",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$ContentList58b1d0@UEntry608210@@@@QEAA@XZ",
+        "??1?$vector@PEAXV?$allocator@PEAX@std@@@std@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

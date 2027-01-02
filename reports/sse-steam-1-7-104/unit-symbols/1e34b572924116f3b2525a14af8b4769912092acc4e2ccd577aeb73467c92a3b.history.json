@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1e34b572924116f3b2525a14af8b4769912092acc4e2ccd577aeb73467c92a3b.json",
+  "versions": [
+    {
+      "sha256": "1e34b572924116f3b2525a14af8b4769912092acc4e2ccd577aeb73467c92a3b",
+      "base": null,
+      "added": [
+        "?Functione4f0b0@Obje4f0b0@@QEAA_NMMPEAURange_e4f0b0@@@Z",
+        "?Functione4b740@Obje4cb30@@QEAAXXZ",
+        "?Functione332c0@Buffer@Obje4cb30@@QEBAIXZ",
+        "?Functione32ce0@Buffer@Obje4cb30@@QEAA?AVIterator@LineBuffer@Text@Render@Scaleform@@M@Z",
+        "?Begin_e087c0@GlyphLine@Obje4cb30@@QEAA?AUGlyphIter_e4cf30@@XZ",
+        "?IsFinished@HighlighterPosIterator@Text@Render@Scaleform@@QEBA_NXZ",
+        "?Step_e76010@HighlightIter_e4cf30@@QEAAXI@Z",
+        "?ReadFormat_e33f40@GlyphIter_e4cf30@@QEAAXXZ",
+        "?FindParagraph@StyledText@Text@Render@Scaleform@@QEBA?AUParagraphPosition_e4f0b0@@_KPEA_K@Z",
+        "?GetTextFormat@Paragraph@@QEBA?AVTextFormatd403b0@@_K0@Z",
+        "?StartScan_e405b0@Paragraph@@QEBA?AURunIterator_e4f0b0@@XZ",
+        "?Current@RunIterator_e4f0b0@@QEAAAEBURun_e4f0b0@@XZ",
+        "?GetLength@GString@@QEBA_KXZ",
+        "?Functione3bc00@RunIterator_e4f0b0@@QEAAXXZ",
+        "??1TextFormatd403b0@@QEAA@XZ",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "?Release@GFxNamedFont@@QEAAXXZ",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "?Release_cf3270@ImageObj_e4cf30@@QEAAXXZ",
+        "?Release_d4fb80@FontObj_e4cf30@@QEAAXXZ"
+      ]
+    }
+  ]
+}

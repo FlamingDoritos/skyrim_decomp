@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c24b9235739b2239bac16edb58e07368d2d526b557e321d91525bd11c744001f.json",
+  "versions": [
+    {
+      "sha256": "c24b9235739b2239bac16edb58e07368d2d526b557e321d91525bd11c744001f",
+      "base": null,
+      "added": [
+        "__imp_strncpy_s",
+        "__imp_strcat_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?WriteTrace149ab10@@YAXPEBVStack@BSScript@@PEBDW4Severity@ErrorLogger@2@PEADI@Z",
+        "_Init_thread_epoch",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?$TSS0@?1??WriteTrace149ab10@@YAXPEBVStack@BSScript@@PEBDW4Severity@ErrorLogger@3@PEADI@Z@4HA",
+        "?$TSS1@?1??WriteTrace149ab10@@YAXPEBVStack@BSScript@@PEBDW4Severity@ErrorLogger@3@PEADI@Z@4HA",
+        "?Function149a8a0@@YAXIAEAVBSFixedString@@@Z",
+        "?formatLength@?1??WriteTrace149ab10@@YAXPEBVStack@BSScript@@PEBDW4Severity@ErrorLogger@3@PEADI@Z@4_KB",
+        "?truncatedLength@?1??WriteTrace149ab10@@YAXPEBVStack@BSScript@@PEBDW4Severity@ErrorLogger@3@PEADI@Z@4_KB",
+        "?g_traceFormat1b23eb0@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?g_noStack33d3818@@3VBSFixedString@@B",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?GetStackTrace@Stack@BSScript@@QEBAXAEAV?$BSTArray@VBSFixedString@@VBSScrapArrayAllocator@@@@@Z",
+        "?g_lineBreak1b23ec0@@3QBDB",
+        "?g_truncatedStack20d64d0@@3PEBDEB",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "_Init_thread_header",
+        "?g_traceFormat20d64d8@@3PEBDEB",
+        "_Init_thread_footer",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArray@VBSFixedString@@VBSScrapArrayAllocator@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

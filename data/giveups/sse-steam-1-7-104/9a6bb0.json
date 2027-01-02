@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9a6bb0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "read against the listing"
+      ],
+      "still_differs": "not drafted: it needs the four-letter code of a record as a constant",
+      "suspected_cause": "a shared name for the code",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

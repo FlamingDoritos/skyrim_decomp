@@ -10,6 +10,7 @@
 #pragma once
 
 #include "bscore/BSStorage.h"
+#include "bscore/ForEachResult.h"
 #include "bsscript/VirtualMachine_14b0e40.h"
 
 extern const char kText_1b2b468[];  // text at 0x1b2b468
@@ -30,7 +31,7 @@ namespace BSScript
         };
         static_assert(sizeof(WriteStacksFunctor) == 0x30, "WriteStacksFunctor size");
 
-        void Function14c43f0(BSTScatterTable<VMStackID, BSTSmartPointer<Stack>>& a_table, WriteStacksFunctor* a_functor);  // callee at 0x14c43f0, declared only
+        BSContainer::ForEachResult Function14c43f0(BSTScatterTable<VMStackID, BSTSmartPointer<Stack>>& a_table, WriteStacksFunctor* a_functor);  // callee at 0x14c43f0, declared only
 
         class VirtualMachine_14c1160 : public VirtualMachine
         {

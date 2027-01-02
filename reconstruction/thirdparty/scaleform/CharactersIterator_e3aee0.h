@@ -5,6 +5,7 @@
 // Declared again: the merged CharactersIterator_e41390.h and FreeFunction_e3df20.h leave the members used here inside unnamed bytes, and neither declares these three functions
 // RunIteratore3b000, FormatRunse3aee0, FormatPositione3aee0, FormatPositione3aee0::FormatPositione3aee0, CharacterInfoe3aee0, CharacterInfoe3aee0::CharacterInfoe3aee0, RunInfoe3b000, RunInfoe3b000::RunInfoe3b000: STANDIN GUESS(low); that the shared part is a position in a list of format runs, and that the first members are the current item, are guesses
 // Paragraph::Functione46780, Paragraph::RemoveRangee444c0, a_length, a_start, a_end, removed, a_paragraph, a_runs, a_text: GUESS(low)
+// Paragraph::GetTextFormat, Paragraph::StartScan_e405b0, unk30, startIndex38: GUESS(low); 0xe405b0 is recorded as RangeOperations::StartScan_e405b0
 // data00, size08, capacity10, index38: GUESS(low); as in the merged CharactersIterator_e41390.h
 // text, runs, runList, index, count, current00, unk00, unk08, unk10, unk18, runs18, runs20, position20, position28, paragraph30, text38, index40: GUESS(low)
 #pragma once
@@ -89,6 +90,12 @@ public:
     TextBuffer       text;   // 00
     std::uint64_t    unk18;  // 18
     FormatRunse3aee0 runs;   // 20
+    std::uint64_t    unk30;         // 30
+    std::uint64_t    startIndex38;  // 38, where the paragraph begins in its text
+
+    // Callees declared for the link search at 0xe4f0b0.
+    class TextFormatd403b0 GetTextFormat(std::size_t a_start, std::size_t a_end) const;  // callee at 0xe41f10
+    struct RunIterator_e4f0b0 StartScan_e405b0() const;                                   // callee at 0xe405b0
 };
 static_assert(offsetof(Paragraph, runs) == 0x20, "Paragraph::runs offset");
 

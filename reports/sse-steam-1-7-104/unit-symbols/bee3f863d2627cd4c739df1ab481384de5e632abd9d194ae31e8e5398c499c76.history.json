@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bee3f863d2627cd4c739df1ab481384de5e632abd9d194ae31e8e5398c499c76.json",
+  "versions": [
+    {
+      "sha256": "bee3f863d2627cd4c739df1ab481384de5e632abd9d194ae31e8e5398c499c76",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__imp__isnan",
+        "__imp__finite",
+        "?LoadGame@MovementTweenerArbiter@@UEAAXAEAVBSPathingStreamRead@@@Z",
+        "?Load@TweenerHistory@@QEAAXAEAVBSPathingStreamRead@@@Z",
+        "?ReadTransform@@YA_NAEAVBSPathingStreamRead@@AEAUNiTransform@@@Z",
+        "?IsOk@NiPoint3@@QEBA_NXZ"
+      ]
+    }
+  ]
+}
