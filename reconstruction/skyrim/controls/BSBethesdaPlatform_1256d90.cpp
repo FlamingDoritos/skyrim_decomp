@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing, except the bodies listed under Adapted bodies.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: BSString::BSString(const BSString&) and BSString::c_str from the merged bscore/BSString_10d710.h (the form of BSStringT in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSString.h:102, MIT); BSTArray::Add from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), through the included bscore/BSTArray_3aa130.h
+// BSTArray::Add: SIBLING(fo4-private@1b765c70, author-permission); through bscore/BSTArray_3aa130.h
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:332
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00780000_o2.cpp:30144 resembles BSString::BSString (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140c30000_5_f4.cpp:253 resembles BSString::BSString (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
@@ -12,7 +13,7 @@
 #include "BSBethesdaPlatform_1256d90.h"
 
 // Asks the function at 0x125b030 about a copy of the key. The accepted body of that function (unmapped/support/FreeFunction_125b030)
-// reads through a pointer and destroys nothing, so the caller owns the copy: this inline function takes the key by value.
+// reads through a pointer and destroys nothing, so the caller owns the copy: this inline function takes the key by value, as in the merged Obj60bd20.cpp.
 inline bool CheckCopy125b030(BSPlatform::TextPairKey a_key)
 {
     return Function125b030(a_key);

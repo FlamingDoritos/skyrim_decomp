@@ -12,6 +12,7 @@
 // TextFormatd403b0::Release, HasUrl, kUrlPresent, presentMask, counted, shared, a_ptr: GUESS(low)
 // Obje4cb30, GlyphLine, Advance, UpdateLayout: from unmapped/support/Obje4cb30.h; Paragraph, FormatRunse3aee0, FormatPositione3aee0: from CharactersIterator_e3aee0.h; labelled there
 // Adapted bodies: GString::DataDesc::Release from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GString.cpp:24 (MIT), as in TextFormatd403b0_d403b0.h. Advance and StartIndex of Obje4cb30.h follow GlyphEntry_e4cf30::GetAdvance and Line_e4cf30::GetTextPos of FreeFunction_e4cf30.h (CC0-1.0). The accessors of Line and the constructors of Iterator in LineBuffer_e32b10.h follow momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1423e0000_a_o2.cpp:9 (CC0-1.0).
+// Line, Iterator: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the bodies through LineBuffer_e32b10.h
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1423e0000_a_o2.cpp:9
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b30000_3_f4.cpp:700 resembles DataDesc::Release (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // GString::operator== resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GString.h:125 (found by the origin check; not opened; nothing was adapted from it; MIT)

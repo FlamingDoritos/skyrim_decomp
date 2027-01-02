@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; merged units of this project).
+// Source exposure: mixed (the pinned image listing; merged units of this project; through the included headers also community declarations and sibling names).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Owner_a6d360::WriteDocument, a_root, a_file, kKeptStatusBits, written, error, data: GUESS(low)

@@ -2,6 +2,8 @@
 // Code origin: adapted from the cited sibling body, corrected to the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: ForEach and the functor it runs, from the first sibling file below (momusdigital/f4_decomp@ac7151ed, CC0-1.0); BSTScatterTable iterator, begin and end and BSTSmartPointer::get and operator bool through bsscript/BSTHashMap_14b0e40.h (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); AutoMemContext through bscore/AutoMemContext.h (momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
+// ForEach: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the body that Function14c43f0 and WriteEntry follow
+// AutoMemContext::AutoMemContext: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); through bscore/AutoMemContext.h
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142740000_8_f4.cpp:1060
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019
 // BSTScatterTable, BSTSmartPointer, AutoMemContext, FormatString, kScriptGeneralContext, WriteStacksFunctor, BSContainer, ForEachResult, Stack, BSStorage, Function14c43f0: from the included headers, labelled there

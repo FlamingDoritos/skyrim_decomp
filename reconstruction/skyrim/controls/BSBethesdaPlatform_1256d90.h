@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing, except the bodies listed under Adapted bodies.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: BSString::BSString(const BSString&) and BSString::c_str from the merged bscore/BSString_10d710.h (the form of BSStringT in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSString.h:102, MIT); BSTArray::Add from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), through the included bscore/BSTArray_3aa130.h
+// BSTArray::Add: SIBLING(fo4-private@1b765c70, author-permission); through bscore/BSTArray_3aa130.h
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:332
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00780000_o2.cpp:30144 resembles BSString::BSString (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140c30000_5_f4.cpp:253 resembles BSString::BSString (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
@@ -11,7 +12,8 @@
 // BSTArray, BSTArrayHeapAllocator: EXE_RTTI; labelled in the included header
 // BSPlatform::BSBethesdaPlatform: EXE_RTTI STANDIN; partial view
 // BSPlatform::TextPairKey: GUESS(low) STANDIN; as in the merged bscore/BSUserContent_584ba0.h, which has another text class
-// ContentRequest1256d90, Send, NameArray1256d90, CheckCopy125b030, Function1256d90, Function125b030, Function125b070, Function125b1d0, unk00, unk04, unk08, unk20, unk38, unk09, first, second, a_text, a_other, a_key, a_contents, a_names, a_flag, a_callback, contents, names, key, request, i: GUESS(low)
+// ContentRequest1256d90, NameArray1256d90: GUESS(low) STANDIN
+// Send, CheckCopy125b030, Function1256d90, Function125b030, Function125b070, Function125b1d0, unk00, unk04, unk08, unk20, unk38, unk09, first, second, a_text, a_other, a_key, a_contents, a_names, a_flag, a_callback, contents, names, key, request, i: GUESS(low)
 #pragma once
 
 #include <cstdint>

@@ -5,6 +5,8 @@
 // 0x14c43f0 Function14c43f0
 // CI hash: 0x14c43f0 ?Function14c43f0@Internal@BSScript@@YA?AW4ForEachResult@BSContainer@@AEAV?$BSTScatterTable@IV?$BSTSmartPointer@VStack@BSScript@@@@@@PEAUWriteStacksFunctor@12@@Z
 // Adapted bodies: ForEach and the functor it runs, from the first sibling file below (momusdigital/f4_decomp@ac7151ed, CC0-1.0); BSTScatterTable iterator, begin and end and BSTSmartPointer::get and operator bool through bsscript/BSTHashMap_14b0e40.h (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); AutoMemContext through bscore/AutoMemContext.h (momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
+// ForEach: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the body that Function14c43f0 and WriteEntry follow
+// AutoMemContext::AutoMemContext: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); through bscore/AutoMemContext.h
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142740000_8_f4.cpp:1060
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019
 #include "FreeFunction_14c43f0.h"
