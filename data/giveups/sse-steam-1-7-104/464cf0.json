@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x464cf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used scoped entry ownership, a shared default manager, a local picker and separate early exits for unsuccessful selections."
+      ],
+      "still_differs": "The controller and process use different saved locals, with a different cleanup path for unsuccessful searches.",
+      "suspected_cause": "The lifetime of the selected entry and the static initialization branches may change which locals survive calls.",
+      "best_similarity": 22.04,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

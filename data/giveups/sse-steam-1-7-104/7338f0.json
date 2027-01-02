@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7338f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used shared animation handles, smart pointers and a guard, then added an explicit scratch allocator constructor."
+      ],
+      "still_differs": "The scratch array cleanup stays out of line and the guard occupies a different local slot.",
+      "suspected_cause": "The temporary batch likely used a reserve constructor and a simpler inline destruction path.",
+      "best_similarity": 57.98,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

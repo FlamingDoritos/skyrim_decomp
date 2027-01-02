@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3f9c70",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried a movable world lock, shared object type lookup and separate game and physics actions with half precision damping."
+      ],
+      "still_differs": "The action initialization mostly agrees, but the outer guard and the temporary share the null world differently through the loop.",
+      "suspected_cause": "The lock likely transfers a world pointer and mode through a specialized assignment operation.",
+      "best_similarity": 53.08,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

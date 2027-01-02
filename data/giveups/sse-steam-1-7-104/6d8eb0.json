@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6d8eb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried a signed stage selector, direct threshold comparisons and both precise and fast floating point recipes."
+      ],
+      "still_differs": "The actor and selected spell use different saved locations and the stage cases diverge around shared exits.",
+      "suspected_cause": "The lifetime of the selected spell and event may change the arrangement of the stage switch.",
+      "best_similarity": 11.94,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
